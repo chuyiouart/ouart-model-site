@@ -1,5 +1,110 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261129:leo-25958f",
+    "publicationId": "ouart-daily-six-20261129:leo-25958f",
+    "inventoryId": "leo-25958f",
+    "name": "狮子座战士全身雕像与岩石圆形底座套件｜Leo Zodiac Warrior Full-Figure Statue and Rocky Round Base Set",
+    "date": "2026-11-29",
+    "displayDate": "2026.11.29",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "127.76 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/leo-25958f/leo-25958f-主图@初艺ouart.png",
+    "description": "完整包是一件狮子座奇幻战士全身雕像，包含带披风、武器及狮子主题细节的合并人物网格，以及与人物原生坐标准确衔接的必要岩石纹理圆形底座；两件均未见打印支撑结构，必须作为同一完整作品同包发行，不能省略底座后只把人物称作完整展示。",
+    "intro": "2026.11.29 OUART 每日模型合集成员；本期共1件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/15p7R6BhmJI5MPMYxW1ieRQ",
+    "shareCode": "f664",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261129",
+    "nameZh": "狮子座战士全身雕像与岩石圆形底座套件",
+    "nameEn": "Leo Zodiac Warrior Full-Figure Statue and Rocky Round Base Set",
+    "displayName": "狮子座战士全身雕像与岩石圆形底座套件｜Leo Zodiac Warrior Full-Figure Statue and Rocky Round Base Set",
+    "category": "奇幻角色全身雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "狮子座战士全身雕像与岩石圆形底座套件｜Leo Zodiac Warrior Full-Figure Statue and Rocky Round Base SetAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包是一件狮子座奇幻战士全身雕像，包含带披风、武器及狮子主题细节的合并人物网格，以及与人物原生坐标准确衔接的必要岩石纹理圆形底座；两件均未见打印支撑结构，必须作为同一完整作品同包发行，不能省略底座后只把人物称作完整展示。",
+          "该模型归入“奇幻角色全身雕像”，作为本期单件模型独立展示。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/leo-25958f/gallery-01.png",
+        "alt": "狮子座战士全身雕像与岩石圆形底座套件｜Leo Zodiac Warrior Full-Figure Statue and Rocky Round Base Set真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-422f001ccaecd0820b88d63d6072ca3bb5f08bd596b7d5d16e1cad470e4ad8c0.png"
+      },
+      {
+        "src": "./assets/models/leo-25958f/gallery-02.png",
+        "alt": "狮子座战士全身雕像与岩石圆形底座套件｜Leo Zodiac Warrior Full-Figure Statue and Rocky Round Base Set真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-2066bdc7e1fcabcf349f6195c5b5cb74ac85c7134d38aa0c7bf67a9bb4b53bf6.png"
+      },
+      {
+        "src": "./assets/models/leo-25958f/gallery-03.png",
+        "alt": "狮子座战士全身雕像与岩石圆形底座套件｜Leo Zodiac Warrior Full-Figure Statue and Rocky Round Base Set真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-992523280a23eb9117f6f2ca67538a0f19f29f0b61f5549d915ae59aacbbdc50.png"
+      },
+      {
+        "src": "./assets/models/leo-25958f/gallery-04.png",
+        "alt": "狮子座战士全身雕像与岩石圆形底座套件｜Leo Zodiac Warrior Full-Figure Statue and Rocky Round Base Set真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-f1add0cdd4758d6cdd1a7aa4b1591ff4389fd17cd3fa0098c3f8d137885be3f8.png"
+      },
+      {
+        "src": "./assets/models/leo-25958f/gallery-05.png",
+        "alt": "狮子座战士全身雕像与岩石圆形底座套件｜Leo Zodiac Warrior Full-Figure Statue and Rocky Round Base Set真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-071da5f350494c6c5577e7edfb80ca611d3eaa0750f9203100b45f9cd28a8cd2.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-5caac1bb2189ea58d3256e861e92bc3f2bc73d4bbf5897836f1328b57319d0d5.png"
+  },
+  {
     "id": "ouart-daily-six-20261128:basepequena-624be5",
     "publicationId": "ouart-daily-six-20261128:basepequena-624be5",
     "inventoryId": "basepequena-624be5",

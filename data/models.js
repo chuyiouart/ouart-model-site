@@ -1,5 +1,110 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261130:1-6-scale-148b6f",
+    "publicationId": "ouart-daily-six-20261130:1-6-scale-148b6f",
+    "inventoryId": "1-6-scale-148b6f",
+    "name": "《艾尔登法环》布莱泽狼哥半身像（双版本与专用底座）｜Elden Ring Blaidd Bust with Two Variants and Dedicated Base",
+    "date": "2026-11-30",
+    "displayDate": "2026.11.30",
+    "format": "STL",
+    "fileCount": 3,
+    "size": "179.90 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/1-6-scale-148b6f/1-6-scale-148b6f-主图@初艺ouart.png",
+    "description": "一套完整的《艾尔登法环》布莱泽（狼哥）角色半身像模型包，包含一件带方形插接结构的专用底座，以及两款同一角色肩胸半身像造型版本。两款胸像是同一作品的互斥展示变体，均应保留在同一次发行中；代表展示采用第一款无支撑胸像与匹配底座，不把另一款误称为独立作品，也不省略必要底座。",
+    "intro": "2026.11.30 OUART 每日模型合集成员；本期共1件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1Ryle9FdFtEb7tc9CZucLFw",
+    "shareCode": "fb9f",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261130",
+    "nameZh": "《艾尔登法环》布莱泽狼哥半身像（双版本与专用底座）",
+    "nameEn": "Elden Ring Blaidd Bust with Two Variants and Dedicated Base",
+    "displayName": "《艾尔登法环》布莱泽狼哥半身像（双版本与专用底座）｜Elden Ring Blaidd Bust with Two Variants and Dedicated Base",
+    "category": "游戏角色半身像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "《艾尔登法环》布莱泽狼哥半身像（双版本与专用底座）｜Elden Ring Blaidd Bust with Two Variants and Dedicated BaseAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "一套完整的《艾尔登法环》布莱泽（狼哥）角色半身像模型包，包含一件带方形插接结构的专用底座，以及两款同一角色肩胸半身像造型版本。两款胸像是同一作品的互斥展示变体，均应保留在同一次发行中；代表展示采用第一款无支撑胸像与匹配底座，不把另一款误称为独立作品，也不省略必要底座。",
+          "该模型归入“游戏角色半身像”，作为本期单件模型独立展示。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 3 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/1-6-scale-148b6f/gallery-01.png",
+        "alt": "《艾尔登法环》布莱泽狼哥半身像（双版本与专用底座）｜Elden Ring Blaidd Bust with Two Variants and Dedicated Base真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-98aeaf4ba3fee586d382c1522172d3bcc6499297c5a8b42fdb227370b386ce3c.png"
+      },
+      {
+        "src": "./assets/models/1-6-scale-148b6f/gallery-02.png",
+        "alt": "《艾尔登法环》布莱泽狼哥半身像（双版本与专用底座）｜Elden Ring Blaidd Bust with Two Variants and Dedicated Base真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-719ae00a0dbaf1c1f05e28b0227af3ebf4e95d835d41f118786f22d68f28534f.png"
+      },
+      {
+        "src": "./assets/models/1-6-scale-148b6f/gallery-03.png",
+        "alt": "《艾尔登法环》布莱泽狼哥半身像（双版本与专用底座）｜Elden Ring Blaidd Bust with Two Variants and Dedicated Base真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-c74dca4e38f37e92bcabbdab93c5d48b7e215ca60ca12bd1b584d57b2d59e1fb.png"
+      },
+      {
+        "src": "./assets/models/1-6-scale-148b6f/gallery-04.png",
+        "alt": "《艾尔登法环》布莱泽狼哥半身像（双版本与专用底座）｜Elden Ring Blaidd Bust with Two Variants and Dedicated Base真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-f3dd70a060597629657ba76e4131d91eda17f9a7c1f4d6edaf2a97914275c142.png"
+      },
+      {
+        "src": "./assets/models/1-6-scale-148b6f/gallery-05.png",
+        "alt": "《艾尔登法环》布莱泽狼哥半身像（双版本与专用底座）｜Elden Ring Blaidd Bust with Two Variants and Dedicated Base真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-e0535a39d4db91596bffff075979710d304d19460e0065f85dbed395dff64f78.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/11/ouart-model-6c0bae960d5ec40491d8bd266104fb39364f69714f4af9ade0d718330e3fc1fc.png"
+  },
+  {
     "id": "ouart-daily-six-20261129:leo-25958f",
     "publicationId": "ouart-daily-six-20261129:leo-25958f",
     "inventoryId": "leo-25958f",

@@ -1,6 +1,24 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261201",
+    "date": "2026-12-01",
+    "displayDate": "2026.12.01",
+    "title": "2026.12.01｜OUART 今日1件",
+    "description": "本期共1件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-01/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-01 1模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261201:shiva-from-final-fantasy-xvi-nomnom-183a92"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/1I7LWVCFJVJr2eHWuqxBwOg",
+    "shareCode": "479e",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-01T10:30:47+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261130",
     "date": "2026-11-30",
     "displayDate": "2026.11.30",

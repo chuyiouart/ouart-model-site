@@ -1,6 +1,29 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261202",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "2026.12.02｜OUART 今日6件",
+    "description": "本期共6件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-02/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-02 6模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261202:178-mm-femto-hehestl-2665e6",
+      "ouart-daily-six-20261202:futurama-coleccion-completa-101576",
+      "ouart-daily-six-20261202:top-floor-e2b1ec",
+      "ouart-daily-six-20261202:bolanggu-e9af24",
+      "ouart-daily-six-20261202:texture-b103a9",
+      "ouart-daily-six-20261202:thousand-sunny-43791f"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/1DO-RAbT3tfuYuV9iQHUHpw",
+    "shareCode": "b5f2",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-02T10:30:37+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261201",
     "date": "2026-12-01",
     "displayDate": "2026.12.01",

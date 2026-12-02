@@ -1,5 +1,635 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261202:178-mm-femto-hehestl-2665e6",
+    "publicationId": "ouart-daily-six-20261202:178-mm-femto-hehestl-2665e6",
+    "inventoryId": "178-mm-femto-hehestl-2665e6",
+    "name": "178毫米费姆托雕像｜178 mm Femto Statue",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "213.41 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/178-mm-femto-hehestl-2665e6/178-mm-femto-hehestl-2665e6-主图@初艺ouart.png",
+    "description": "完整的178毫米费姆托全身雕像打印包，包含一体式人物本体与配套场景底座；人物、翼状披风及肢体构成同一完整造型，底座为必要展示部件，两件模型在原生坐标中已形成连贯装配关系。",
+    "intro": "2026.12.02 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1jvUzOIK4BRzu6Y0LwpELQg",
+    "shareCode": "6f1e",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261202",
+    "nameZh": "178毫米费姆托雕像",
+    "nameEn": "178 mm Femto Statue",
+    "displayName": "178毫米费姆托雕像｜178 mm Femto Statue",
+    "category": "动漫人物雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "178毫米费姆托雕像｜178 mm Femto StatueAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整的178毫米费姆托全身雕像打印包，包含一体式人物本体与配套场景底座；人物、翼状披风及肢体构成同一完整造型，底座为必要展示部件，两件模型在原生坐标中已形成连贯装配关系。",
+          "该模型归入“动漫人物雕像”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/178-mm-femto-hehestl-2665e6/gallery-01.png",
+        "alt": "178毫米费姆托雕像｜178 mm Femto Statue真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-84a2d0a73f57c1573c811558cd1f9b678772280a5843be0a09eed2a82a9f9e77.png"
+      },
+      {
+        "src": "./assets/models/178-mm-femto-hehestl-2665e6/gallery-02.png",
+        "alt": "178毫米费姆托雕像｜178 mm Femto Statue真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3c337e6192e66c3a9fd3e7186ff0018352bf298634da1376be7fcbedeaa54520.png"
+      },
+      {
+        "src": "./assets/models/178-mm-femto-hehestl-2665e6/gallery-03.png",
+        "alt": "178毫米费姆托雕像｜178 mm Femto Statue真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-592c96cdf0b06c89a286ce8255ef099138d2785595ec4a6e11ac4b71c0278039.png"
+      },
+      {
+        "src": "./assets/models/178-mm-femto-hehestl-2665e6/gallery-04.png",
+        "alt": "178毫米费姆托雕像｜178 mm Femto Statue真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b09faf8d5a9569c97ea0fcb9a8f12aa91ef5a5f00c93c7dd0f24ae5dd2e1ddf6.png"
+      },
+      {
+        "src": "./assets/models/178-mm-femto-hehestl-2665e6/gallery-05.png",
+        "alt": "178毫米费姆托雕像｜178 mm Femto Statue真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8acd03763131789e3e466a22b1351dadada8db0122d58f25d9ab7e846211c4e1.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3fa8b8a4efcefe0761542c50ea7ee85ee8a0df5e1b7c98c6f2366eca139a668e.png"
+  },
+  {
+    "id": "ouart-daily-six-20261202:futurama-coleccion-completa-101576",
+    "publicationId": "ouart-daily-six-20261202:futurama-coleccion-completa-101576",
+    "inventoryId": "futurama-coleccion-completa-101576",
+    "name": "艾米·黄倒立全身雕像｜Amy Wong Headstand Full-Figure Statue",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "23.71 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/futurama-coleccion-completa-101576/futurama-coleccion-completa-101576-主图@初艺ouart.png",
+    "description": "完整包是一件《飞出个未来》艾米·黄的无支撑单体全身雕像：人物穿着上衣、长裤和靴子，以头部及向两侧铺开的整体发型接地，双臂展开、双腿向上形成完整倒立造型。头部、头发、躯干、双臂双手、双腿和双靴均已合并在同一个实际STL中；作品不含也不需要另配底座、支架或拆分零件。父目录中的其他角色属于独立作品，不是本包内容。",
+    "intro": "2026.12.02 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1Q6O5m4mnrlgrUzS41yrxqQ",
+    "shareCode": "a899",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261202",
+    "nameZh": "艾米·黄倒立全身雕像",
+    "nameEn": "Amy Wong Headstand Full-Figure Statue",
+    "displayName": "艾米·黄倒立全身雕像｜Amy Wong Headstand Full-Figure Statue",
+    "category": "动漫全身人物雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "艾米·黄倒立全身雕像｜Amy Wong Headstand Full-Figure StatueAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包是一件《飞出个未来》艾米·黄的无支撑单体全身雕像：人物穿着上衣、长裤和靴子，以头部及向两侧铺开的整体发型接地，双臂展开、双腿向上形成完整倒立造型。头部、头发、躯干、双臂双手、双腿和双靴均已合并在同一个实际STL中；作品不含也不需要另配底座、支架或拆分零件。父目录中的其他角色属于独立作品，不是本包内容。",
+          "该模型归入“动漫全身人物雕像”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/futurama-coleccion-completa-101576/gallery-01.png",
+        "alt": "艾米·黄倒立全身雕像｜Amy Wong Headstand Full-Figure Statue真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3335b8ef63695138cbe787ff66a5beb8fa551223e9a2c9719c31fc4ce9f427f4.png"
+      },
+      {
+        "src": "./assets/models/futurama-coleccion-completa-101576/gallery-02.png",
+        "alt": "艾米·黄倒立全身雕像｜Amy Wong Headstand Full-Figure Statue真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7dc457f8102a7900d15363ebdb99aafcfcaa574fe3ddce1d92a047e756b8cc17.png"
+      },
+      {
+        "src": "./assets/models/futurama-coleccion-completa-101576/gallery-03.png",
+        "alt": "艾米·黄倒立全身雕像｜Amy Wong Headstand Full-Figure Statue真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a192a8f2ecd5374c7cc79e9b2572ad7c3604cb7060f5d1d315d987c7541bd79f.png"
+      },
+      {
+        "src": "./assets/models/futurama-coleccion-completa-101576/gallery-04.png",
+        "alt": "艾米·黄倒立全身雕像｜Amy Wong Headstand Full-Figure Statue真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2cfba685ad6dca1da86d65ea8e2544a3d0acf23c3e49f8b9feabf9d0834107be.png"
+      },
+      {
+        "src": "./assets/models/futurama-coleccion-completa-101576/gallery-05.png",
+        "alt": "艾米·黄倒立全身雕像｜Amy Wong Headstand Full-Figure Statue真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a51e828455f8d6b21820c31d863576d7224af31e8975ba962065761a53f9a5a9.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7ef37daa5b2972e0e30d0978fb04cea18d2e86156468139ef5878475ea80e3cd.png"
+  },
+  {
+    "id": "ouart-daily-six-20261202:top-floor-e2b1ec",
+    "publicationId": "ouart-daily-six-20261202:top-floor-e2b1ec",
+    "inventoryId": "top-floor-e2b1ec",
+    "name": "模块化公寓顶层与楼梯间组件包｜Modular Apartment Top Floor and Stairwell Kit",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "format": "STL",
+    "fileCount": 11,
+    "size": "526.60 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/top-floor-e2b1ec/top-floor-e2b1ec-主图@初艺ouart.png",
+    "description": "完整的模块化公寓顶层建筑组件包，收录顶层板件、楼梯间主体、配套屋顶件以及半宽和编号变体；各变体作为同一套顶层场景资产一并保留，可用于搭建不同布局的公寓屋顶与楼梯间场景。代表展示采用包内实际存在、已将砖墙围合体与周边平台连成单一网格的半宽顶层楼梯间版本，不把其余变体误称为其他作品。",
+    "intro": "2026.12.02 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1AhqpuCkg3CY7bU___hTTjA",
+    "shareCode": "c8e4",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261202",
+    "nameZh": "模块化公寓顶层与楼梯间组件包",
+    "nameEn": "Modular Apartment Top Floor and Stairwell Kit",
+    "displayName": "模块化公寓顶层与楼梯间组件包｜Modular Apartment Top Floor and Stairwell Kit",
+    "category": "建筑场景",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "模块化公寓顶层与楼梯间组件包｜Modular Apartment Top Floor and Stairwell KitAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整的模块化公寓顶层建筑组件包，收录顶层板件、楼梯间主体、配套屋顶件以及半宽和编号变体；各变体作为同一套顶层场景资产一并保留，可用于搭建不同布局的公寓屋顶与楼梯间场景。代表展示采用包内实际存在、已将砖墙围合体与周边平台连成单一网格的半宽顶层楼梯间版本，不把其余变体误称为其他作品。",
+          "该模型归入“建筑场景”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 11 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/top-floor-e2b1ec/gallery-01.png",
+        "alt": "模块化公寓顶层与楼梯间组件包｜Modular Apartment Top Floor and Stairwell Kit真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-041ed8b9e5e628e7299d37a46841cf68027df7c559d65929a4bf0f534a7e0df3.png"
+      },
+      {
+        "src": "./assets/models/top-floor-e2b1ec/gallery-02.png",
+        "alt": "模块化公寓顶层与楼梯间组件包｜Modular Apartment Top Floor and Stairwell Kit真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3131cb5b1fcd67ca85b6bb88567292e46e64e6ea26fa834cb010332c6a269da7.png"
+      },
+      {
+        "src": "./assets/models/top-floor-e2b1ec/gallery-03.png",
+        "alt": "模块化公寓顶层与楼梯间组件包｜Modular Apartment Top Floor and Stairwell Kit真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-915152049c945d15ec69573f3ceb2f2bc72df5298dcb3a1ef111509e447f7bbd.png"
+      },
+      {
+        "src": "./assets/models/top-floor-e2b1ec/gallery-04.png",
+        "alt": "模块化公寓顶层与楼梯间组件包｜Modular Apartment Top Floor and Stairwell Kit真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a05cdb438340e155db66fe7c850a8f71166513cecc3c9fbdbd56709dd404e01e.png"
+      },
+      {
+        "src": "./assets/models/top-floor-e2b1ec/gallery-05.png",
+        "alt": "模块化公寓顶层与楼梯间组件包｜Modular Apartment Top Floor and Stairwell Kit真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-614e5d67ee07c4d34fcbc0d81288bfaa58694f2e5a0b39ea35a3d59966033c20.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-03f53423d69d5eca2cd036833f64167107c843dd81ab7e59f5571b016bb55710.png"
+  },
+  {
+    "id": "ouart-daily-six-20261202:bolanggu-e9af24",
+    "publicationId": "ouart-daily-six-20261202:bolanggu-e9af24",
+    "inventoryId": "bolanggu-e9af24",
+    "name": "六枚拨浪鼓展示架摆件｜Six Pellet Drums with Display Stand",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "25.47 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/bolanggu-e9af24/bolanggu-e9af24-主图@初艺ouart.png",
+    "description": "完整的中国传统拨浪鼓展示摆件打印包，包含一体排列的六枚双面拨浪鼓、与六根鼓柄逐一对应的中式纹样六孔展示架，以及同作品的预支持 CHITUBOX 工程版本；非支持展示网格与必要底座在原生坐标中已形成前后三枚、分层陈列的完整成品，所有支持与非支持形式均作为同一日发行保留。",
+    "intro": "2026.12.02 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1C7WmzQf8ZAFYwrDssmqBsg",
+    "shareCode": "1998",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261202",
+    "nameZh": "六枚拨浪鼓展示架摆件",
+    "nameEn": "Six Pellet Drums with Display Stand",
+    "displayName": "六枚拨浪鼓展示架摆件｜Six Pellet Drums with Display Stand",
+    "category": "中国传统文化摆件",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "六枚拨浪鼓展示架摆件｜Six Pellet Drums with Display StandAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整的中国传统拨浪鼓展示摆件打印包，包含一体排列的六枚双面拨浪鼓、与六根鼓柄逐一对应的中式纹样六孔展示架，以及同作品的预支持 CHITUBOX 工程版本；非支持展示网格与必要底座在原生坐标中已形成前后三枚、分层陈列的完整成品，所有支持与非支持形式均作为同一日发行保留。",
+          "该模型归入“中国传统文化摆件”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/bolanggu-e9af24/gallery-01.png",
+        "alt": "六枚拨浪鼓展示架摆件｜Six Pellet Drums with Display Stand真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-5816a9b60fa2512c89be01eda64bb133e0cc5b7037ad0d3b1d232cbd410a3a73.png"
+      },
+      {
+        "src": "./assets/models/bolanggu-e9af24/gallery-02.png",
+        "alt": "六枚拨浪鼓展示架摆件｜Six Pellet Drums with Display Stand真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a6a7346abed880540a6beaa98e7fe1d8f204d9005c0d32bd889742406530965c.png"
+      },
+      {
+        "src": "./assets/models/bolanggu-e9af24/gallery-03.png",
+        "alt": "六枚拨浪鼓展示架摆件｜Six Pellet Drums with Display Stand真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c48cd6c86593e96a42486451e62bd4568bf969c5a7d0a80f382c8d03f5da617a.png"
+      },
+      {
+        "src": "./assets/models/bolanggu-e9af24/gallery-04.png",
+        "alt": "六枚拨浪鼓展示架摆件｜Six Pellet Drums with Display Stand真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3d3e2204293c9b0bad5ab0c30498b2954a1140375fc1bb99806edc544a22f2d4.png"
+      },
+      {
+        "src": "./assets/models/bolanggu-e9af24/gallery-05.png",
+        "alt": "六枚拨浪鼓展示架摆件｜Six Pellet Drums with Display Stand真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-25994bafbea84b129454849a29f19e49d113fa32c1de42dc08d311780655ef14.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-94b73402eb52cc17b98c8ecd288b9db470467fde22ec33b8df7e4d8a5c11aa17.png"
+  },
+  {
+    "id": "ouart-daily-six-20261202:texture-b103a9",
+    "publicationId": "ouart-daily-six-20261202:texture-b103a9",
+    "inventoryId": "texture-b103a9",
+    "name": "骷髅堆纹理圆形地台（25毫米·04款）｜Skull-Pile Texture Round Base (25 mm, Variant 04)",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "7.48 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/texture-b103a9/texture-b103a9-主图@初艺ouart.png",
+    "description": "完整包包含同一款25毫米圆形骷髅堆纹理地台的无支撑成品网格与预支撑打印变体；无支撑版自身包含圆形底盘和完整表面造型，不需要另配底座或拼装零件。",
+    "intro": "2026.12.02 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1gd9mcGWizu9IFgV2WJUn7A",
+    "shareCode": "71af",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261202",
+    "nameZh": "骷髅堆纹理圆形地台（25毫米·04款）",
+    "nameEn": "Skull-Pile Texture Round Base (25 mm, Variant 04)",
+    "displayName": "骷髅堆纹理圆形地台（25毫米·04款）｜Skull-Pile Texture Round Base (25 mm, Variant 04)",
+    "category": "场景地台",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "骷髅堆纹理圆形地台（25毫米·04款）｜Skull-Pile Texture Round Base (25 mm, Variant 04)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含同一款25毫米圆形骷髅堆纹理地台的无支撑成品网格与预支撑打印变体；无支撑版自身包含圆形底盘和完整表面造型，不需要另配底座或拼装零件。",
+          "该模型归入“场景地台”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/texture-b103a9/gallery-01.png",
+        "alt": "骷髅堆纹理圆形地台（25毫米·04款）｜Skull-Pile Texture Round Base (25 mm, Variant 04)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a52eb92d1950262d33bb0b4f9b70325709b8add8f79146aa8326339a73838c80.png"
+      },
+      {
+        "src": "./assets/models/texture-b103a9/gallery-02.png",
+        "alt": "骷髅堆纹理圆形地台（25毫米·04款）｜Skull-Pile Texture Round Base (25 mm, Variant 04)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8ca815011977e0566d7fddcda309ffd6dd45877dfc54dfbfee24f0b037b6f117.png"
+      },
+      {
+        "src": "./assets/models/texture-b103a9/gallery-03.png",
+        "alt": "骷髅堆纹理圆形地台（25毫米·04款）｜Skull-Pile Texture Round Base (25 mm, Variant 04)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-803026c5c824d1558079e5bcf402649d768b6c98274cdf2580f0dcb7e0b9e581.png"
+      },
+      {
+        "src": "./assets/models/texture-b103a9/gallery-04.png",
+        "alt": "骷髅堆纹理圆形地台（25毫米·04款）｜Skull-Pile Texture Round Base (25 mm, Variant 04)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-35466ca24c01b300ee4a14497c0c070afaf150cfd84c80d66ab3e6bc35394a9b.png"
+      },
+      {
+        "src": "./assets/models/texture-b103a9/gallery-05.png",
+        "alt": "骷髅堆纹理圆形地台（25毫米·04款）｜Skull-Pile Texture Round Base (25 mm, Variant 04)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-70f00213251c38d9d0258869d118396d8fee557a9b94a5f1b0053f24e1f9d35f.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a2cb2989f5124cf3e7233623948d02b4e91077cb8836b87e968c1c9e24e859c4.png"
+  },
+  {
+    "id": "ouart-daily-six-20261202:thousand-sunny-43791f",
+    "publicationId": "ouart-daily-six-20261202:thousand-sunny-43791f",
+    "inventoryId": "thousand-sunny-43791f",
+    "name": "前进梅利号羊首钥匙扣挂件｜Going Merry Figurehead Keychain Charm",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "14.18 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/thousand-sunny-43791f/thousand-sunny-43791f-主图@初艺ouart.png",
+    "description": "完整发行包包含一枚可直接展示和打印的一体式前进梅利号羊首钥匙扣挂件 STL，以及一张精确同作品参考图；模型完整保留圆头、左右卷角、五官与头顶闭合挂环，无支撑版、拆分件或必要底座。原图中的金属钥匙圈和链条属于外接五金而非缺失的打印部件；父目录中的千阳号船模未纳入本包，也未被错误合并为同一作品。",
+    "intro": "2026.12.02 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1hm-dRLa6xOLxy-tg5sFNZQ",
+    "shareCode": "80c0",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261202",
+    "nameZh": "前进梅利号羊首钥匙扣挂件",
+    "nameEn": "Going Merry Figurehead Keychain Charm",
+    "displayName": "前进梅利号羊首钥匙扣挂件｜Going Merry Figurehead Keychain Charm",
+    "category": "动漫周边/钥匙扣挂件",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "前进梅利号羊首钥匙扣挂件｜Going Merry Figurehead Keychain CharmAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整发行包包含一枚可直接展示和打印的一体式前进梅利号羊首钥匙扣挂件 STL，以及一张精确同作品参考图；模型完整保留圆头、左右卷角、五官与头顶闭合挂环，无支撑版、拆分件或必要底座。原图中的金属钥匙圈和链条属于外接五金而非缺失的打印部件；父目录中的千阳号船模未纳入本包，也未被错误合并为同一作品。",
+          "该模型归入“动漫周边/钥匙扣挂件”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/thousand-sunny-43791f/gallery-02.png",
+        "alt": "前进梅利号羊首钥匙扣挂件｜Going Merry Figurehead Keychain Charm真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-0dad6fd8cacd4ad8be7abeebc22f35506ee821ae43492114a26ba99a025e02f9.png"
+      },
+      {
+        "src": "./assets/models/thousand-sunny-43791f/gallery-03.png",
+        "alt": "前进梅利号羊首钥匙扣挂件｜Going Merry Figurehead Keychain Charm真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-fa1bf730be87747d90a80d6b686e0a0bb7d44ba1c0914f2e76e55d905680d844.png"
+      },
+      {
+        "src": "./assets/models/thousand-sunny-43791f/gallery-04.png",
+        "alt": "前进梅利号羊首钥匙扣挂件｜Going Merry Figurehead Keychain Charm真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f210bdfacc6cc8acec492a44059f29c88bd7339351c3c331944d01c91fe7d88b.png"
+      },
+      {
+        "src": "./assets/models/thousand-sunny-43791f/gallery-05.png",
+        "alt": "前进梅利号羊首钥匙扣挂件｜Going Merry Figurehead Keychain Charm真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b1a4616e81215fdc39d483e064b22390f5c9e9b869bdb4461eab34ce0c1f38c0.png"
+      },
+      {
+        "src": "./assets/models/thousand-sunny-43791f/gallery-06.png",
+        "alt": "前进梅利号羊首钥匙扣挂件｜Going Merry Figurehead Keychain Charm真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-894a6b582ccc2476ec84d5620da23573f41c29c2b3810eabd894d49f5716a829.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-1019e4c3b779db136b56e8916e6f77f0e5db4a35117134cbb36f11b233dc363d.png"
+  },
+  {
     "id": "ouart-daily-six-20261201:shiva-from-final-fantasy-xvi-nomnom-183a92",
     "publicationId": "ouart-daily-six-20261201:shiva-from-final-fantasy-xvi-nomnom-183a92",
     "inventoryId": "shiva-from-final-fantasy-xvi-nomnom-183a92",

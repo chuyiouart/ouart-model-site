@@ -1,6 +1,25 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261203",
+    "date": "2026-12-03",
+    "displayDate": "2026.12.03",
+    "title": "2026.12.03｜OUART 今日2件",
+    "description": "本期共2件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-03/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-03 2模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261203:wolf-b3062d",
+      "ouart-daily-six-20261203:fast-and-furious-model-3d-print-model-2acf6b"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/1PaELGtHswiVrogRQh8MGuQ",
+    "shareCode": "9798",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-03T10:30:20+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261202",
     "date": "2026-12-02",
     "displayDate": "2026.12.02",

@@ -1,5 +1,215 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261203:wolf-b3062d",
+    "publicationId": "ouart-daily-six-20261203:wolf-b3062d",
+    "inventoryId": "wolf-b3062d",
+    "name": "狼头骨第4款（无支撑与预支撑双版本）｜Wolf Skull No. 4 (Unsupported and Presupported Versions)",
+    "date": "2026-12-03",
+    "displayDate": "2026.12.03",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "6.54 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/wolf-b3062d/wolf-b3062d-主图@初艺ouart.png",
+    "description": "完整包提供同一枚狼头骨第4款的两种实际可打印导出：一件无支撑完整头骨用于清晰展示与自行布置支撑，另一件为附带柱状支撑和底部支撑筏的预支撑版本，便于直接进入相应打印准备流程。两者是同一作品的替代版本而非两件作品；包内不含独立展示底座，也不需要额外底座或零件才能构成完整头骨题材。",
+    "intro": "2026.12.03 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1p92hKcrCo1H_1wufEr5tWg",
+    "shareCode": "5aed",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261203",
+    "nameZh": "狼头骨第4款（无支撑与预支撑双版本）",
+    "nameEn": "Wolf Skull No. 4 (Unsupported and Presupported Versions)",
+    "displayName": "狼头骨第4款（无支撑与预支撑双版本）｜Wolf Skull No. 4 (Unsupported and Presupported Versions)",
+    "category": "动物头骨模型",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "狼头骨第4款（无支撑与预支撑双版本）｜Wolf Skull No. 4 (Unsupported and Presupported Versions)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包提供同一枚狼头骨第4款的两种实际可打印导出：一件无支撑完整头骨用于清晰展示与自行布置支撑，另一件为附带柱状支撑和底部支撑筏的预支撑版本，便于直接进入相应打印准备流程。两者是同一作品的替代版本而非两件作品；包内不含独立展示底座，也不需要额外底座或零件才能构成完整头骨题材。",
+          "该模型归入“动物头骨模型”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/wolf-b3062d/gallery-01.png",
+        "alt": "狼头骨第4款（无支撑与预支撑双版本）｜Wolf Skull No. 4 (Unsupported and Presupported Versions)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-977562f21be6a73bffd638fb1519d739aa49b9a923d97161a4bab52bdcae425e.png"
+      },
+      {
+        "src": "./assets/models/wolf-b3062d/gallery-02.png",
+        "alt": "狼头骨第4款（无支撑与预支撑双版本）｜Wolf Skull No. 4 (Unsupported and Presupported Versions)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3498ad7e3f014d6284c788ed27fe1880667faedf91de82e0e0b5b73fe453f57b.png"
+      },
+      {
+        "src": "./assets/models/wolf-b3062d/gallery-03.png",
+        "alt": "狼头骨第4款（无支撑与预支撑双版本）｜Wolf Skull No. 4 (Unsupported and Presupported Versions)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-cba5471ff986e11d3c1fe0f4aebe303d6ae973998918c66dd0053470a174a668.png"
+      },
+      {
+        "src": "./assets/models/wolf-b3062d/gallery-04.png",
+        "alt": "狼头骨第4款（无支撑与预支撑双版本）｜Wolf Skull No. 4 (Unsupported and Presupported Versions)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c6f9f300d2128068fe2bdaacecd830beb0c8f429af6298bf6eb6c771e5233293.png"
+      },
+      {
+        "src": "./assets/models/wolf-b3062d/gallery-05.png",
+        "alt": "狼头骨第4款（无支撑与预支撑双版本）｜Wolf Skull No. 4 (Unsupported and Presupported Versions)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a34abaa3b9773e0d65a0b3495aadd083450d98f902071659fdcd4957c2a7d99d.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-04082a53889eb3542273e4000764b1ff8daf6975019a82a340c5aa95b7568fe2.png"
+  },
+  {
+    "id": "ouart-daily-six-20261203:fast-and-furious-model-3d-print-model-2acf6b",
+    "publicationId": "ouart-daily-six-20261203:fast-and-furious-model-3d-print-model-2acf6b",
+    "inventoryId": "fast-and-furious-model-3d-print-model-2acf6b",
+    "name": "速度与激情 多米尼克·托雷托全身像（持枪与无枪双版本）｜Fast & Furious Dominic Toretto Full Figure (Armed and Unarmed Variants)",
+    "date": "2026-12-03",
+    "displayDate": "2026.12.03",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "59.97 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/fast-and-furious-model-3d-print-model-2acf6b/fast-and-furious-model-3d-print-model-2acf6b-主图@初艺ouart.png",
+    "description": "完整包包含同一角色多米尼克·托雷托的两个自成一体全身版本：持枪版与无枪版；两版均为合并完整人物网格，站立姿态、双脚落地，无打印支撑结构，也没有必须另配的独立底座或零件。持枪内容属于该角色版本的可见造型差异，不是另一件作品。",
+    "intro": "2026.12.03 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1aw-PrLAy9lZX3M_q6nD9Eg",
+    "shareCode": "96dd",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261203",
+    "nameZh": "速度与激情 多米尼克·托雷托全身像（持枪与无枪双版本）",
+    "nameEn": "Fast & Furious Dominic Toretto Full Figure (Armed and Unarmed Variants)",
+    "displayName": "速度与激情 多米尼克·托雷托全身像（持枪与无枪双版本）｜Fast & Furious Dominic Toretto Full Figure (Armed and Unarmed Variants)",
+    "category": "人物雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "速度与激情 多米尼克·托雷托全身像（持枪与无枪双版本）｜Fast & Furious Dominic Toretto Full Figure (Armed and Unarmed Variants)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含同一角色多米尼克·托雷托的两个自成一体全身版本：持枪版与无枪版；两版均为合并完整人物网格，站立姿态、双脚落地，无打印支撑结构，也没有必须另配的独立底座或零件。持枪内容属于该角色版本的可见造型差异，不是另一件作品。",
+          "该模型归入“人物雕像”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/fast-and-furious-model-3d-print-model-2acf6b/gallery-01.png",
+        "alt": "速度与激情 多米尼克·托雷托全身像（持枪与无枪双版本）｜Fast & Furious Dominic Toretto Full Figure (Armed and Unarmed Variants)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3bfbd08db840bac128367c6b78dea538c50ee7bf8891a9a9d43d942288cd17c5.png"
+      },
+      {
+        "src": "./assets/models/fast-and-furious-model-3d-print-model-2acf6b/gallery-02.png",
+        "alt": "速度与激情 多米尼克·托雷托全身像（持枪与无枪双版本）｜Fast & Furious Dominic Toretto Full Figure (Armed and Unarmed Variants)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8a30a002a439acf4b42b97554a402f73021c333638b6da65448309d5e64c0bc1.png"
+      },
+      {
+        "src": "./assets/models/fast-and-furious-model-3d-print-model-2acf6b/gallery-03.png",
+        "alt": "速度与激情 多米尼克·托雷托全身像（持枪与无枪双版本）｜Fast & Furious Dominic Toretto Full Figure (Armed and Unarmed Variants)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-af8565095abe26b4876bfcdbbb2b8154e50f693c6f0f490de8e9cfa0ab59cf79.png"
+      },
+      {
+        "src": "./assets/models/fast-and-furious-model-3d-print-model-2acf6b/gallery-04.png",
+        "alt": "速度与激情 多米尼克·托雷托全身像（持枪与无枪双版本）｜Fast & Furious Dominic Toretto Full Figure (Armed and Unarmed Variants)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-62fdb1a657a6662abed4009aeea8b62c221341d939572e8007308c2d9746d63e.png"
+      },
+      {
+        "src": "./assets/models/fast-and-furious-model-3d-print-model-2acf6b/gallery-05.png",
+        "alt": "速度与激情 多米尼克·托雷托全身像（持枪与无枪双版本）｜Fast & Furious Dominic Toretto Full Figure (Armed and Unarmed Variants)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3a307e459cb2520d8fb21cdc37db07185812c0f48cec6763edc05dd63150cb29.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-082f1a97cdae8669bd0767e456275fc37e6f89094cf633ce75cba51ee86912d4.png"
+  },
+  {
     "id": "ouart-daily-six-20261202:178-mm-femto-hehestl-2665e6",
     "publicationId": "ouart-daily-six-20261202:178-mm-femto-hehestl-2665e6",
     "inventoryId": "178-mm-femto-hehestl-2665e6",

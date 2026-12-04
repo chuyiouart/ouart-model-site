@@ -1,5 +1,425 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261204:ecto1-fdm-b42a60",
+    "publicationId": "ouart-daily-six-20261204:ecto1-fdm-b42a60",
+    "inventoryId": "ecto1-fdm-b42a60",
+    "name": "Ecto-1主题方形钥匙扣牌｜Ecto-1 Themed Square Keychain Tag",
+    "date": "2026-12-04",
+    "displayDate": "2026.12.04",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "0.36 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/ecto1-fdm-b42a60/ecto1-fdm-b42a60-主图@初艺ouart.png",
+    "description": "完整包包含一个单体 Ecto-1 主题圆角方形钥匙扣牌 STL：牌体、顶面浮雕图案与角部挂接特征已合并为同一实际网格，无需额外打印底座、支架或装配件。它是独立钥匙扣配件，不宣称包含或代表父目录中的完整 Ecto-1 车辆模型；父目录内车辆分件及另一个 Tag 文件不在本候选包中。",
+    "intro": "2026.12.04 OUART 每日模型合集成员；本期共4件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1f3iQR_lYn2QcjFzl4Br3tw",
+    "shareCode": "7446",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261204",
+    "nameZh": "Ecto-1主题方形钥匙扣牌",
+    "nameEn": "Ecto-1 Themed Square Keychain Tag",
+    "displayName": "Ecto-1主题方形钥匙扣牌｜Ecto-1 Themed Square Keychain Tag",
+    "category": "影视主题钥匙扣",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "Ecto-1主题方形钥匙扣牌｜Ecto-1 Themed Square Keychain TagAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含一个单体 Ecto-1 主题圆角方形钥匙扣牌 STL：牌体、顶面浮雕图案与角部挂接特征已合并为同一实际网格，无需额外打印底座、支架或装配件。它是独立钥匙扣配件，不宣称包含或代表父目录中的完整 Ecto-1 车辆模型；父目录内车辆分件及另一个 Tag 文件不在本候选包中。",
+          "该模型归入“影视主题钥匙扣”，与同批其他3件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/ecto1-fdm-b42a60/gallery-01.png",
+        "alt": "Ecto-1主题方形钥匙扣牌｜Ecto-1 Themed Square Keychain Tag真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7d966384856ab46359b83735c786dfef0902d409c8f418681eca5f8ded3a563a.png"
+      },
+      {
+        "src": "./assets/models/ecto1-fdm-b42a60/gallery-02.png",
+        "alt": "Ecto-1主题方形钥匙扣牌｜Ecto-1 Themed Square Keychain Tag真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9032321ad7d6d5eabf750277af7cabbcdb5c2b654537e0a9da8734063f70aa99.png"
+      },
+      {
+        "src": "./assets/models/ecto1-fdm-b42a60/gallery-03.png",
+        "alt": "Ecto-1主题方形钥匙扣牌｜Ecto-1 Themed Square Keychain Tag真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-817e785173da5018e3a16db5bb2cd721334afe28ce7bbdabe4ce90923cbdd370.png"
+      },
+      {
+        "src": "./assets/models/ecto1-fdm-b42a60/gallery-04.png",
+        "alt": "Ecto-1主题方形钥匙扣牌｜Ecto-1 Themed Square Keychain Tag真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-6b8cc25ef42778c9be1e7d7f3186b4a88d44b7f8e873cbf20e46b0d121a84d29.png"
+      },
+      {
+        "src": "./assets/models/ecto1-fdm-b42a60/gallery-05.png",
+        "alt": "Ecto-1主题方形钥匙扣牌｜Ecto-1 Themed Square Keychain Tag真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8e90355a5abbe1231db074fe3bf6dc36376217d3262f704f4e4ec42c04c38bea.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3c3fda24d76d55671ae24a322317f85c0ca7ccec213f6a9c36795174aa8ed248.png"
+  },
+  {
+    "id": "ouart-daily-six-20261204:print-in-place-cement-mixer-3c632f",
+    "publicationId": "ouart-daily-six-20261204:print-in-place-cement-mixer-3c632f",
+    "inventoryId": "print-in-place-cement-mixer-3c632f",
+    "name": "一体打印水泥搅拌车（双比例与替换车轮套装）｜Print-in-Place Cement Mixer Truck (Two Scales with Replacement Wheels)",
+    "date": "2026-12-04",
+    "displayDate": "2026.12.04",
+    "format": "STL",
+    "fileCount": 4,
+    "size": "16.50 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/print-in-place-cement-mixer-3c632f/print-in-place-cement-mixer-3c632f-主图@初艺ouart.png",
+    "description": "完整的一体打印水泥搅拌车模型包，包含100%与60%两种同款比例版本，并附前轮、后轮替换件；替换车轮是同一作品的维修配件，不是独立作品。",
+    "intro": "2026.12.04 OUART 每日模型合集成员；本期共4件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1kOKfFldLevxTvqRB2mbVKA",
+    "shareCode": "9738",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261204",
+    "nameZh": "一体打印水泥搅拌车（双比例与替换车轮套装）",
+    "nameEn": "Print-in-Place Cement Mixer Truck (Two Scales with Replacement Wheels)",
+    "displayName": "一体打印水泥搅拌车（双比例与替换车轮套装）｜Print-in-Place Cement Mixer Truck (Two Scales with Replacement Wheels)",
+    "category": "工程车辆",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "一体打印水泥搅拌车（双比例与替换车轮套装）｜Print-in-Place Cement Mixer Truck (Two Scales with Replacement Wheels)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整的一体打印水泥搅拌车模型包，包含100%与60%两种同款比例版本，并附前轮、后轮替换件；替换车轮是同一作品的维修配件，不是独立作品。",
+          "该模型归入“工程车辆”，与同批其他3件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 4 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/print-in-place-cement-mixer-3c632f/gallery-01.png",
+        "alt": "一体打印水泥搅拌车（双比例与替换车轮套装）｜Print-in-Place Cement Mixer Truck (Two Scales with Replacement Wheels)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-750353d45d797ad1eed8b654512416c4a45cab07ab0af788c5c8e3c10641ef03.png"
+      },
+      {
+        "src": "./assets/models/print-in-place-cement-mixer-3c632f/gallery-02.png",
+        "alt": "一体打印水泥搅拌车（双比例与替换车轮套装）｜Print-in-Place Cement Mixer Truck (Two Scales with Replacement Wheels)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-76d165f9feba333090fe020fc5c470e8293790c9c0c7ff45d00c2ecd1eae0148.png"
+      },
+      {
+        "src": "./assets/models/print-in-place-cement-mixer-3c632f/gallery-03.png",
+        "alt": "一体打印水泥搅拌车（双比例与替换车轮套装）｜Print-in-Place Cement Mixer Truck (Two Scales with Replacement Wheels)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2e9afe9d124281866b04ec6388ad1b578bcca6ccd8dd834ba047b1b276178093.png"
+      },
+      {
+        "src": "./assets/models/print-in-place-cement-mixer-3c632f/gallery-04.png",
+        "alt": "一体打印水泥搅拌车（双比例与替换车轮套装）｜Print-in-Place Cement Mixer Truck (Two Scales with Replacement Wheels)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-ec65a2a1d6f30414f5abe40a3d85c09fb22780e205c29f83b28d8efc08e76679.png"
+      },
+      {
+        "src": "./assets/models/print-in-place-cement-mixer-3c632f/gallery-05.png",
+        "alt": "一体打印水泥搅拌车（双比例与替换车轮套装）｜Print-in-Place Cement Mixer Truck (Two Scales with Replacement Wheels)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f8b8609c25667b60e26cd29b1232b52afa814af9bb7a1a90310231da77545528.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-45dd2f2f79c705af0b28c75b83e804a702a59a8611643118bbdb1d96637e2283.png"
+  },
+  {
+    "id": "ouart-daily-six-20261204:snake-naga-supported-7c5522",
+    "publicationId": "ouart-daily-six-20261204:snake-naga-supported-7c5522",
+    "inventoryId": "snake-naga-supported-7c5522",
+    "name": "蛇骨娜迦（28毫米/32毫米支撑版）｜Snake Naga (28mm/32mm Supported Editions)",
+    "date": "2026-12-04",
+    "displayDate": "2026.12.04",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "81.99 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/snake-naga-supported-7c5522/snake-naga-supported-7c5522-主图@初艺ouart.png",
+    "description": "完整的蛇骨娜迦全身微缩模型包，包含28毫米与32毫米两个同作品的预支撑STL，以及各自对应的LYS工程文件；两个尺寸均为独立完整版本，未发现需要另配的底座或零件。",
+    "intro": "2026.12.04 OUART 每日模型合集成员；本期共4件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1uFdzEX7aAWE_jheRWH8vDQ",
+    "shareCode": "f58e",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261204",
+    "nameZh": "蛇骨娜迦（28毫米/32毫米支撑版）",
+    "nameEn": "Snake Naga (28mm/32mm Supported Editions)",
+    "displayName": "蛇骨娜迦（28毫米/32毫米支撑版）｜Snake Naga (28mm/32mm Supported Editions)",
+    "category": "怪物模型",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "蛇骨娜迦（28毫米/32毫米支撑版）｜Snake Naga (28mm/32mm Supported Editions)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整的蛇骨娜迦全身微缩模型包，包含28毫米与32毫米两个同作品的预支撑STL，以及各自对应的LYS工程文件；两个尺寸均为独立完整版本，未发现需要另配的底座或零件。",
+          "该模型归入“怪物模型”，与同批其他3件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/snake-naga-supported-7c5522/gallery-01.png",
+        "alt": "蛇骨娜迦（28毫米/32毫米支撑版）｜Snake Naga (28mm/32mm Supported Editions)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-eaadc0d1b277bb2ec73d248b5f2ef4b2a0725d8e7c67b0618446cb3195a3112c.png"
+      },
+      {
+        "src": "./assets/models/snake-naga-supported-7c5522/gallery-02.png",
+        "alt": "蛇骨娜迦（28毫米/32毫米支撑版）｜Snake Naga (28mm/32mm Supported Editions)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-aca663520c2c72d0d42d6d5d427f7db29182f175d0b223062667e1df19ce8194.png"
+      },
+      {
+        "src": "./assets/models/snake-naga-supported-7c5522/gallery-03.png",
+        "alt": "蛇骨娜迦（28毫米/32毫米支撑版）｜Snake Naga (28mm/32mm Supported Editions)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-fe5c56eb4cff29f7ffba7407c6199e03acb1762742b5a3a196e87672101437e3.png"
+      },
+      {
+        "src": "./assets/models/snake-naga-supported-7c5522/gallery-04.png",
+        "alt": "蛇骨娜迦（28毫米/32毫米支撑版）｜Snake Naga (28mm/32mm Supported Editions)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-4d78130937950134818bb12157f81c744dc781f552726abc3a3fd9430ecc89f9.png"
+      },
+      {
+        "src": "./assets/models/snake-naga-supported-7c5522/gallery-05.png",
+        "alt": "蛇骨娜迦（28毫米/32毫米支撑版）｜Snake Naga (28mm/32mm Supported Editions)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-461e3ef9bfd150a40de0f8a3e9f7c91f10aaf98e6360bbb2e3f278c33dfb25f8.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-724c224d57ab986551db740bee39021f96d1892621b00a95ce8271015cc98b2a.png"
+  },
+  {
+    "id": "ouart-daily-six-20261204:model-115162360513096-c0e907",
+    "publicationId": "ouart-daily-six-20261204:model-115162360513096-c0e907",
+    "inventoryId": "model-115162360513096-c0e907",
+    "name": "乔·拜登西装肖像半身像｜Joe Biden Suit Portrait Bust",
+    "date": "2026-12-04",
+    "displayDate": "2026.12.04",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "14.42 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/model-115162360513096-c0e907/model-115162360513096-c0e907-主图@初艺ouart.png",
+    "description": "完整包包含一件乔·拜登西装领带肖像半身像单体 STL 及其同作品参考图；模型的头部、颈部与肩胸连续成型，设计无需另配底座或支架，不包含父目录中的特朗普独立模型。",
+    "intro": "2026.12.04 OUART 每日模型合集成员；本期共4件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1mCKTEJ7J8rmHphUFDWJTjA",
+    "shareCode": "9be3",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261204",
+    "nameZh": "乔·拜登西装肖像半身像",
+    "nameEn": "Joe Biden Suit Portrait Bust",
+    "displayName": "乔·拜登西装肖像半身像｜Joe Biden Suit Portrait Bust",
+    "category": "名人肖像半身像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "乔·拜登西装肖像半身像｜Joe Biden Suit Portrait BustAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含一件乔·拜登西装领带肖像半身像单体 STL 及其同作品参考图；模型的头部、颈部与肩胸连续成型，设计无需另配底座或支架，不包含父目录中的特朗普独立模型。",
+          "该模型归入“名人肖像半身像”，与同批其他3件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/model-115162360513096-c0e907/gallery-02.png",
+        "alt": "乔·拜登西装肖像半身像｜Joe Biden Suit Portrait Bust真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c37bb5cfa8d2f855c79603ef3622152528ea1d2861bc34ae54a487e9d1b91edd.png"
+      },
+      {
+        "src": "./assets/models/model-115162360513096-c0e907/gallery-03.png",
+        "alt": "乔·拜登西装肖像半身像｜Joe Biden Suit Portrait Bust真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-4c7346bdec2571ee55a052535612f695cfb2a6d2c1d73273a1e72780d73bef20.png"
+      },
+      {
+        "src": "./assets/models/model-115162360513096-c0e907/gallery-04.png",
+        "alt": "乔·拜登西装肖像半身像｜Joe Biden Suit Portrait Bust真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-80143c519b1ce1b12ba734fd5638719061522e4468a5830e3267e6e1648e6f66.png"
+      },
+      {
+        "src": "./assets/models/model-115162360513096-c0e907/gallery-05.png",
+        "alt": "乔·拜登西装肖像半身像｜Joe Biden Suit Portrait Bust真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-37313c18da8440ec540ce64a7e8a8a540c2bac53bc1186f59a92f10ff149c91e.png"
+      },
+      {
+        "src": "./assets/models/model-115162360513096-c0e907/gallery-06.png",
+        "alt": "乔·拜登西装肖像半身像｜Joe Biden Suit Portrait Bust真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-1e2b32194a7350bd042d7884000a39e10611093402c5e2dc2743d9b66da7f448.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-340ded43454ac97cb6c2779932e2fb976df6a172d4137f60b107754dbba43873.png"
+  },
+  {
     "id": "ouart-daily-six-20261203:wolf-b3062d",
     "publicationId": "ouart-daily-six-20261203:wolf-b3062d",
     "inventoryId": "wolf-b3062d",

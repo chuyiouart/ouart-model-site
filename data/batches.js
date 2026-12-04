@@ -1,6 +1,27 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261204",
+    "date": "2026-12-04",
+    "displayDate": "2026.12.04",
+    "title": "2026.12.04｜OUART 今日4件",
+    "description": "本期共4件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-04/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-04 4模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261204:ecto1-fdm-b42a60",
+      "ouart-daily-six-20261204:print-in-place-cement-mixer-3c632f",
+      "ouart-daily-six-20261204:snake-naga-supported-7c5522",
+      "ouart-daily-six-20261204:model-115162360513096-c0e907"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/12gZXpioV4tWUVS0ZG6a2eQ",
+    "shareCode": "c7d1",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-04T10:30:14+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261203",
     "date": "2026-12-03",
     "displayDate": "2026.12.03",

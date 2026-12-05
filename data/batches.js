@@ -1,6 +1,24 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261205",
+    "date": "2026-12-05",
+    "displayDate": "2026.12.05",
+    "title": "2026.12.05｜OUART 今日1件",
+    "description": "本期共1件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-05/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-05 1模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261205:0319-d9febf"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/1MQ-Ou-GeCptvMtTvFFR3BQ",
+    "shareCode": "3435",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-05T10:30:57+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261204",
     "date": "2026-12-04",
     "displayDate": "2026.12.04",

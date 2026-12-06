@@ -1,5 +1,215 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261206:stretech-goals-c0936d",
+    "publicationId": "ouart-daily-six-20261206:stretech-goals-c0936d",
+    "inventoryId": "stretech-goals-c0936d",
+    "name": "标准接口全形状转换框套装｜Standard-to-All Shape Converter Set",
+    "date": "2026-12-06",
+    "displayDate": "2026.12.06",
+    "format": "STL",
+    "fileCount": 7,
+    "size": "13.99 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/stretech-goals-c0936d/stretech-goals-c0936d-主图@初艺ouart.png",
+    "description": "完整包包含七个可独立使用的标准接口转换框，分别转换为转角、十字、菱形、六边形、L形、圆形和三角形轮廓；它们是同一功能套装中的并列形状版本，不是需要叠放或拼接成单一物体的零件。",
+    "intro": "2026.12.06 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/19DZ1woWtOi6Gc6lsNqt_FA",
+    "shareCode": "ea5b",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261206",
+    "nameZh": "标准接口全形状转换框套装",
+    "nameEn": "Standard-to-All Shape Converter Set",
+    "displayName": "标准接口全形状转换框套装｜Standard-to-All Shape Converter Set",
+    "category": "科幻地形转换配件",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "标准接口全形状转换框套装｜Standard-to-All Shape Converter SetAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含七个可独立使用的标准接口转换框，分别转换为转角、十字、菱形、六边形、L形、圆形和三角形轮廓；它们是同一功能套装中的并列形状版本，不是需要叠放或拼接成单一物体的零件。",
+          "该模型归入“科幻地形转换配件”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 7 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/stretech-goals-c0936d/gallery-01.png",
+        "alt": "标准接口全形状转换框套装｜Standard-to-All Shape Converter Set真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-79ddc8ca9526a508acd39d5fc44867e8192f1fe78eeee3b47e445bf961f888e3.png"
+      },
+      {
+        "src": "./assets/models/stretech-goals-c0936d/gallery-02.png",
+        "alt": "标准接口全形状转换框套装｜Standard-to-All Shape Converter Set真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2af47971460e7d802a6f9c0e3df2d43a474d127b83e4db6762b00c308ca79329.png"
+      },
+      {
+        "src": "./assets/models/stretech-goals-c0936d/gallery-03.png",
+        "alt": "标准接口全形状转换框套装｜Standard-to-All Shape Converter Set真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f382d6d8495e61f623aff3443fb72a1dcfd7f228284f6a430c53d689f9c2622d.png"
+      },
+      {
+        "src": "./assets/models/stretech-goals-c0936d/gallery-04.png",
+        "alt": "标准接口全形状转换框套装｜Standard-to-All Shape Converter Set真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2c14d9222f8b3b59c9894b232d4eaedf5de00853d33ae5b72b61e9dfb26244da.png"
+      },
+      {
+        "src": "./assets/models/stretech-goals-c0936d/gallery-05.png",
+        "alt": "标准接口全形状转换框套装｜Standard-to-All Shape Converter Set真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-1168bb008404ee1b6ab3a7428503555dd1967c9342822e6245d354786a0c737a.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-d41127951fcd86c9624bcdaf6638195b207681e73e042d9adaceaf5c64c05ce1.png"
+  },
+  {
+    "id": "ouart-daily-six-20261206:2-bf656d",
+    "publicationId": "ouart-daily-six-20261206:2-bf656d",
+    "inventoryId": "2-bf656d",
+    "name": "75毫米美少女战士月野兔全身雕像完整分件套装｜75mm Sailor Moon Full-Figure Complete Multipart Statue Kit",
+    "date": "2026-12-06",
+    "displayDate": "2026.12.06",
+    "format": "STL",
+    "fileCount": 11,
+    "size": "372.82 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/2-bf656d/2-bf656d-主图@初艺ouart.png",
+    "description": "完整包是一件75毫米美少女战士月野兔全身雕像，共含人物主体、必要装饰底座、左右双马尾和七件飘带分件；所有11个无支撑实际网格共同组成同一展示作品并保留在同一次发行中，不把任何发束、飘带或底座另算作品。",
+    "intro": "2026.12.06 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1ZTB4It3n6NN2OqnHOfubEQ",
+    "shareCode": "4c48",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261206",
+    "nameZh": "75毫米美少女战士月野兔全身雕像完整分件套装",
+    "nameEn": "75mm Sailor Moon Full-Figure Complete Multipart Statue Kit",
+    "displayName": "75毫米美少女战士月野兔全身雕像完整分件套装｜75mm Sailor Moon Full-Figure Complete Multipart Statue Kit",
+    "category": "动漫人物全身雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "75毫米美少女战士月野兔全身雕像完整分件套装｜75mm Sailor Moon Full-Figure Complete Multipart Statue KitAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包是一件75毫米美少女战士月野兔全身雕像，共含人物主体、必要装饰底座、左右双马尾和七件飘带分件；所有11个无支撑实际网格共同组成同一展示作品并保留在同一次发行中，不把任何发束、飘带或底座另算作品。",
+          "该模型归入“动漫人物全身雕像”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 11 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/2-bf656d/gallery-01.png",
+        "alt": "75毫米美少女战士月野兔全身雕像完整分件套装｜75mm Sailor Moon Full-Figure Complete Multipart Statue Kit真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-02374b06a39b9cb7c2c82f94b7a4abfc1ddda55a4874e30423db7165899fe73d.png"
+      },
+      {
+        "src": "./assets/models/2-bf656d/gallery-02.png",
+        "alt": "75毫米美少女战士月野兔全身雕像完整分件套装｜75mm Sailor Moon Full-Figure Complete Multipart Statue Kit真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3ff180697e63f9545ad5f98341c08e81506f7c5c40f8111b87d19669b1bac889.png"
+      },
+      {
+        "src": "./assets/models/2-bf656d/gallery-03.png",
+        "alt": "75毫米美少女战士月野兔全身雕像完整分件套装｜75mm Sailor Moon Full-Figure Complete Multipart Statue Kit真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-bc351d64444df9ea4081badfb148e519ef72db27a1ff7ba188e3853132ea603d.png"
+      },
+      {
+        "src": "./assets/models/2-bf656d/gallery-04.png",
+        "alt": "75毫米美少女战士月野兔全身雕像完整分件套装｜75mm Sailor Moon Full-Figure Complete Multipart Statue Kit真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-6282163d3c4abad10a6ada892acdad0fe1e3a6d41ad49ba256e5258c2ba16cc6.png"
+      },
+      {
+        "src": "./assets/models/2-bf656d/gallery-05.png",
+        "alt": "75毫米美少女战士月野兔全身雕像完整分件套装｜75mm Sailor Moon Full-Figure Complete Multipart Statue Kit真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-64b2fd472306d94cc5b8ac183ce94845fb44c70827ff04d46995de4c99bda685.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-d8a2a0bc0ea9aca0e7fa5a774d9966bcf01385c4322f3e9a38c8d03a583b6270.png"
+  },
+  {
     "id": "ouart-daily-six-20261205:0319-d9febf",
     "publicationId": "ouart-daily-six-20261205:0319-d9febf",
     "inventoryId": "0319-d9febf",

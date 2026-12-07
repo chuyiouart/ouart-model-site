@@ -1,5 +1,110 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261207:75mm-3469bf",
+    "publicationId": "ouart-daily-six-20261207:75mm-3469bf",
+    "inventoryId": "75mm-3469bf",
+    "name": "夜之声舞者全身雕像（75毫米完整多版本包）｜Sound of Night Dancer Full-Figure Sculpture (75 mm Complete Multi-Version Package)",
+    "date": "2026-12-07",
+    "displayDate": "2026.12.07",
+    "format": "STL",
+    "fileCount": 12,
+    "size": "487.29 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/75mm-3469bf/75mm-3469bf-主图@初艺ouart.png",
+    "description": "同一件75毫米舞者全身雕像的完整制作包：包含无支撑的一体人物、一体人物连底座、人物与前后裙布及底座拆分件，以及对应的预支撑 STL 和 LYS 文件。展示版本采用实际提供的无支撑“一体人物连底座”网格；拆分、合并、带底座、无支撑和预支撑内容均是同一作品的制作变体，必须保留在同一次发布中。",
+    "intro": "2026.12.07 OUART 每日模型合集成员；本期共1件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1s8S4n_2G40l85Gd2nkzNVg",
+    "shareCode": "eac3",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261207",
+    "nameZh": "夜之声舞者全身雕像（75毫米完整多版本包）",
+    "nameEn": "Sound of Night Dancer Full-Figure Sculpture (75 mm Complete Multi-Version Package)",
+    "displayName": "夜之声舞者全身雕像（75毫米完整多版本包）｜Sound of Night Dancer Full-Figure Sculpture (75 mm Complete Multi-Version Package)",
+    "category": "舞蹈人物全身雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "夜之声舞者全身雕像（75毫米完整多版本包）｜Sound of Night Dancer Full-Figure Sculpture (75 mm Complete Multi-Version Package)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "同一件75毫米舞者全身雕像的完整制作包：包含无支撑的一体人物、一体人物连底座、人物与前后裙布及底座拆分件，以及对应的预支撑 STL 和 LYS 文件。展示版本采用实际提供的无支撑“一体人物连底座”网格；拆分、合并、带底座、无支撑和预支撑内容均是同一作品的制作变体，必须保留在同一次发布中。",
+          "该模型归入“舞蹈人物全身雕像”，作为本期单件模型独立展示。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 12 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/75mm-3469bf/gallery-01.png",
+        "alt": "夜之声舞者全身雕像（75毫米完整多版本包）｜Sound of Night Dancer Full-Figure Sculpture (75 mm Complete Multi-Version Package)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-bc1f1c3630274546c9dc6b611d6ebdfd4319d00009c6468c3e5de4f7f7cd0add.png"
+      },
+      {
+        "src": "./assets/models/75mm-3469bf/gallery-02.png",
+        "alt": "夜之声舞者全身雕像（75毫米完整多版本包）｜Sound of Night Dancer Full-Figure Sculpture (75 mm Complete Multi-Version Package)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-11dbbc1f25f2905fc576f4ba3e4a7552c34abf4e95aa001963e1e93371893cd1.png"
+      },
+      {
+        "src": "./assets/models/75mm-3469bf/gallery-03.png",
+        "alt": "夜之声舞者全身雕像（75毫米完整多版本包）｜Sound of Night Dancer Full-Figure Sculpture (75 mm Complete Multi-Version Package)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-1df165d0b2eb5f170182f2eb258a393a565f3ae17c853d94bb2059e560783f29.png"
+      },
+      {
+        "src": "./assets/models/75mm-3469bf/gallery-04.png",
+        "alt": "夜之声舞者全身雕像（75毫米完整多版本包）｜Sound of Night Dancer Full-Figure Sculpture (75 mm Complete Multi-Version Package)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3b6b53fe4bf968cd9f5f235c25241af35583d5250f356e528b7c958bad54257b.png"
+      },
+      {
+        "src": "./assets/models/75mm-3469bf/gallery-05.png",
+        "alt": "夜之声舞者全身雕像（75毫米完整多版本包）｜Sound of Night Dancer Full-Figure Sculpture (75 mm Complete Multi-Version Package)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9bb3b9af102d0fb0eda5b20a1a22fe6ecdd377a2ddd399ad41dc9db6be2a2e7d.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-e130dc493b55e595aaec636997491066d7f102a96791dd50f13898497ba58105.png"
+  },
+  {
     "id": "ouart-daily-six-20261206:stretech-goals-c0936d",
     "publicationId": "ouart-daily-six-20261206:stretech-goals-c0936d",
     "inventoryId": "stretech-goals-c0936d",

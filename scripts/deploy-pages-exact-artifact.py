@@ -92,66 +92,86 @@ def deploy(api, expected, *, clock=time.monotonic, sleep=time.sleep, emit=lambda
         if clock() >= metadata_deadline:
             raise TimeoutError('exact uploaded artifact not visible within 120 seconds')
         sleep(min(5, max(0, metadata_deadline - clock())))
-
-    proof = {'schema': 'OUART_EXACT_PAGES_ARTIFACT_V1', **expected,
+    proof = {'schema': 'OUART_EXACT_PAGES_ARTIFACT_V2', **expected,
              'artifact_digest': artifact['digest'], 'artifact_bytes': artifact['size_in_bytes'],
-             'status': 'artifact_verified'}
-    emit(proof)
-    # Getting OIDC precedes the irreversible request. Tokens never enter proofs.
-    oidc_token = api.oidc()
-    deployment_id = expected['sha']
-    page_url = 'https://chuyiouart.github.io/ouart-model-site/'
-    try:
-        result = api.request('POST', root + '/pages/deployments', {
-            'artifact_id': expected['artifact_id'],
-            'pages_build_version': expected['sha'], 'oidc_token': oidc_token})
-        deployment_id = str(result.get('id') or deployment_id)
-        page_url = result.get('page_url') or page_url
-        proof['status'] = 'deployment_submitted'
-    except ApiError as error:
-        if error.status not in (409, 429, 500, 502, 503, 504):
-            raise
-        proof['status'] = 'submission_unknown'
-    except (urllib.error.URLError, TimeoutError, ConnectionError):
-        proof['status'] = 'submission_unknown'
-    if not re.fullmatch('[A-Za-z0-9_-]{1,100}', deployment_id):
-        raise ValueError('unexpected deployment identifier')
-    if page_url.rstrip('/') != 'https://chuyiouart.github.io/ouart-model-site':
-        raise ValueError('unexpected deployment public origin')
-    proof.update(deployment_id=deployment_id, page_url=page_url)
+             'status': 'artifact_verified', 'attempt_results': []}
     emit(proof)
     deadline = clock() + 600
-    final_errors = {'deployment_failed', 'deployment_content_failed',
-                    'deployment_cancelled', 'deployment_lost'}
-    while clock() < deadline:
+    for attempt in range(1, 4):
+        if clock() >= deadline:
+            raise TimeoutError('Pages deployment recovery budget elapsed')
+        if attempt > 1:
+            current = api.request('GET', root + '/actions/artifacts/' + str(expected['artifact_id']))
+            validate_artifact(current, expected)
+            if current['digest'] != artifact['digest'] or current['size_in_bytes'] != artifact['size_in_bytes']:
+                raise ValueError('artifact changed before confirmed-failure retry')
+        oidc_token = api.oidc()
+        deployment_id = expected['sha']
+        page_url = 'https://chuyiouart.github.io/ouart-model-site/'
+        confirmed = False
+        proof['deployment_attempt'] = attempt
         try:
-            state = api.request('GET', root + '/pages/deployments/' + deployment_id)
+            result = api.request('POST', root + '/pages/deployments', {
+                'artifact_id': expected['artifact_id'],
+                'pages_build_version': expected['sha'], 'oidc_token': oidc_token})
+            confirmed = bool(result.get('id'))
+            deployment_id = str(result.get('id') or deployment_id)
+            page_url = result.get('page_url') or page_url
+            proof['status'] = 'deployment_submitted' if confirmed else 'submission_unknown'
         except ApiError as error:
-            if error.status not in (404, 429, 500, 502, 503, 504):
+            if error.status not in (409, 429, 500, 502, 503, 504):
                 raise
-            state = {'status': 'temporarily_unavailable'}
+            proof['status'] = 'submission_unknown'
         except (urllib.error.URLError, TimeoutError, ConnectionError):
-            state = {'status': 'temporarily_unavailable'}
-        observed = state.get('status')
-        proof['provider_status'] = observed
-        if observed == 'succeed':
-            proof['status'] = 'deployment_succeeded'
-            emit(proof)
-            return proof
-        if observed in final_errors:
-            proof['status'] = 'deployment_failed'
-            emit(proof)
-            raise RuntimeError('Pages terminal state: ' + str(observed))
+            proof['status'] = 'submission_unknown'
+        if not re.fullmatch('[A-Za-z0-9_-]{1,100}', deployment_id):
+            raise ValueError('unexpected deployment identifier')
+        if page_url.rstrip('/') != 'https://chuyiouart.github.io/ouart-model-site':
+            raise ValueError('unexpected deployment public origin')
+        proof.update(deployment_id=deployment_id, page_url=page_url)
         emit(proof)
-        sleep(min(5, max(0, deadline - clock())))
-    proof['status'] = 'deployment_timeout'
-    emit(proof)
-    # Cancel only the exact deployment, never create a second uncertain request.
-    try:
-        api.request('POST', root + '/pages/deployments/' + deployment_id + '/cancel')
-    except (ApiError, OSError):
-        pass
-    raise TimeoutError('Pages deployment did not succeed within 600 seconds')
+        retry_confirmed_failure = False
+        while clock() < deadline:
+            try:
+                state = api.request('GET', root + '/pages/deployments/' + deployment_id)
+            except ApiError as error:
+                if error.status not in (404, 429, 500, 502, 503, 504):
+                    raise
+                state = {'status': 'temporarily_unavailable'}
+            except (urllib.error.URLError, TimeoutError, ConnectionError):
+                state = {'status': 'temporarily_unavailable'}
+            observed = state.get('status')
+            proof['provider_status'] = observed
+            if observed == 'succeed':
+                proof['status'] = 'deployment_succeeded'
+                proof['attempt_results'].append({'attempt': attempt, 'deployment_id': deployment_id, 'status': observed})
+                emit(proof)
+                return proof
+            if observed in {'deployment_failed', 'deployment_content_failed', 'deployment_cancelled', 'deployment_lost'}:
+                proof['attempt_results'].append({'attempt': attempt, 'deployment_id': deployment_id, 'status': observed})
+                # Only an acknowledged, definitively failed deployment may be
+                # submitted again. Content/cancellation/unknown submissions stop.
+                if observed == 'deployment_failed' and confirmed and attempt < 3:
+                    proof['status'] = 'confirmed_failure_cooling_down'
+                    emit(proof)
+                    sleep(min(30 * attempt, max(0, deadline - clock())))
+                    retry_confirmed_failure = True
+                    break
+                proof['status'] = 'deployment_failed'
+                emit(proof)
+                raise RuntimeError('Pages terminal state: ' + str(observed))
+            emit(proof)
+            sleep(min(5, max(0, deadline - clock())))
+        if retry_confirmed_failure:
+            continue
+        proof['status'] = 'deployment_timeout'
+        emit(proof)
+        try:
+            api.request('POST', root + '/pages/deployments/' + deployment_id + '/cancel')
+        except (ApiError, OSError):
+            pass
+        raise TimeoutError('Pages deployment did not succeed within 600 seconds')
+    raise RuntimeError('confirmed deployment failure budget exhausted')
 
 
 def main():

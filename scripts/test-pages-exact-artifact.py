@@ -136,5 +136,42 @@ class ExactPagesTests(unittest.TestCase):
         self.assertIn('python3 scripts/test-pages-bundle.py', workflow)
         self.assertIn('python3 scripts/test-pages-exact-artifact.py', workflow)
 
+    def test_confirmed_platform_failure_retries_same_artifact_and_fresh_oidc(self):
+        api=Api();api.states=[{'status':'deployment_failed'},{'status':'succeed'}]
+        proof=self.run_deploy(api)
+        posts=[c for c in api.calls if c[0]=='POST']
+        self.assertEqual(len(posts),2)
+        self.assertEqual(api.oidc_calls,2)
+        self.assertTrue(all(c[2]['artifact_id']==EXPECTED['artifact_id'] for c in posts))
+        self.assertEqual(proof['deployment_attempt'],2)
+        self.assertEqual(len(proof['attempt_results']),2)
+
+    def test_repeated_platform_failure_stops_after_three_creates(self):
+        api=Api();api.states=[{'status':'deployment_failed'}]
+        with self.assertRaises(RuntimeError):self.run_deploy(api)
+        self.assertEqual(sum(c[0]=='POST' for c in api.calls),3)
+
+    def test_ambiguous_submission_cannot_retry_even_after_old_failure_status(self):
+        api=Api();api.post=TimeoutError('uncertain');api.states=[{'status':'deployment_failed'}]
+        with self.assertRaises(RuntimeError):self.run_deploy(api)
+        self.assertEqual(sum(c[0]=='POST' for c in api.calls),1)
+
+    def test_artifact_revalidated_before_confirmed_failure_retry(self):
+        api=Api();changed=metadata();changed['digest']='sha256:'+'c'*64
+        api.metadata=[metadata(),changed];api.states=[{'status':'deployment_failed'}]
+        with self.assertRaises(ValueError):self.run_deploy(api)
+        self.assertEqual(sum(c[0]=='POST' for c in api.calls),1)
+
+    def test_evidence_retains_failed_attempt_without_credentials(self):
+        api=Api();api.states=[{'status':'deployment_failed'},{'status':'succeed'}];rows=[]
+        self.run_deploy(api,emit=lambda row:rows.append(copy.deepcopy(row)))
+        self.assertTrue(any(r['status']=='confirmed_failure_cooling_down' for r in rows))
+        self.assertNotIn('TEST_SECRET_OIDC',str(rows))
+
+    def test_cancellation_is_never_automatically_replayed(self):
+        api=Api();api.states=[{'status':'deployment_cancelled'}]
+        with self.assertRaises(RuntimeError):self.run_deploy(api)
+        self.assertEqual(sum(c[0]=='POST' for c in api.calls),1)
+
 
 if __name__ == '__main__': unittest.main()

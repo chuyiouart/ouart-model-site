@@ -1,5 +1,215 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261209:tcdm4005-yoke-fiends-4c46a1",
+    "publicationId": "ouart-daily-six-20261209:tcdm4005-yoke-fiends-4c46a1",
+    "inventoryId": "tcdm4005-yoke-fiends-4c46a1",
+    "name": "轭魔怪二号·火炮全身模型完整包（非支撑版、支撑版及LYS工程）｜Yoke Fiend No. 2 — Cannon Full-Figure Complete Package (Unsupported, Supported and LYS Editions)",
+    "date": "2026-12-09",
+    "displayDate": "2026.12.09",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "232.96 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/tcdm4005-yoke-fiends-4c46a1/tcdm4005-yoke-fiends-4c46a1-主图@初艺ouart.png",
+    "description": "这是轭魔怪二号火炮造型的完整全身模型发行包：包含一件牛角奇幻怪物双手持火炮的完整非支撑合并STL、同造型的预支撑STL，以及对应LYS打印工程，并附三张同作品多角度原图。非支撑版本完整呈现头部、躯干、四肢、双脚、服饰护甲和已合并的火炮；支撑版本只是同一作品的打印变体，不是另一件作品。完整包应同时保留非支撑版、支撑版、LYS工程和同作品图片。",
+    "intro": "2026.12.09 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1TUdm75BRJNH-BCA3ahiDaw",
+    "shareCode": "6641",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261209",
+    "nameZh": "轭魔怪二号·火炮全身模型完整包（非支撑版、支撑版及LYS工程）",
+    "nameEn": "Yoke Fiend No. 2 — Cannon Full-Figure Complete Package (Unsupported, Supported and LYS Editions)",
+    "displayName": "轭魔怪二号·火炮全身模型完整包（非支撑版、支撑版及LYS工程）｜Yoke Fiend No. 2 — Cannon Full-Figure Complete Package (Unsupported, Supported and LYS Editions)",
+    "category": "奇幻怪物全身模型",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "轭魔怪二号·火炮全身模型完整包（非支撑版、支撑版及LYS工程）｜Yoke Fiend No. 2 — Cannon Full-Figure Complete Package (Unsupported, Supported and LYS Editions)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "这是轭魔怪二号火炮造型的完整全身模型发行包：包含一件牛角奇幻怪物双手持火炮的完整非支撑合并STL、同造型的预支撑STL，以及对应LYS打印工程，并附三张同作品多角度原图。非支撑版本完整呈现头部、躯干、四肢、双脚、服饰护甲和已合并的火炮；支撑版本只是同一作品的打印变体，不是另一件作品。完整包应同时保留非支撑版、支撑版、LYS工程和同作品图片。",
+          "该模型归入“奇幻怪物全身模型”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/tcdm4005-yoke-fiends-4c46a1/gallery-04.png",
+        "alt": "轭魔怪二号·火炮全身模型完整包（非支撑版、支撑版及LYS工程）｜Yoke Fiend No. 2 — Cannon Full-Figure Complete Package (Unsupported, Supported and LYS Editions)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-cd4800d334abef3e6b7d01dd5bfe633a39af4923ccdbe4d6935ebdc706e7d206.png"
+      },
+      {
+        "src": "./assets/models/tcdm4005-yoke-fiends-4c46a1/gallery-05.png",
+        "alt": "轭魔怪二号·火炮全身模型完整包（非支撑版、支撑版及LYS工程）｜Yoke Fiend No. 2 — Cannon Full-Figure Complete Package (Unsupported, Supported and LYS Editions)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9894fbecdec5986f65f794a0096f87069410256745ef93ca42c13a9ff66a29ec.png"
+      },
+      {
+        "src": "./assets/models/tcdm4005-yoke-fiends-4c46a1/gallery-06.png",
+        "alt": "轭魔怪二号·火炮全身模型完整包（非支撑版、支撑版及LYS工程）｜Yoke Fiend No. 2 — Cannon Full-Figure Complete Package (Unsupported, Supported and LYS Editions)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9ca1844fd12f012f19a15f5c4c16b864a8a618d73b381a8cb664436e26975088.png"
+      },
+      {
+        "src": "./assets/models/tcdm4005-yoke-fiends-4c46a1/gallery-07.png",
+        "alt": "轭魔怪二号·火炮全身模型完整包（非支撑版、支撑版及LYS工程）｜Yoke Fiend No. 2 — Cannon Full-Figure Complete Package (Unsupported, Supported and LYS Editions)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f8dbc3828a904122cd6a176bcf29c66f13faa979ca5499af5ba952ad503cba0a.png"
+      },
+      {
+        "src": "./assets/models/tcdm4005-yoke-fiends-4c46a1/gallery-08.png",
+        "alt": "轭魔怪二号·火炮全身模型完整包（非支撑版、支撑版及LYS工程）｜Yoke Fiend No. 2 — Cannon Full-Figure Complete Package (Unsupported, Supported and LYS Editions)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b3a55ada19e4be454a689ed0d9a505d9ecec960af8bd68a480f658cbca8f9b59.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-61f0fd91adf7b7e9a5d93a17249f85dd2137ef132156af84f685e472d4bb059c.png"
+  },
+  {
+    "id": "ouart-daily-six-20261209:painters-edition-e415c1",
+    "publicationId": "ouart-daily-six-20261209:painters-edition-e415c1",
+    "inventoryId": "painters-edition-e415c1",
+    "name": "沃尔特·怀特（海森堡）画师版胸像｜Walter White (Heisenberg) Painter's Edition Bust",
+    "date": "2026-12-09",
+    "displayDate": "2026.12.09",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "59.71 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/painters-edition-e415c1/painters-edition-e415c1-主图@初艺ouart.png",
+    "description": "完整分件式影视人物胸像套件，包含沃尔特·怀特（海森堡）的头部与穿衬衫、外套的胸肩躯干两件实际 STL；两件在原生坐标中准确组合，躯干带可直接展示的平切底面，无独立底座、打印支撑或额外变体。",
+    "intro": "2026.12.09 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1RksY0hSPNnJsn-kP3NxhUA",
+    "shareCode": "16ad",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261209",
+    "nameZh": "沃尔特·怀特（海森堡）画师版胸像",
+    "nameEn": "Walter White (Heisenberg) Painter's Edition Bust",
+    "displayName": "沃尔特·怀特（海森堡）画师版胸像｜Walter White (Heisenberg) Painter's Edition Bust",
+    "category": "影视人物胸像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "沃尔特·怀特（海森堡）画师版胸像｜Walter White (Heisenberg) Painter's Edition BustAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整分件式影视人物胸像套件，包含沃尔特·怀特（海森堡）的头部与穿衬衫、外套的胸肩躯干两件实际 STL；两件在原生坐标中准确组合，躯干带可直接展示的平切底面，无独立底座、打印支撑或额外变体。",
+          "该模型归入“影视人物胸像”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/painters-edition-e415c1/gallery-01.png",
+        "alt": "沃尔特·怀特（海森堡）画师版胸像｜Walter White (Heisenberg) Painter's Edition Bust真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-395a2fef1914437effe690c92b2041df61b8cbcd9ccde5837df2b41a77d7afb0.png"
+      },
+      {
+        "src": "./assets/models/painters-edition-e415c1/gallery-02.png",
+        "alt": "沃尔特·怀特（海森堡）画师版胸像｜Walter White (Heisenberg) Painter's Edition Bust真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b6ba7e2beaf371904873dc91f97eed74dce2af029687f94f6043b3fa8de3b54d.png"
+      },
+      {
+        "src": "./assets/models/painters-edition-e415c1/gallery-03.png",
+        "alt": "沃尔特·怀特（海森堡）画师版胸像｜Walter White (Heisenberg) Painter's Edition Bust真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-73d171ddd1408f1cef7ad84861690a7f7cefd43ab843bb768cbcc75e8291ce23.png"
+      },
+      {
+        "src": "./assets/models/painters-edition-e415c1/gallery-04.png",
+        "alt": "沃尔特·怀特（海森堡）画师版胸像｜Walter White (Heisenberg) Painter's Edition Bust真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-81ea637ec517e85389a182c90bc8de32d2b23cc57821563cda6f7135cb40aa27.png"
+      },
+      {
+        "src": "./assets/models/painters-edition-e415c1/gallery-05.png",
+        "alt": "沃尔特·怀特（海森堡）画师版胸像｜Walter White (Heisenberg) Painter's Edition Bust真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b8ca06cf4116f4343d07cdcfb43c8231dbe25b27472ec8c2b873fc10aa339709.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9b0ff8bbe6176cff7190bd57fe9ea8a5a5ee471ce12daec7d85afc12eddfb911.png"
+  },
+  {
     "id": "ouart-daily-six-20261208:gigi-hehestl-7f3dc0",
     "publicationId": "ouart-daily-six-20261208:gigi-hehestl-7f3dc0",
     "inventoryId": "gigi-hehestl-7f3dc0",

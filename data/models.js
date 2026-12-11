@@ -1,5 +1,215 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261211:yor-forger-16def7",
+    "publicationId": "ouart-daily-six-20261211:yor-forger-16def7",
+    "inventoryId": "yor-forger-16def7",
+    "name": "约尔·福杰礼服持刺全身雕像｜Yor Forger Evening-Dress Full-Figure Statue",
+    "date": "2026-12-11",
+    "displayDate": "2026.12.11",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "191.59 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/yor-forger-16def7/yor-forger-16def7-主图@初艺ouart.png",
+    "description": "完整包包含约尔·福杰礼服造型的单一非支撑合并全身STL：头发、头部、躯干、双臂、双手刺刃、长裙、双腿与高跟鞋均已整合为一个自包含人物网格；没有独立底座、支架、拆分零件、重复支撑变体或其他角色作品。候选同时附带一份微信群文本，但它不是模型组件。",
+    "intro": "2026.12.11 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1fqP8Lqeky4S66OQ2myMACw",
+    "shareCode": "f27e",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261211",
+    "nameZh": "约尔·福杰礼服持刺全身雕像",
+    "nameEn": "Yor Forger Evening-Dress Full-Figure Statue",
+    "displayName": "约尔·福杰礼服持刺全身雕像｜Yor Forger Evening-Dress Full-Figure Statue",
+    "category": "动漫人物全身雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "约尔·福杰礼服持刺全身雕像｜Yor Forger Evening-Dress Full-Figure StatueAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含约尔·福杰礼服造型的单一非支撑合并全身STL：头发、头部、躯干、双臂、双手刺刃、长裙、双腿与高跟鞋均已整合为一个自包含人物网格；没有独立底座、支架、拆分零件、重复支撑变体或其他角色作品。候选同时附带一份微信群文本，但它不是模型组件。",
+          "该模型归入“动漫人物全身雕像”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/yor-forger-16def7/gallery-01.png",
+        "alt": "约尔·福杰礼服持刺全身雕像｜Yor Forger Evening-Dress Full-Figure Statue真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-316aeabcf35b55d2d188e9ab3ecc8aaf24b941556d3713376a25ad7784b0d7f5.png"
+      },
+      {
+        "src": "./assets/models/yor-forger-16def7/gallery-02.png",
+        "alt": "约尔·福杰礼服持刺全身雕像｜Yor Forger Evening-Dress Full-Figure Statue真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-05f071d408838206ce6ea71aad164eb6e2d888826989637919dd49d2574efd4f.png"
+      },
+      {
+        "src": "./assets/models/yor-forger-16def7/gallery-03.png",
+        "alt": "约尔·福杰礼服持刺全身雕像｜Yor Forger Evening-Dress Full-Figure Statue真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2d4dd369bf56792ab6244ac9b4f034a9b8c7f5e8f5eb86f3f6a434efbc523711.png"
+      },
+      {
+        "src": "./assets/models/yor-forger-16def7/gallery-04.png",
+        "alt": "约尔·福杰礼服持刺全身雕像｜Yor Forger Evening-Dress Full-Figure Statue真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c9bcea1c5637dcb9d5998900106eb421a28ab504188374d69eafa687cbaece53.png"
+      },
+      {
+        "src": "./assets/models/yor-forger-16def7/gallery-05.png",
+        "alt": "约尔·福杰礼服持刺全身雕像｜Yor Forger Evening-Dress Full-Figure Statue真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-ffa88c7c4e5d3017912630d063dfe50645e3c97c451df25a0fe4b43174cb5f4e.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-584476354728e0df2a2afe657fae4e68fdde2f057598e5ab6a6fa2d90d736fd2.png"
+  },
+  {
+    "id": "ouart-daily-six-20261211:model-992207703592184-5af41f",
+    "publicationId": "ouart-daily-six-20261211:model-992207703592184-5af41f",
+    "inventoryId": "model-992207703592184-5af41f",
+    "name": "永恒女王玛丽卡全身雕像完整分件包｜Queen Marika Full-Figure Statue Complete Parts Package",
+    "date": "2026-12-11",
+    "displayDate": "2026.12.11",
+    "format": "STL",
+    "fileCount": 10,
+    "size": "122.78 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/model-992207703592184-5af41f/model-992207703592184-5af41f-主图@初艺ouart.png",
+    "description": "完整包包含同一件《艾尔登法环》永恒女王玛丽卡全身雕像的左右臂、上身、头部、下半身裙体和匹配底座，可按来源保留的共同原生坐标组成带底座的完整全身展示；同时保留来源附带的文字牌/水印类STL，但这些不是另一件作品，也不作为代表展示组件。",
+    "intro": "2026.12.11 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1_UhAFJT9mn-Pba_2aaX7YA",
+    "shareCode": "29f7",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261211",
+    "nameZh": "永恒女王玛丽卡全身雕像完整分件包",
+    "nameEn": "Queen Marika Full-Figure Statue Complete Parts Package",
+    "displayName": "永恒女王玛丽卡全身雕像完整分件包｜Queen Marika Full-Figure Statue Complete Parts Package",
+    "category": "游戏角色雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "永恒女王玛丽卡全身雕像完整分件包｜Queen Marika Full-Figure Statue Complete Parts PackageAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含同一件《艾尔登法环》永恒女王玛丽卡全身雕像的左右臂、上身、头部、下半身裙体和匹配底座，可按来源保留的共同原生坐标组成带底座的完整全身展示；同时保留来源附带的文字牌/水印类STL，但这些不是另一件作品，也不作为代表展示组件。",
+          "该模型归入“游戏角色雕像”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 10 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/model-992207703592184-5af41f/gallery-12.png",
+        "alt": "永恒女王玛丽卡全身雕像完整分件包｜Queen Marika Full-Figure Statue Complete Parts Package真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-e9af4ee8567d2702cf1fc907ea39ed6ef297db573fe607130adb7296300781ef.png"
+      },
+      {
+        "src": "./assets/models/model-992207703592184-5af41f/gallery-13.png",
+        "alt": "永恒女王玛丽卡全身雕像完整分件包｜Queen Marika Full-Figure Statue Complete Parts Package真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-00f9d145c5cf492929aa84ed04d4ddc63289072a5299ff3f6f6b99424c73ea1a.png"
+      },
+      {
+        "src": "./assets/models/model-992207703592184-5af41f/gallery-14.png",
+        "alt": "永恒女王玛丽卡全身雕像完整分件包｜Queen Marika Full-Figure Statue Complete Parts Package真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-d27664479b9562e8e1cdcc5017073b3c0e7391e36c290fffcf21bc9f7adec3bb.png"
+      },
+      {
+        "src": "./assets/models/model-992207703592184-5af41f/gallery-15.png",
+        "alt": "永恒女王玛丽卡全身雕像完整分件包｜Queen Marika Full-Figure Statue Complete Parts Package真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2d775878b08f9ee104a2441c42803a585a1422463c1f6f3cf6a0c2a6d5a4b605.png"
+      },
+      {
+        "src": "./assets/models/model-992207703592184-5af41f/gallery-16.png",
+        "alt": "永恒女王玛丽卡全身雕像完整分件包｜Queen Marika Full-Figure Statue Complete Parts Package真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-1c5fbc2408ef33f7b7ffc586483299dee430ccbef1a7db8b279a97a0710207cc.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b548704abc2d1b198409b30962f695e571f44330efc1fbab505fdc1f54400f9f.png"
+  },
+  {
     "id": "ouart-daily-six-20261210:no-supports-0a5d77",
     "publicationId": "ouart-daily-six-20261210:no-supports-0a5d77",
     "inventoryId": "no-supports-0a5d77",

@@ -1,6 +1,25 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261211",
+    "date": "2026-12-11",
+    "displayDate": "2026.12.11",
+    "title": "2026.12.11｜OUART 今日2件",
+    "description": "本期共2件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-11/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-11 2模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261211:yor-forger-16def7",
+      "ouart-daily-six-20261211:model-992207703592184-5af41f"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/1smQEV5AfbLu0mki2_RW5MQ",
+    "shareCode": "863c",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-11T10:30:46+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261210",
     "date": "2026-12-10",
     "displayDate": "2026.12.10",

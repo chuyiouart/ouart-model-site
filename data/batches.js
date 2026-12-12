@@ -1,6 +1,24 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261212",
+    "date": "2026-12-12",
+    "displayDate": "2026.12.12",
+    "title": "2026.12.12｜OUART 今日1件",
+    "description": "本期共1件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-12/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-12 1模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261212:camargue-horse-fight-9b6d40"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/1iq6FWwyNyW9uEQ2R25CNuQ",
+    "shareCode": "8e93",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-12T14:36:16+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261211",
     "date": "2026-12-11",
     "displayDate": "2026.12.11",

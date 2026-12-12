@@ -1,5 +1,110 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261212:camargue-horse-fight-9b6d40",
+    "publicationId": "ouart-daily-six-20261212:camargue-horse-fight-9b6d40",
+    "inventoryId": "camargue-horse-fight-9b6d40",
+    "name": "卡马格双马争斗地台雕塑｜Camargue Horse Fight Sculpture with Base",
+    "date": "2026-12-12",
+    "displayDate": "2026.12.12",
+    "format": "STL",
+    "fileCount": 6,
+    "size": "688.85 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/camargue-horse-fight-9b6d40/camargue-horse-fight-9b6d40-主图@初艺ouart.png",
+    "description": "完整包包含卡马格双马相向争斗雕塑的两匹完整马体与匹配椭圆地台，并为两匹马和地台各提供无支撑版及PS预支撑版，共6个STL；代表展示使用三件无支撑实际网格，全部支撑变体与必要地台仍保留在同一发布包中。",
+    "intro": "2026.12.12 OUART 每日模型合集成员；本期共1件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1iq6FWwyNyW9uEQ2R25CNuQ",
+    "shareCode": "8e93",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261212",
+    "nameZh": "卡马格双马争斗地台雕塑",
+    "nameEn": "Camargue Horse Fight Sculpture with Base",
+    "displayName": "卡马格双马争斗地台雕塑｜Camargue Horse Fight Sculpture with Base",
+    "category": "动物雕塑",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "卡马格双马争斗地台雕塑｜Camargue Horse Fight Sculpture with BaseAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含卡马格双马相向争斗雕塑的两匹完整马体与匹配椭圆地台，并为两匹马和地台各提供无支撑版及PS预支撑版，共6个STL；代表展示使用三件无支撑实际网格，全部支撑变体与必要地台仍保留在同一发布包中。",
+          "该模型归入“动物雕塑”，作为本期单件模型独立展示。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 6 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/camargue-horse-fight-9b6d40/gallery-01.png",
+        "alt": "卡马格双马争斗地台雕塑｜Camargue Horse Fight Sculpture with Base真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b8c8e738f1bb7d7ee5d56fbe55ebcfda9f8ae90e424ef08bc266a3f75f84e5c9.png"
+      },
+      {
+        "src": "./assets/models/camargue-horse-fight-9b6d40/gallery-02.png",
+        "alt": "卡马格双马争斗地台雕塑｜Camargue Horse Fight Sculpture with Base真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3b779e4be67f13e19c1da41fcd5b22c44c4c0c826a7ff854be95abfbc3c47ab8.png"
+      },
+      {
+        "src": "./assets/models/camargue-horse-fight-9b6d40/gallery-03.png",
+        "alt": "卡马格双马争斗地台雕塑｜Camargue Horse Fight Sculpture with Base真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-63e9516a367bb3588913335f96ee5f2ae3636ee3396d2f0b28ddb25e3d9629af.png"
+      },
+      {
+        "src": "./assets/models/camargue-horse-fight-9b6d40/gallery-04.png",
+        "alt": "卡马格双马争斗地台雕塑｜Camargue Horse Fight Sculpture with Base真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-4206c27208efaacfc0ed9f04be7f6921497fe9bc7da138eb3c73e7adf23ed218.png"
+      },
+      {
+        "src": "./assets/models/camargue-horse-fight-9b6d40/gallery-05.png",
+        "alt": "卡马格双马争斗地台雕塑｜Camargue Horse Fight Sculpture with Base真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3294be33b5fbb952f4a326226d3f1336f0a92224c42ece4e1be836a86ebc3ca9.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-76933b7d0d09ab4d2a454c8dbacfe4bde59fbd63a6aa8355b9758433a58a04f5.png"
+  },
+  {
     "id": "ouart-daily-six-20261211:yor-forger-16def7",
     "publicationId": "ouart-daily-six-20261211:yor-forger-16def7",
     "inventoryId": "yor-forger-16def7",

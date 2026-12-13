@@ -1,5 +1,110 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261213:bust-sauron-hehestl-c706a8",
+    "publicationId": "ouart-daily-six-20261213:bust-sauron-hehestl-c706a8",
+    "inventoryId": "bust-sauron-hehestl-c706a8",
+    "name": "索伦持锤半身像双底座完整套件｜Sauron Mace-Wielding Bust Complete Kit with Two Plinth Options",
+    "date": "2026-12-13",
+    "displayDate": "2026.12.13",
+    "format": "STL",
+    "fileCount": 10,
+    "size": "191.44 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/bust-sauron-hehestl-c706a8/bust-sauron-hehestl-c706a8-主图@初艺ouart.png",
+    "description": "完整交付是一件索伦持锤半身像拆件套装，包含头部、躯干、左右手臂、左右肩甲、披风、武器以及两款属于同一作品的可替换展示底座；代表性展示采用较大的 Bust_plinth_02，较小的 Bust_plinth_01 作为同包底座变体保留，不把任何带支撑文件误称为另一件作品。",
+    "intro": "2026.12.13 OUART 每日模型合集成员；本期共1件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1ewKKL0g9ZbSFgR0FMBWIeA",
+    "shareCode": "2abb",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261213",
+    "nameZh": "索伦持锤半身像双底座完整套件",
+    "nameEn": "Sauron Mace-Wielding Bust Complete Kit with Two Plinth Options",
+    "displayName": "索伦持锤半身像双底座完整套件｜Sauron Mace-Wielding Bust Complete Kit with Two Plinth Options",
+    "category": "奇幻角色半身像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "索伦持锤半身像双底座完整套件｜Sauron Mace-Wielding Bust Complete Kit with Two Plinth OptionsAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整交付是一件索伦持锤半身像拆件套装，包含头部、躯干、左右手臂、左右肩甲、披风、武器以及两款属于同一作品的可替换展示底座；代表性展示采用较大的 Bust_plinth_02，较小的 Bust_plinth_01 作为同包底座变体保留，不把任何带支撑文件误称为另一件作品。",
+          "该模型归入“奇幻角色半身像”，作为本期单件模型独立展示。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 10 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/bust-sauron-hehestl-c706a8/gallery-01.png",
+        "alt": "索伦持锤半身像双底座完整套件｜Sauron Mace-Wielding Bust Complete Kit with Two Plinth Options真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-5798428278bf9ce064724c5c13cf2a5ca45e63dd4643ae7095174038d1aa356a.png"
+      },
+      {
+        "src": "./assets/models/bust-sauron-hehestl-c706a8/gallery-02.png",
+        "alt": "索伦持锤半身像双底座完整套件｜Sauron Mace-Wielding Bust Complete Kit with Two Plinth Options真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-61634b45179a06da5b367661009639f24fe841b0caa1e3f1788705b0206d888a.png"
+      },
+      {
+        "src": "./assets/models/bust-sauron-hehestl-c706a8/gallery-03.png",
+        "alt": "索伦持锤半身像双底座完整套件｜Sauron Mace-Wielding Bust Complete Kit with Two Plinth Options真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a2c0a43453a53d1993c0a32b50f44618885cf782a6a6b53552877c11f2197e88.png"
+      },
+      {
+        "src": "./assets/models/bust-sauron-hehestl-c706a8/gallery-04.png",
+        "alt": "索伦持锤半身像双底座完整套件｜Sauron Mace-Wielding Bust Complete Kit with Two Plinth Options真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-dbc3bd69dc26b834a0c6c3689d8c681f16bb38cf1de355556166907b5ee24581.png"
+      },
+      {
+        "src": "./assets/models/bust-sauron-hehestl-c706a8/gallery-05.png",
+        "alt": "索伦持锤半身像双底座完整套件｜Sauron Mace-Wielding Bust Complete Kit with Two Plinth Options真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-da1142ff662eff66739c58cce6bb45620528acc2a2f0ae27a2ec16d74c9abc31.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-fa995a08a5765605fb87cd02ff90b75de14c28a2ea7b8fb3a3914bf5a6d684e3.png"
+  },
+  {
     "id": "ouart-daily-six-20261212:camargue-horse-fight-9b6d40",
     "publicationId": "ouart-daily-six-20261212:camargue-horse-fight-9b6d40",
     "inventoryId": "camargue-horse-fight-9b6d40",

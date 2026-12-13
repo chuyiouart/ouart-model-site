@@ -1,6 +1,24 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261213",
+    "date": "2026-12-13",
+    "displayDate": "2026.12.13",
+    "title": "2026.12.13｜OUART 今日1件",
+    "description": "本期共1件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-13/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-13 1模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261213:bust-sauron-hehestl-c706a8"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/1ewKKL0g9ZbSFgR0FMBWIeA",
+    "shareCode": "2abb",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-13T15:42:03+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261212",
     "date": "2026-12-12",
     "displayDate": "2026.12.12",

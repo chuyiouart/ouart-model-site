@@ -1,5 +1,530 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261214:trafalgar-law-den-den-mushi-one-piece-042055",
+    "publicationId": "ouart-daily-six-20261214:trafalgar-law-den-den-mushi-one-piece-042055",
+    "inventoryId": "trafalgar-law-den-den-mushi-one-piece-042055",
+    "name": "特拉法尔加·罗主题电话虫完整摆件｜Trafalgar Law Den Den Mushi Complete Figure",
+    "date": "2026-12-14",
+    "displayDate": "2026.12.14",
+    "format": "STL",
+    "fileCount": 6,
+    "size": "134.69 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/trafalgar-law-den-den-mushi-one-piece-042055/trafalgar-law-den-den-mushi-one-piece-042055-主图@初艺ouart.png",
+    "description": "《海贼王》特拉法尔加·罗主题电话虫完整摆件包，包含可直接展示的一体未切割版，以及同一作品的分件版帽子、电话虫主体、外壳、鬼哭刀和附带文字标牌；分件与一体版本均作为同一日发布中的制作选项保留。该作品是完整的非胸像电话虫造型，不把支撑版或分件误称为另一件作品。",
+    "intro": "2026.12.14 OUART 每日模型合集成员；本期共5件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1VvXEnDYidNNtVxQAq9Fezg",
+    "shareCode": "154a",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261214",
+    "nameZh": "特拉法尔加·罗主题电话虫完整摆件",
+    "nameEn": "Trafalgar Law Den Den Mushi Complete Figure",
+    "displayName": "特拉法尔加·罗主题电话虫完整摆件｜Trafalgar Law Den Den Mushi Complete Figure",
+    "category": "动漫角色摆件",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "特拉法尔加·罗主题电话虫完整摆件｜Trafalgar Law Den Den Mushi Complete FigureAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "《海贼王》特拉法尔加·罗主题电话虫完整摆件包，包含可直接展示的一体未切割版，以及同一作品的分件版帽子、电话虫主体、外壳、鬼哭刀和附带文字标牌；分件与一体版本均作为同一日发布中的制作选项保留。该作品是完整的非胸像电话虫造型，不把支撑版或分件误称为另一件作品。",
+          "该模型归入“动漫角色摆件”，与同批其他4件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 6 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/trafalgar-law-den-den-mushi-one-piece-042055/gallery-01.png",
+        "alt": "特拉法尔加·罗主题电话虫完整摆件｜Trafalgar Law Den Den Mushi Complete Figure真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-68945441457d2948a5cef53d638557e50ab07c0945bd7b73aa1b45b198f8a6b9.png"
+      },
+      {
+        "src": "./assets/models/trafalgar-law-den-den-mushi-one-piece-042055/gallery-02.png",
+        "alt": "特拉法尔加·罗主题电话虫完整摆件｜Trafalgar Law Den Den Mushi Complete Figure真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-99632749b8741d8de1d7d23748870eb7a7e77f903524cae4216ec6b291d63bf4.png"
+      },
+      {
+        "src": "./assets/models/trafalgar-law-den-den-mushi-one-piece-042055/gallery-03.png",
+        "alt": "特拉法尔加·罗主题电话虫完整摆件｜Trafalgar Law Den Den Mushi Complete Figure真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-5f1000cc28a3500b7344f8a34851050403bdd1098706e6e6d508dc780198bcfa.png"
+      },
+      {
+        "src": "./assets/models/trafalgar-law-den-den-mushi-one-piece-042055/gallery-04.png",
+        "alt": "特拉法尔加·罗主题电话虫完整摆件｜Trafalgar Law Den Den Mushi Complete Figure真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-0a4c4ad8dd110a4799637d103db1f5e6b5adb66d0d398896edb8003544c99f9f.png"
+      },
+      {
+        "src": "./assets/models/trafalgar-law-den-den-mushi-one-piece-042055/gallery-05.png",
+        "alt": "特拉法尔加·罗主题电话虫完整摆件｜Trafalgar Law Den Den Mushi Complete Figure真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-416e958959d6bb900c8299f7ded0580c6fe9cf60a68fd3dbc7df1cfbbdf93bbb.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-14c2b6ea1f2cc11c17a5719967c704b42000f648170260836ce570bb520d2a6b.png"
+  },
+  {
+    "id": "ouart-daily-six-20261214:city-scatter-pack-two-outdoor-540046",
+    "publicationId": "ouart-daily-six-20261214:city-scatter-pack-two-outdoor-540046",
+    "inventoryId": "city-scatter-pack-two-outdoor-540046",
+    "name": "科幻城市运输箱 01｜Sci-Fi City Cargo Crate 01",
+    "date": "2026-12-14",
+    "displayDate": "2026.12.14",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "1.90 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/city-scatter-pack-two-outdoor-540046/city-scatter-pack-two-outdoor-540046-主图@初艺ouart.png",
+    "description": "完整包为一件可独立摆放的科幻城市运输箱道具，提供一体合并、未见打印支撑的STL；箱体包含封闭的顶部、底部、带加强筋的两端板，以及带铆钉、护板和格栅细节的长侧面，不需要另配底座或站架。目录中的桶、路障、垃圾桶、垃圾袋、废料箱和下水道盖均为其他独立散景作品，不属于本箱体交付。",
+    "intro": "2026.12.14 OUART 每日模型合集成员；本期共5件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1_vLnfnEoydTZxqBP8IZ-xQ",
+    "shareCode": "bb3c",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261214",
+    "nameZh": "科幻城市运输箱 01",
+    "nameEn": "Sci-Fi City Cargo Crate 01",
+    "displayName": "科幻城市运输箱 01｜Sci-Fi City Cargo Crate 01",
+    "category": "科幻城市散景道具",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "科幻城市运输箱 01｜Sci-Fi City Cargo Crate 01AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包为一件可独立摆放的科幻城市运输箱道具，提供一体合并、未见打印支撑的STL；箱体包含封闭的顶部、底部、带加强筋的两端板，以及带铆钉、护板和格栅细节的长侧面，不需要另配底座或站架。目录中的桶、路障、垃圾桶、垃圾袋、废料箱和下水道盖均为其他独立散景作品，不属于本箱体交付。",
+          "该模型归入“科幻城市散景道具”，与同批其他4件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/city-scatter-pack-two-outdoor-540046/gallery-01.png",
+        "alt": "科幻城市运输箱 01｜Sci-Fi City Cargo Crate 01真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-0f3e8df773253c590f238f4f2b804e1d5ccd03c6d917e0931fe3f07bc996e8e8.png"
+      },
+      {
+        "src": "./assets/models/city-scatter-pack-two-outdoor-540046/gallery-02.png",
+        "alt": "科幻城市运输箱 01｜Sci-Fi City Cargo Crate 01真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-789958e384c49bd71b274e0ffda43c6cb6731c9c6b1f6f42d29c922c7e61d3d7.png"
+      },
+      {
+        "src": "./assets/models/city-scatter-pack-two-outdoor-540046/gallery-03.png",
+        "alt": "科幻城市运输箱 01｜Sci-Fi City Cargo Crate 01真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a1ea2aaa6d9905f3100cb42f52a393661807e908657554a28cd7563d6078a3ea.png"
+      },
+      {
+        "src": "./assets/models/city-scatter-pack-two-outdoor-540046/gallery-04.png",
+        "alt": "科幻城市运输箱 01｜Sci-Fi City Cargo Crate 01真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-0485fa648a41246e755b7642586f5e306ac5bc6036be8969b83d38c35673ad1b.png"
+      },
+      {
+        "src": "./assets/models/city-scatter-pack-two-outdoor-540046/gallery-05.png",
+        "alt": "科幻城市运输箱 01｜Sci-Fi City Cargo Crate 01真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-eedf7b309215a5dcf6572161da3d153fce4af2d37c75334e8169f36e970e49b5.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f817f6d02bb77c549cdd3357180a097ddd2db520d6145670b841a54c260186db.png"
+  },
+  {
+    "id": "ouart-daily-six-20261214:pixel-3d-stl-power-chainsaw-man-0be3dc",
+    "publicationId": "ouart-daily-six-20261214:pixel-3d-stl-power-chainsaw-man-0be3dc",
+    "inventoryId": "pixel-3d-stl-power-chainsaw-man-0be3dc",
+    "name": "《电锯人》帕瓦扛锤跃击全身场景模型｜Power (Chainsaw Man) Hammer-Leap Full-Figure Diorama",
+    "date": "2026-12-14",
+    "displayDate": "2026.12.14",
+    "format": "STL",
+    "fileCount": 22,
+    "size": "250.58 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/pixel-3d-stl-power-chainsaw-man-0be3dc/pixel-3d-stl-power-chainsaw-man-0be3dc-主图@初艺ouart.png",
+    "description": "完整包是一套《电锯人》帕瓦全身动态场景模型：包含身体与脸、左右腿脚和双手、左右双角、前后左右四片头发、裤装与领带、大型锤类武器的多段前后分件，以及岩石展示底座的前件、后件和定位件。所有人物、武器和底座部件共同构成同一跃击作品，并以同一次发布完整保留。",
+    "intro": "2026.12.14 OUART 每日模型合集成员；本期共5件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1cdS4Oi0k9e7WjVarZ4njKw",
+    "shareCode": "59ea",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261214",
+    "nameZh": "《电锯人》帕瓦扛锤跃击全身场景模型",
+    "nameEn": "Power (Chainsaw Man) Hammer-Leap Full-Figure Diorama",
+    "displayName": "《电锯人》帕瓦扛锤跃击全身场景模型｜Power (Chainsaw Man) Hammer-Leap Full-Figure Diorama",
+    "category": "动漫角色全身场景模型",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "《电锯人》帕瓦扛锤跃击全身场景模型｜Power (Chainsaw Man) Hammer-Leap Full-Figure DioramaAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包是一套《电锯人》帕瓦全身动态场景模型：包含身体与脸、左右腿脚和双手、左右双角、前后左右四片头发、裤装与领带、大型锤类武器的多段前后分件，以及岩石展示底座的前件、后件和定位件。所有人物、武器和底座部件共同构成同一跃击作品，并以同一次发布完整保留。",
+          "该模型归入“动漫角色全身场景模型”，与同批其他4件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 22 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/pixel-3d-stl-power-chainsaw-man-0be3dc/gallery-01.png",
+        "alt": "《电锯人》帕瓦扛锤跃击全身场景模型｜Power (Chainsaw Man) Hammer-Leap Full-Figure Diorama真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-40cd668e34938acef0876dea38f67e9b497b56e4bb5d4bfdcd705ada5d005fa3.png"
+      },
+      {
+        "src": "./assets/models/pixel-3d-stl-power-chainsaw-man-0be3dc/gallery-02.png",
+        "alt": "《电锯人》帕瓦扛锤跃击全身场景模型｜Power (Chainsaw Man) Hammer-Leap Full-Figure Diorama真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-ddb1d2643620087fc54c88c1a70a6a2ea4bc6be0806b1dc6ed726caae075577e.png"
+      },
+      {
+        "src": "./assets/models/pixel-3d-stl-power-chainsaw-man-0be3dc/gallery-03.png",
+        "alt": "《电锯人》帕瓦扛锤跃击全身场景模型｜Power (Chainsaw Man) Hammer-Leap Full-Figure Diorama真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8010c973338a123ddbba51f7b4e9b91e47de97594795b4a96bc9e91d44190859.png"
+      },
+      {
+        "src": "./assets/models/pixel-3d-stl-power-chainsaw-man-0be3dc/gallery-04.png",
+        "alt": "《电锯人》帕瓦扛锤跃击全身场景模型｜Power (Chainsaw Man) Hammer-Leap Full-Figure Diorama真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-67a2fb4e62347a3b94ac89377f03db9fff430c6b6d564de84813df706c896a05.png"
+      },
+      {
+        "src": "./assets/models/pixel-3d-stl-power-chainsaw-man-0be3dc/gallery-05.png",
+        "alt": "《电锯人》帕瓦扛锤跃击全身场景模型｜Power (Chainsaw Man) Hammer-Leap Full-Figure Diorama真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8aeee8f04e6c1c54fcfe1eb4893d48fc01fd310643abd1555b770eb6bf31ab0b.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-d3e60dcea27ed4dde0dbe42a8d52ba9fad1b8b95a0d6893c76435887428ef08b.png"
+  },
+  {
+    "id": "ouart-daily-six-20261214:scorpio-a04046",
+    "publicationId": "ouart-daily-six-20261214:scorpio-a04046",
+    "inventoryId": "scorpio-a04046",
+    "name": "天蝎座蝎形怪物全身雕像（含岩石圆形底座）｜Scorpio Scorpion Monster Full-Figure Statue with Rocky Round Base",
+    "date": "2026-12-14",
+    "displayDate": "2026.12.14",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "304.01 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/scorpio-a04046/scorpio-a04046-主图@初艺ouart.png",
+    "description": "完整包是一件天蝎座主题的奇幻蝎形怪物全身雕像，包含未见打印支撑的完整怪物主体，以及与主体在原生坐标中已形成连贯场景的岩石纹理圆形展示底座。主体与底座是同一作品不可拆分的完整交付，不应仅发布主体或把底座视为另一作品；包内没有额外角色、武器、建筑或重复支撑变体。",
+    "intro": "2026.12.14 OUART 每日模型合集成员；本期共5件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1MHpjqtjPkAhD65shZo10Iw",
+    "shareCode": "d858",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261214",
+    "nameZh": "天蝎座蝎形怪物全身雕像（含岩石圆形底座）",
+    "nameEn": "Scorpio Scorpion Monster Full-Figure Statue with Rocky Round Base",
+    "displayName": "天蝎座蝎形怪物全身雕像（含岩石圆形底座）｜Scorpio Scorpion Monster Full-Figure Statue with Rocky Round Base",
+    "category": "奇幻怪物全身雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "天蝎座蝎形怪物全身雕像（含岩石圆形底座）｜Scorpio Scorpion Monster Full-Figure Statue with Rocky Round BaseAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包是一件天蝎座主题的奇幻蝎形怪物全身雕像，包含未见打印支撑的完整怪物主体，以及与主体在原生坐标中已形成连贯场景的岩石纹理圆形展示底座。主体与底座是同一作品不可拆分的完整交付，不应仅发布主体或把底座视为另一作品；包内没有额外角色、武器、建筑或重复支撑变体。",
+          "该模型归入“奇幻怪物全身雕像”，与同批其他4件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/scorpio-a04046/gallery-01.png",
+        "alt": "天蝎座蝎形怪物全身雕像（含岩石圆形底座）｜Scorpio Scorpion Monster Full-Figure Statue with Rocky Round Base真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f069a273242faa24d65a8fe19a0bc49f9ef21f32bcc5fcf0177d410ee6cd971f.png"
+      },
+      {
+        "src": "./assets/models/scorpio-a04046/gallery-02.png",
+        "alt": "天蝎座蝎形怪物全身雕像（含岩石圆形底座）｜Scorpio Scorpion Monster Full-Figure Statue with Rocky Round Base真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-4c71872067cb44da397dc8971addaea0858a2083c5ccab1a8816b0629a6a36c8.png"
+      },
+      {
+        "src": "./assets/models/scorpio-a04046/gallery-03.png",
+        "alt": "天蝎座蝎形怪物全身雕像（含岩石圆形底座）｜Scorpio Scorpion Monster Full-Figure Statue with Rocky Round Base真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-52c9067f9725ed9b7f64f4dbb01ceb31bb5cea875a9fbeb54c502fb1c107926c.png"
+      },
+      {
+        "src": "./assets/models/scorpio-a04046/gallery-04.png",
+        "alt": "天蝎座蝎形怪物全身雕像（含岩石圆形底座）｜Scorpio Scorpion Monster Full-Figure Statue with Rocky Round Base真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b967137562a01f64c73ee867b2715090494e7543ff3740dfc65ce09b91461bdd.png"
+      },
+      {
+        "src": "./assets/models/scorpio-a04046/gallery-05.png",
+        "alt": "天蝎座蝎形怪物全身雕像（含岩石圆形底座）｜Scorpio Scorpion Monster Full-Figure Statue with Rocky Round Base真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7e22bc2344684750fa30326b1c3870c17d32d0529d8b84dd662b53a4c8927332.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9e0afa8e9631c2807bf122620d89446a4a87cee56b1097c429346fd002220ca8.png"
+  },
+  {
+    "id": "ouart-daily-six-20261214:1-6-captain-britain-hg-abe3d-bylt3d-db13c0",
+    "publicationId": "ouart-daily-six-20261214:1-6-captain-britain-hg-abe3d-bylt3d-db13c0",
+    "inventoryId": "1-6-captain-britain-hg-abe3d-bylt3d-db13c0",
+    "name": "英国队长地狱火庆典 1/6 全身雕像（含底座与完整分件）｜Captain Britain Hellfire Gala 1/6 Full-Figure Statue with Base and Complete Parts",
+    "date": "2026-12-14",
+    "displayDate": "2026.12.14",
+    "format": "STL",
+    "fileCount": 8,
+    "size": "196.82 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/1-6-captain-britain-hg-abe3d-bylt3d-db13c0/1-6-captain-britain-hg-abe3d-bylt3d-db13c0-主图@初艺ouart.png",
+    "description": "一套英国队长地狱火庆典造型的1/6全身人物雕像完整包，共8个无支撑STL：配套展示底座、头部、躯干、左右手臂、腿部主体以及左右腿分件。全部部件共同组成同一件带底座的完整全身作品，应在同一次发布中完整保留，不能把任何肢体分件或底座单独描述为成品。",
+    "intro": "2026.12.14 OUART 每日模型合集成员；本期共5件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1uftSRak9vx7n_UT-qnUNNg",
+    "shareCode": "24a3",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261214",
+    "nameZh": "英国队长地狱火庆典 1/6 全身雕像（含底座与完整分件）",
+    "nameEn": "Captain Britain Hellfire Gala 1/6 Full-Figure Statue with Base and Complete Parts",
+    "displayName": "英国队长地狱火庆典 1/6 全身雕像（含底座与完整分件）｜Captain Britain Hellfire Gala 1/6 Full-Figure Statue with Base and Complete Parts",
+    "category": "超级英雄全身人物雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "英国队长地狱火庆典 1/6 全身雕像（含底座与完整分件）｜Captain Britain Hellfire Gala 1/6 Full-Figure Statue with Base and Complete PartsAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "一套英国队长地狱火庆典造型的1/6全身人物雕像完整包，共8个无支撑STL：配套展示底座、头部、躯干、左右手臂、腿部主体以及左右腿分件。全部部件共同组成同一件带底座的完整全身作品，应在同一次发布中完整保留，不能把任何肢体分件或底座单独描述为成品。",
+          "该模型归入“超级英雄全身人物雕像”，与同批其他4件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 8 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/1-6-captain-britain-hg-abe3d-bylt3d-db13c0/gallery-01.png",
+        "alt": "英国队长地狱火庆典 1/6 全身雕像（含底座与完整分件）｜Captain Britain Hellfire Gala 1/6 Full-Figure Statue with Base and Complete Parts真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a6e7decc33facfdca53808f48505a19ad8d121ee39dd1dc1199d12d0dc5af2b3.png"
+      },
+      {
+        "src": "./assets/models/1-6-captain-britain-hg-abe3d-bylt3d-db13c0/gallery-02.png",
+        "alt": "英国队长地狱火庆典 1/6 全身雕像（含底座与完整分件）｜Captain Britain Hellfire Gala 1/6 Full-Figure Statue with Base and Complete Parts真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-4354e58df5747444a5e11e0856d745ff79c3502b6fd8cb04e0486bfde5d76f5b.png"
+      },
+      {
+        "src": "./assets/models/1-6-captain-britain-hg-abe3d-bylt3d-db13c0/gallery-03.png",
+        "alt": "英国队长地狱火庆典 1/6 全身雕像（含底座与完整分件）｜Captain Britain Hellfire Gala 1/6 Full-Figure Statue with Base and Complete Parts真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-12d56fe13909a3861a6d917874d44afa081813050e47ad222fd6531125ceed8d.png"
+      },
+      {
+        "src": "./assets/models/1-6-captain-britain-hg-abe3d-bylt3d-db13c0/gallery-04.png",
+        "alt": "英国队长地狱火庆典 1/6 全身雕像（含底座与完整分件）｜Captain Britain Hellfire Gala 1/6 Full-Figure Statue with Base and Complete Parts真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f359935a072f57861a5d9863a5137311430ec3613fde05eb5f5a599405fc75c6.png"
+      },
+      {
+        "src": "./assets/models/1-6-captain-britain-hg-abe3d-bylt3d-db13c0/gallery-05.png",
+        "alt": "英国队长地狱火庆典 1/6 全身雕像（含底座与完整分件）｜Captain Britain Hellfire Gala 1/6 Full-Figure Statue with Base and Complete Parts真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-91ed40768e849eb66a9293f8e1c68934f6a317f96177f91354100f6626219e11.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-ad4f58887d2294e45877e1a944e97de4d8252611869263324741215da8b9288b.png"
+  },
+  {
     "id": "ouart-daily-six-20261213:bust-sauron-hehestl-c706a8",
     "publicationId": "ouart-daily-six-20261213:bust-sauron-hehestl-c706a8",
     "inventoryId": "bust-sauron-hehestl-c706a8",

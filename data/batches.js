@@ -1,6 +1,28 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261214",
+    "date": "2026-12-14",
+    "displayDate": "2026.12.14",
+    "title": "2026.12.14｜OUART 今日5件",
+    "description": "本期共5件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-14/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-14 5模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261214:trafalgar-law-den-den-mushi-one-piece-042055",
+      "ouart-daily-six-20261214:city-scatter-pack-two-outdoor-540046",
+      "ouart-daily-six-20261214:pixel-3d-stl-power-chainsaw-man-0be3dc",
+      "ouart-daily-six-20261214:scorpio-a04046",
+      "ouart-daily-six-20261214:1-6-captain-britain-hg-abe3d-bylt3d-db13c0"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/1zJAj9WZE8F3gNJTXs-MMxQ",
+    "shareCode": "8805",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-14T10:30:22+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261213",
     "date": "2026-12-13",
     "displayDate": "2026.12.13",

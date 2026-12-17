@@ -1,5 +1,215 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261217:texture-d57d95",
+    "publicationId": "ouart-daily-six-20261217:texture-d57d95",
+    "inventoryId": "texture-d57d95",
+    "name": "椭圆骷髅地面纹理底座 02（含有支撑与无支撑版）｜Oval Skull Ground Texture Base 02 (Supported and Unsupported Versions)",
+    "date": "2026-12-17",
+    "displayDate": "2026.12.17",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "23.94 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/texture-d57d95/texture-d57d95-主图@初艺ouart.png",
+    "description": "一个完整的椭圆形骷髅堆地面纹理底座模型包，包含同一作品的有支撑打印版与无支撑完整打印版；两者是打印方式变体，不是需要同时装配的独立部件。",
+    "intro": "2026.12.17 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1YmSfmTvwP5YA9F_zWrxasQ",
+    "shareCode": "3e23",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261217",
+    "nameZh": "椭圆骷髅地面纹理底座 02（含有支撑与无支撑版）",
+    "nameEn": "Oval Skull Ground Texture Base 02 (Supported and Unsupported Versions)",
+    "displayName": "椭圆骷髅地面纹理底座 02（含有支撑与无支撑版）｜Oval Skull Ground Texture Base 02 (Supported and Unsupported Versions)",
+    "category": "地形与场景底座",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "椭圆骷髅地面纹理底座 02（含有支撑与无支撑版）｜Oval Skull Ground Texture Base 02 (Supported and Unsupported Versions)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "一个完整的椭圆形骷髅堆地面纹理底座模型包，包含同一作品的有支撑打印版与无支撑完整打印版；两者是打印方式变体，不是需要同时装配的独立部件。",
+          "该模型归入“地形与场景底座”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/texture-d57d95/gallery-01.png",
+        "alt": "椭圆骷髅地面纹理底座 02（含有支撑与无支撑版）｜Oval Skull Ground Texture Base 02 (Supported and Unsupported Versions)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-1bb1c2d52ff5ec82f07cf14f58cdb5928b6135abebc8d7d67c2ddabcea77eb4d.png"
+      },
+      {
+        "src": "./assets/models/texture-d57d95/gallery-02.png",
+        "alt": "椭圆骷髅地面纹理底座 02（含有支撑与无支撑版）｜Oval Skull Ground Texture Base 02 (Supported and Unsupported Versions)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c88f660911c62847c5120755da2f87a022658415dbf3fbffbd2fa77d1d0c4d9b.png"
+      },
+      {
+        "src": "./assets/models/texture-d57d95/gallery-03.png",
+        "alt": "椭圆骷髅地面纹理底座 02（含有支撑与无支撑版）｜Oval Skull Ground Texture Base 02 (Supported and Unsupported Versions)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-adc8c2dce430f50f76bad0edf556f1fb984277a7374d2adb0b113472384523c1.png"
+      },
+      {
+        "src": "./assets/models/texture-d57d95/gallery-04.png",
+        "alt": "椭圆骷髅地面纹理底座 02（含有支撑与无支撑版）｜Oval Skull Ground Texture Base 02 (Supported and Unsupported Versions)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-961fde148717a349966f20420ddb874d62fdba131fe94142b50b3503c33d9eae.png"
+      },
+      {
+        "src": "./assets/models/texture-d57d95/gallery-05.png",
+        "alt": "椭圆骷髅地面纹理底座 02（含有支撑与无支撑版）｜Oval Skull Ground Texture Base 02 (Supported and Unsupported Versions)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-ba37e0b8e0e1ed08d902a360432fe28d48a6121ea900f890ef49c450aec15c0f.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-861e51dcedd5c78380fe77409bd694cfcf49f82236c2c2303da8374cd783b90f.png"
+  },
+  {
+    "id": "ouart-daily-six-20261217:wolf-ed1fea",
+    "publicationId": "ouart-daily-six-20261217:wolf-ed1fea",
+    "inventoryId": "wolf-ed1fea",
+    "name": "狼头骨模型（无支撑版＋预支撑版）｜Wolf Skull (Unsupported + Presupported)",
+    "date": "2026-12-17",
+    "displayDate": "2026.12.17",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "5.09 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/wolf-ed1fea/wolf-ed1fea-主图@初艺ouart.png",
+    "description": "完整狼头骨模型套件，包含同一件狼头骨作品的无支撑完整模型与预支撑打印变体；该自包含头骨不需要另配底座或支架。",
+    "intro": "2026.12.17 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1xFi8AtJC-YYNQW7KIgdUUA",
+    "shareCode": "c0c0",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261217",
+    "nameZh": "狼头骨模型（无支撑版＋预支撑版）",
+    "nameEn": "Wolf Skull (Unsupported + Presupported)",
+    "displayName": "狼头骨模型（无支撑版＋预支撑版）｜Wolf Skull (Unsupported + Presupported)",
+    "category": "动物骨骼模型",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "狼头骨模型（无支撑版＋预支撑版）｜Wolf Skull (Unsupported + Presupported)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整狼头骨模型套件，包含同一件狼头骨作品的无支撑完整模型与预支撑打印变体；该自包含头骨不需要另配底座或支架。",
+          "该模型归入“动物骨骼模型”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/wolf-ed1fea/gallery-01.png",
+        "alt": "狼头骨模型（无支撑版＋预支撑版）｜Wolf Skull (Unsupported + Presupported)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f9fa000f5c735a3100ac51358985cdeff339ae971208b02e8b07cee85d36b3da.png"
+      },
+      {
+        "src": "./assets/models/wolf-ed1fea/gallery-02.png",
+        "alt": "狼头骨模型（无支撑版＋预支撑版）｜Wolf Skull (Unsupported + Presupported)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3c0a115afebb91f7144397cd18ee874968c10371dabd6456d49e671100698939.png"
+      },
+      {
+        "src": "./assets/models/wolf-ed1fea/gallery-03.png",
+        "alt": "狼头骨模型（无支撑版＋预支撑版）｜Wolf Skull (Unsupported + Presupported)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-d12e8dbe209b263710dfb6052e392670aff9fa29896083ca25e8fc4082bbcc67.png"
+      },
+      {
+        "src": "./assets/models/wolf-ed1fea/gallery-04.png",
+        "alt": "狼头骨模型（无支撑版＋预支撑版）｜Wolf Skull (Unsupported + Presupported)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-0ea6778ede74389aeb98efd27ec131aff1972ce766ae767fb7b8595f2808aea4.png"
+      },
+      {
+        "src": "./assets/models/wolf-ed1fea/gallery-05.png",
+        "alt": "狼头骨模型（无支撑版＋预支撑版）｜Wolf Skull (Unsupported + Presupported)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-0b33c5afa98ce580da2069a034eeb195699ff0a443b29c51d7b2255759e985ed.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-5f81059f6da8381f4b94f6c29ecc4276b52625198a7e6cc04fe1138115bfaca4.png"
+  },
+  {
     "id": "ouart-daily-six-20261216:model-939036427677943-433198",
     "publicationId": "ouart-daily-six-20261216:model-939036427677943-433198",
     "inventoryId": "model-939036427677943-433198",

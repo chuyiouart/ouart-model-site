@@ -1,5 +1,320 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261218:1-6-b58f5c",
+    "publicationId": "ouart-daily-six-20261218:1-6-b58f5c",
+    "inventoryId": "1-6-b58f5c",
+    "name": "戴维·琼斯胸像与底座套件｜Davy Jones Bust and Display Base Kit",
+    "date": "2026-12-18",
+    "displayDate": "2026.12.18",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "143.26 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/1-6-b58f5c/1-6-b58f5c-主图@初艺ouart.png",
+    "description": "完整包是一套戴维·琼斯角色胸像展示模型，包含完整触须面部与肩胸造型的胸像主体，以及带方形连接榫、收分支柱和分层方形台面的必要展示底座；两件共同构成一件可组装陈列的胸像作品，应作为同一日发布内容完整保留。",
+    "intro": "2026.12.18 OUART 每日模型合集成员；本期共3件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/17Aihgl2I0_KhCf8EXW4FBg",
+    "shareCode": "7b4b",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261218",
+    "nameZh": "戴维·琼斯胸像与底座套件",
+    "nameEn": "Davy Jones Bust and Display Base Kit",
+    "displayName": "戴维·琼斯胸像与底座套件｜Davy Jones Bust and Display Base Kit",
+    "category": "影视角色胸像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "戴维·琼斯胸像与底座套件｜Davy Jones Bust and Display Base KitAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包是一套戴维·琼斯角色胸像展示模型，包含完整触须面部与肩胸造型的胸像主体，以及带方形连接榫、收分支柱和分层方形台面的必要展示底座；两件共同构成一件可组装陈列的胸像作品，应作为同一日发布内容完整保留。",
+          "该模型归入“影视角色胸像”，与同批其他2件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/1-6-b58f5c/gallery-01.png",
+        "alt": "戴维·琼斯胸像与底座套件｜Davy Jones Bust and Display Base Kit真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-6f0c1ca20ca2d4988a203cd02b6f22373dcd8952c32d18acfc857c512ddb8904.png"
+      },
+      {
+        "src": "./assets/models/1-6-b58f5c/gallery-02.png",
+        "alt": "戴维·琼斯胸像与底座套件｜Davy Jones Bust and Display Base Kit真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-77bebae5b28ea41ca54f05d49866fdfe02277b4d211375feb0c135c5a82f2dd5.png"
+      },
+      {
+        "src": "./assets/models/1-6-b58f5c/gallery-03.png",
+        "alt": "戴维·琼斯胸像与底座套件｜Davy Jones Bust and Display Base Kit真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-39259ff5d0ec7a77943a021aeec7e4964fc8340a1807d751392b4662a1513950.png"
+      },
+      {
+        "src": "./assets/models/1-6-b58f5c/gallery-04.png",
+        "alt": "戴维·琼斯胸像与底座套件｜Davy Jones Bust and Display Base Kit真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-760cffadd0004bb4128a9d1775c9cdd83bc36913d2850c61bb32631709825d25.png"
+      },
+      {
+        "src": "./assets/models/1-6-b58f5c/gallery-05.png",
+        "alt": "戴维·琼斯胸像与底座套件｜Davy Jones Bust and Display Base Kit真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2aaab0112c6f17df0ec29b7169d1abdbfd9b61cc020b15baaee48f595b997468.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a4bdd36b6e522c689aa90ae9da643b52cb75d45a11f2bb9b0901560c57610bf1.png"
+  },
+  {
+    "id": "ouart-daily-six-20261218:files-b71640",
+    "publicationId": "ouart-daily-six-20261218:files-b71640",
+    "inventoryId": "files-b71640",
+    "name": "镂空字母 M｜Openwork Letter M",
+    "date": "2026-12-18",
+    "displayDate": "2026.12.18",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "1.82 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/files-b71640/files-b71640-主图@初艺ouart.png",
+    "description": "完整的单件镂空字母 M 装饰模型；模型本体已包含完整字形与厚度，可竖直展示，不需要另配底座、支架或其他零件。",
+    "intro": "2026.12.18 OUART 每日模型合集成员；本期共3件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/12fYu5NwyZ4KC24DTgItwQg",
+    "shareCode": "febf",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261218",
+    "nameZh": "镂空字母 M",
+    "nameEn": "Openwork Letter M",
+    "displayName": "镂空字母 M｜Openwork Letter M",
+    "category": "字母装饰",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "镂空字母 M｜Openwork Letter MAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整的单件镂空字母 M 装饰模型；模型本体已包含完整字形与厚度，可竖直展示，不需要另配底座、支架或其他零件。",
+          "该模型归入“字母装饰”，与同批其他2件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/files-b71640/gallery-01.png",
+        "alt": "镂空字母 M｜Openwork Letter M真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c9ba233dd9045e37611b39be0b1d13e02413de74d7723f97e4e101d68f6de717.png"
+      },
+      {
+        "src": "./assets/models/files-b71640/gallery-02.png",
+        "alt": "镂空字母 M｜Openwork Letter M真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-fa1a425a2f68d1cbc3e011b6fa27151789c319a1f8c7be9ceb96479a1d35a70b.png"
+      },
+      {
+        "src": "./assets/models/files-b71640/gallery-03.png",
+        "alt": "镂空字母 M｜Openwork Letter M真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8b3bfe3f53ce0b9327cfc15106b9dac7729d67cb6fd4fbef0bbe3e46dbe48cde.png"
+      },
+      {
+        "src": "./assets/models/files-b71640/gallery-04.png",
+        "alt": "镂空字母 M｜Openwork Letter M真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-043eca472ed0056e2983f42d14be945f44859d54a6e7e73e6e6acc0fd57fe4e5.png"
+      },
+      {
+        "src": "./assets/models/files-b71640/gallery-05.png",
+        "alt": "镂空字母 M｜Openwork Letter M真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b2fae860bb672be320360e1701e228d4606c86f47cd3ed96263040c85f907e87.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-e1a65472c7bd40065484a9b3e23e9e5fb5048d74908a334c1f5b8d751eb66e7c.png"
+  },
+  {
+    "id": "ouart-daily-six-20261218:fast-and-furious-model-3d-print-model-9cac52",
+    "publicationId": "ouart-daily-six-20261218:fast-and-furious-model-3d-print-model-9cac52",
+    "inventoryId": "fast-and-furious-model-3d-print-model-9cac52",
+    "name": "保罗·沃克交臂站姿全身像｜Paul Walker Arms-Crossed Standing Full Figure",
+    "date": "2026-12-18",
+    "displayDate": "2026.12.18",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "83.88 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/fast-and-furious-model-3d-print-model-9cac52/fast-and-furious-model-3d-print-model-9cac52-主图@初艺ouart.png",
+    "description": "完整包包含一件无支撑、不可拆分的男性交臂站姿全身人物 STL，头部、躯干、双臂、双腿和双脚均完整；双脚可自然落地，未提供也不需要独立底座或支架。父目录中的其他演员模型不属于本包。",
+    "intro": "2026.12.18 OUART 每日模型合集成员；本期共3件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1LXtryuq-053CxHRLiZ3I-g",
+    "shareCode": "3c2b",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261218",
+    "nameZh": "保罗·沃克交臂站姿全身像",
+    "nameEn": "Paul Walker Arms-Crossed Standing Full Figure",
+    "displayName": "保罗·沃克交臂站姿全身像｜Paul Walker Arms-Crossed Standing Full Figure",
+    "category": "人物全身像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "保罗·沃克交臂站姿全身像｜Paul Walker Arms-Crossed Standing Full FigureAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含一件无支撑、不可拆分的男性交臂站姿全身人物 STL，头部、躯干、双臂、双腿和双脚均完整；双脚可自然落地，未提供也不需要独立底座或支架。父目录中的其他演员模型不属于本包。",
+          "该模型归入“人物全身像”，与同批其他2件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/fast-and-furious-model-3d-print-model-9cac52/gallery-01.png",
+        "alt": "保罗·沃克交臂站姿全身像｜Paul Walker Arms-Crossed Standing Full Figure真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-cbdf2b93ee1ccc2f078035d8ce3590349c917200dddbfec82a6d10e697b33f10.png"
+      },
+      {
+        "src": "./assets/models/fast-and-furious-model-3d-print-model-9cac52/gallery-02.png",
+        "alt": "保罗·沃克交臂站姿全身像｜Paul Walker Arms-Crossed Standing Full Figure真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-becceacbb062ebd21d2dd139c5a773a7a5c14a068b9714fdf3877816ec480973.png"
+      },
+      {
+        "src": "./assets/models/fast-and-furious-model-3d-print-model-9cac52/gallery-03.png",
+        "alt": "保罗·沃克交臂站姿全身像｜Paul Walker Arms-Crossed Standing Full Figure真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-6d442a820480ff57da0cdb3c41a84f348bc654ff05a6c815c290a8c78e62fa66.png"
+      },
+      {
+        "src": "./assets/models/fast-and-furious-model-3d-print-model-9cac52/gallery-04.png",
+        "alt": "保罗·沃克交臂站姿全身像｜Paul Walker Arms-Crossed Standing Full Figure真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-12c5aa17a292abbbed44aefb4f986fbcc1006bd98c7e59e31fad2767ded2e662.png"
+      },
+      {
+        "src": "./assets/models/fast-and-furious-model-3d-print-model-9cac52/gallery-05.png",
+        "alt": "保罗·沃克交臂站姿全身像｜Paul Walker Arms-Crossed Standing Full Figure真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-54232f2a09c8b51e394cb5b8c5fc08bc4b95ad1e99b9d8852bc74c08cd5e3634.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-23aa1a679eee989ebff24752b65a03b9b26c331afdfce6017e5a34dd083aaa43.png"
+  },
+  {
     "id": "ouart-daily-six-20261217:texture-d57d95",
     "publicationId": "ouart-daily-six-20261217:texture-d57d95",
     "inventoryId": "texture-d57d95",

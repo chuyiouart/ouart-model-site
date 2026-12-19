@@ -1,5 +1,635 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261219:files-191e79",
+    "publicationId": "ouart-daily-six-20261219:files-191e79",
+    "inventoryId": "files-191e79",
+    "name": "AWM狙击步枪模型（原始版与修复版）｜AWM Sniper Rifle Model (Original and Fixed Variants)",
+    "date": "2026-12-19",
+    "displayDate": "2026.12.19",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "0.83 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/files-191e79/files-191e79-主图@初艺ouart.png",
+    "description": "完整包包含同一件AWM狙击步枪的原始版与修复版两种完整单体STL；两者是同作品变体，应在同一日发布，展示采用修复版，原始版仍保留在交付包中。",
+    "intro": "2026.12.19 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1-hXpbAB_-EI8RYIPwr-FgQ",
+    "shareCode": "afc8",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261219",
+    "nameZh": "AWM狙击步枪模型（原始版与修复版）",
+    "nameEn": "AWM Sniper Rifle Model (Original and Fixed Variants)",
+    "displayName": "AWM狙击步枪模型（原始版与修复版）｜AWM Sniper Rifle Model (Original and Fixed Variants)",
+    "category": "武器道具",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "AWM狙击步枪模型（原始版与修复版）｜AWM Sniper Rifle Model (Original and Fixed Variants)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含同一件AWM狙击步枪的原始版与修复版两种完整单体STL；两者是同作品变体，应在同一日发布，展示采用修复版，原始版仍保留在交付包中。",
+          "该模型归入“武器道具”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/files-191e79/gallery-01.png",
+        "alt": "AWM狙击步枪模型（原始版与修复版）｜AWM Sniper Rifle Model (Original and Fixed Variants)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-26a8cb513d2033aec8271e9a494ca9c278c7853ef818b38f80a85f671f0bed94.png"
+      },
+      {
+        "src": "./assets/models/files-191e79/gallery-02.png",
+        "alt": "AWM狙击步枪模型（原始版与修复版）｜AWM Sniper Rifle Model (Original and Fixed Variants)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-fc2461c66fa093a7bff44eaadbddf3d6cc343ac57ec67bb48cfeec2003ae8e20.png"
+      },
+      {
+        "src": "./assets/models/files-191e79/gallery-03.png",
+        "alt": "AWM狙击步枪模型（原始版与修复版）｜AWM Sniper Rifle Model (Original and Fixed Variants)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-69a7368496411531369971ce994cf93f10816ffedb24d1ec833c0b1c83f46a9d.png"
+      },
+      {
+        "src": "./assets/models/files-191e79/gallery-04.png",
+        "alt": "AWM狙击步枪模型（原始版与修复版）｜AWM Sniper Rifle Model (Original and Fixed Variants)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-5d129f66d17c872f31d4eb460403e93be9c5de30fd9cc8e05f27a9d8b086e9c5.png"
+      },
+      {
+        "src": "./assets/models/files-191e79/gallery-05.png",
+        "alt": "AWM狙击步枪模型（原始版与修复版）｜AWM Sniper Rifle Model (Original and Fixed Variants)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-6143bfae4d70bae24b1b553c9cfa5f94570d00d87ae5d841c2a351a1f6ece6d0.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-ccec82ccbedafd022b963f35e03af81387e3ddfec567ef8ac36c7f49302498d1.png"
+  },
+  {
+    "id": "ouart-daily-six-20261219:stretech-goals-e9c445",
+    "publicationId": "ouart-daily-six-20261219:stretech-goals-e9c445",
+    "inventoryId": "stretech-goals-e9c445",
+    "name": "科幻城区模块化围墙套件｜Sci-Fi District Walls Modular Kit",
+    "date": "2026-12-19",
+    "displayDate": "2026.12.19",
+    "format": "STL",
+    "fileCount": 8,
+    "size": "4.01 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/stretech-goals-e9c445/stretech-goals-e9c445-主图@初艺ouart.png",
+    "description": "完整包包含7款同一设计语言、同一尺度体系的科幻城区围墙模块（直墙、转角及不同轮廓变体）和1个OpenLOCK连接夹，可作为桌面场景中的模块化城区边界、防御墙或建筑隔断使用；各墙体是同一套件的可替换布局模块，不是互不相关的独立作品。",
+    "intro": "2026.12.19 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1pSou2RFc38kK6s_to8mBxg",
+    "shareCode": "a143",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261219",
+    "nameZh": "科幻城区模块化围墙套件",
+    "nameEn": "Sci-Fi District Walls Modular Kit",
+    "displayName": "科幻城区模块化围墙套件｜Sci-Fi District Walls Modular Kit",
+    "category": "建筑与场景 / 科幻地形",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "科幻城区模块化围墙套件｜Sci-Fi District Walls Modular KitAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含7款同一设计语言、同一尺度体系的科幻城区围墙模块（直墙、转角及不同轮廓变体）和1个OpenLOCK连接夹，可作为桌面场景中的模块化城区边界、防御墙或建筑隔断使用；各墙体是同一套件的可替换布局模块，不是互不相关的独立作品。",
+          "该模型归入“建筑与场景 / 科幻地形”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 8 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/stretech-goals-e9c445/gallery-01.png",
+        "alt": "科幻城区模块化围墙套件｜Sci-Fi District Walls Modular Kit真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c1aeef1588b604b639f91d6c6ad7398a7665a0bcca49043e42b3dcca215dc891.png"
+      },
+      {
+        "src": "./assets/models/stretech-goals-e9c445/gallery-02.png",
+        "alt": "科幻城区模块化围墙套件｜Sci-Fi District Walls Modular Kit真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-fc83d0d62d377382d36e3eb2285a2f147ef70c420d169c76b502999b9692aaab.png"
+      },
+      {
+        "src": "./assets/models/stretech-goals-e9c445/gallery-03.png",
+        "alt": "科幻城区模块化围墙套件｜Sci-Fi District Walls Modular Kit真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-059214527fa43d51b458e0ca4ad600124fc9c14ba53b7a740cadd03fff045d41.png"
+      },
+      {
+        "src": "./assets/models/stretech-goals-e9c445/gallery-04.png",
+        "alt": "科幻城区模块化围墙套件｜Sci-Fi District Walls Modular Kit真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-d653604076cf7ccb688901fda1ddde7c0a218334fb07a9864844ad3c5f732ea9.png"
+      },
+      {
+        "src": "./assets/models/stretech-goals-e9c445/gallery-05.png",
+        "alt": "科幻城区模块化围墙套件｜Sci-Fi District Walls Modular Kit真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-052971d7e2af44f394482a9fde50ced8bc206ff223962248fcc5203028cd5de1.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-80b1fab2cf137b58e35b88fe3aaa9368d1e4c8586d7491115dba93e2c29ed15e.png"
+  },
+  {
+    "id": "ouart-daily-six-20261219:sagittarius-028137",
+    "publicationId": "ouart-daily-six-20261219:sagittarius-028137",
+    "inventoryId": "sagittarius-028137",
+    "name": "射手座半人马弓手｜Sagittarius Centaur Archer",
+    "date": "2026-12-19",
+    "displayDate": "2026.12.19",
+    "format": "STL",
+    "fileCount": 3,
+    "size": "114.45 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/sagittarius-028137/sagittarius-028137-主图@初艺ouart.png",
+    "description": "完整三件套射手座半人马弓手雕像，包含圆形场景底座、带多足与卷曲装饰的马身下半部，以及持弓的人形上半身；三件均为同一完整作品的必要组成部分，并保留在同一发行包中。",
+    "intro": "2026.12.19 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1G8ZuuojTcMJydHpFCmdjLQ",
+    "shareCode": "7a06",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261219",
+    "nameZh": "射手座半人马弓手",
+    "nameEn": "Sagittarius Centaur Archer",
+    "displayName": "射手座半人马弓手｜Sagittarius Centaur Archer",
+    "category": "神话角色",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "射手座半人马弓手｜Sagittarius Centaur ArcherAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整三件套射手座半人马弓手雕像，包含圆形场景底座、带多足与卷曲装饰的马身下半部，以及持弓的人形上半身；三件均为同一完整作品的必要组成部分，并保留在同一发行包中。",
+          "该模型归入“神话角色”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 3 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/sagittarius-028137/gallery-01.png",
+        "alt": "射手座半人马弓手｜Sagittarius Centaur Archer真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-12d79ba8c250737b3c79ad4e012716efbb75fa7e83fd282edb9221a77863d996.png"
+      },
+      {
+        "src": "./assets/models/sagittarius-028137/gallery-02.png",
+        "alt": "射手座半人马弓手｜Sagittarius Centaur Archer真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-4ce2a303aa79ea1b308221749404539e3329b7635c94a413ba4f80eb26a623d1.png"
+      },
+      {
+        "src": "./assets/models/sagittarius-028137/gallery-03.png",
+        "alt": "射手座半人马弓手｜Sagittarius Centaur Archer真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-53aa0e87e085cfdf618310cdb56bf4140f49c58e62b2d060290c69854876208a.png"
+      },
+      {
+        "src": "./assets/models/sagittarius-028137/gallery-04.png",
+        "alt": "射手座半人马弓手｜Sagittarius Centaur Archer真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3722d35be1ef2b9e210e20c37ab319ff0ce00406fea555aa924f79f3c721a851.png"
+      },
+      {
+        "src": "./assets/models/sagittarius-028137/gallery-05.png",
+        "alt": "射手座半人马弓手｜Sagittarius Centaur Archer真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-6ab94bbc734fbd286ad5f2c562a564bd111bec719c5d2d49401e0a96d4424891.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-cc322c24daa23ce4e018d229eadfdd7b7d80dffb301d67cc84e5e5cd975bc7eb.png"
+  },
+  {
+    "id": "ouart-daily-six-20261219:75-mm-femto-hehestl-e781f4",
+    "publicationId": "ouart-daily-six-20261219:75-mm-femto-hehestl-e781f4",
+    "inventoryId": "75-mm-femto-hehestl-e781f4",
+    "name": "75毫米费姆托（格里菲斯）全身像与主题底座｜75 mm Femto (Griffith) Full Figure with Themed Base",
+    "date": "2026-12-19",
+    "displayDate": "2026.12.19",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "213.41 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/75-mm-femto-hehestl-e781f4/75-mm-femto-hehestl-e781f4-主图@初艺ouart.png",
+    "description": "完整包包含一件费姆托（格里菲斯）带翼全身主体和一件与主体原生对位的有机造型主题底座，共两件实际STL；不是仅主体、仅底座或受支撑版的描述。",
+    "intro": "2026.12.19 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1U_tZ9_hDhFGIxxXsA3EN_A",
+    "shareCode": "4680",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261219",
+    "nameZh": "75毫米费姆托（格里菲斯）全身像与主题底座",
+    "nameEn": "75 mm Femto (Griffith) Full Figure with Themed Base",
+    "displayName": "75毫米费姆托（格里菲斯）全身像与主题底座｜75 mm Femto (Griffith) Full Figure with Themed Base",
+    "category": "动漫角色雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "75毫米费姆托（格里菲斯）全身像与主题底座｜75 mm Femto (Griffith) Full Figure with Themed BaseAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含一件费姆托（格里菲斯）带翼全身主体和一件与主体原生对位的有机造型主题底座，共两件实际STL；不是仅主体、仅底座或受支撑版的描述。",
+          "该模型归入“动漫角色雕像”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/75-mm-femto-hehestl-e781f4/gallery-01.png",
+        "alt": "75毫米费姆托（格里菲斯）全身像与主题底座｜75 mm Femto (Griffith) Full Figure with Themed Base真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-e4d2fc6244bf7ad57c7c63367ef6055c50c96b2e34158e0c10495aef4b8363f4.png"
+      },
+      {
+        "src": "./assets/models/75-mm-femto-hehestl-e781f4/gallery-02.png",
+        "alt": "75毫米费姆托（格里菲斯）全身像与主题底座｜75 mm Femto (Griffith) Full Figure with Themed Base真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-00fcd1ed64a4564f25a8d6355f9348ab5b384e871a629eccc7b649c65aea02d1.png"
+      },
+      {
+        "src": "./assets/models/75-mm-femto-hehestl-e781f4/gallery-03.png",
+        "alt": "75毫米费姆托（格里菲斯）全身像与主题底座｜75 mm Femto (Griffith) Full Figure with Themed Base真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2c030ad1addfa82cb95b3abd7146d4249951eec7a144d97e7eab085d81602b50.png"
+      },
+      {
+        "src": "./assets/models/75-mm-femto-hehestl-e781f4/gallery-04.png",
+        "alt": "75毫米费姆托（格里菲斯）全身像与主题底座｜75 mm Femto (Griffith) Full Figure with Themed Base真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-fbc9e243a353256b20db91a5ab0d5f28287119d3713c9febb127a203da91f363.png"
+      },
+      {
+        "src": "./assets/models/75-mm-femto-hehestl-e781f4/gallery-05.png",
+        "alt": "75毫米费姆托（格里菲斯）全身像与主题底座｜75 mm Femto (Griffith) Full Figure with Themed Base真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9d04c3629e4085cb493b046f65439f825ff7474fd93f4f99510f5ac8e7e11a2d.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-31fd77f6e3ee719e3da4239ea3ac625c8fbf576f4604c1a23961dfd9564030fe.png"
+  },
+  {
+    "id": "ouart-daily-six-20261219:2-8e824c",
+    "publicationId": "ouart-daily-six-20261219:2-8e824c",
+    "inventoryId": "2-8e824c",
+    "name": "美少女战士月野兔全身雕像（178毫米分件版，含完整装饰底座）｜Sailor Moon Full-Figure Statue (178 mm Split Edition with Complete Decorative Base)",
+    "date": "2026-12-19",
+    "displayDate": "2026.12.19",
+    "format": "STL",
+    "fileCount": 24,
+    "size": "433.52 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/2-8e824c/2-8e824c-主图@初艺ouart.png",
+    "description": "完整的178毫米美少女战士月野兔全身雕像分件包，包含头部、刘海、双马尾、躯干、双臂、腿部、双靴、裙装、全部飘带装饰，以及由前后主体、花饰和徽章组成的完整展示底座；这些文件共同构成同一件作品，不能把靴子、裙装或底座单独当作成品。",
+    "intro": "2026.12.19 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1Oz65BL0GY1qN43fleYs38w",
+    "shareCode": "5042",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261219",
+    "nameZh": "美少女战士月野兔全身雕像（178毫米分件版，含完整装饰底座）",
+    "nameEn": "Sailor Moon Full-Figure Statue (178 mm Split Edition with Complete Decorative Base)",
+    "displayName": "美少女战士月野兔全身雕像（178毫米分件版，含完整装饰底座）｜Sailor Moon Full-Figure Statue (178 mm Split Edition with Complete Decorative Base)",
+    "category": "动漫人物雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "美少女战士月野兔全身雕像（178毫米分件版，含完整装饰底座）｜Sailor Moon Full-Figure Statue (178 mm Split Edition with Complete Decorative Base)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整的178毫米美少女战士月野兔全身雕像分件包，包含头部、刘海、双马尾、躯干、双臂、腿部、双靴、裙装、全部飘带装饰，以及由前后主体、花饰和徽章组成的完整展示底座；这些文件共同构成同一件作品，不能把靴子、裙装或底座单独当作成品。",
+          "该模型归入“动漫人物雕像”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 24 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/2-8e824c/gallery-01.png",
+        "alt": "美少女战士月野兔全身雕像（178毫米分件版，含完整装饰底座）｜Sailor Moon Full-Figure Statue (178 mm Split Edition with Complete Decorative Base)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-894d7cf73e23c243076f495978be6029a08eeb3e6de336d1ef20116956121d48.png"
+      },
+      {
+        "src": "./assets/models/2-8e824c/gallery-02.png",
+        "alt": "美少女战士月野兔全身雕像（178毫米分件版，含完整装饰底座）｜Sailor Moon Full-Figure Statue (178 mm Split Edition with Complete Decorative Base)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-6810790504a795618d7e83c0b32ede18a42af29e2bdefff4fc7f0c639e4e5d41.png"
+      },
+      {
+        "src": "./assets/models/2-8e824c/gallery-03.png",
+        "alt": "美少女战士月野兔全身雕像（178毫米分件版，含完整装饰底座）｜Sailor Moon Full-Figure Statue (178 mm Split Edition with Complete Decorative Base)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3c0e48ada4cbf8e59cd4baef5e928cb15aa1e4e801adae6c8c61dc07aa30b8de.png"
+      },
+      {
+        "src": "./assets/models/2-8e824c/gallery-04.png",
+        "alt": "美少女战士月野兔全身雕像（178毫米分件版，含完整装饰底座）｜Sailor Moon Full-Figure Statue (178 mm Split Edition with Complete Decorative Base)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-5ac679b525780c16d38a68270dd6b80d44ae5021bd67a2bfb53f4474fb28e083.png"
+      },
+      {
+        "src": "./assets/models/2-8e824c/gallery-05.png",
+        "alt": "美少女战士月野兔全身雕像（178毫米分件版，含完整装饰底座）｜Sailor Moon Full-Figure Statue (178 mm Split Edition with Complete Decorative Base)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9aa1c440caa3b5fc8a8eeb2b5806d80f2bfbdeb5125688b34001dd424ea6f443.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7b2287e29c0f707783cb4c9b0b00d42f31051694999281c946249e8aba17be19.png"
+  },
+  {
+    "id": "ouart-daily-six-20261219:tcdm4005-yoke-fiends-6eb7c9",
+    "publicationId": "ouart-daily-six-20261219:tcdm4005-yoke-fiends-6eb7c9",
+    "inventoryId": "tcdm4005-yoke-fiends-6eb7c9",
+    "name": "枷锁魔仆3（长戟兵）｜Yoke Fiend 3 (Halberd)",
+    "date": "2026-12-19",
+    "displayDate": "2026.12.19",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "235.32 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/tcdm4005-yoke-fiends-6eb7c9/tcdm4005-yoke-fiends-6eb7c9-主图@初艺ouart.png",
+    "description": "完整的奇幻重甲枷锁魔仆长戟兵全身模型包，包含同一造型的无支撑完整 STL、带打印支撑的 STL、LYS 工程文件及三张同款原始展示图；模型为持长戟的完整单体角色，并非半身像或零散武器合集。",
+    "intro": "2026.12.19 OUART 每日模型合集成员；本期共6件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1fM-zpY302u48o3uOC1Ubcw",
+    "shareCode": "86a5",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261219",
+    "nameZh": "枷锁魔仆3（长戟兵）",
+    "nameEn": "Yoke Fiend 3 (Halberd)",
+    "displayName": "枷锁魔仆3（长戟兵）｜Yoke Fiend 3 (Halberd)",
+    "category": "奇幻怪物全身人物模型",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "枷锁魔仆3（长戟兵）｜Yoke Fiend 3 (Halberd)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整的奇幻重甲枷锁魔仆长戟兵全身模型包，包含同一造型的无支撑完整 STL、带打印支撑的 STL、LYS 工程文件及三张同款原始展示图；模型为持长戟的完整单体角色，并非半身像或零散武器合集。",
+          "该模型归入“奇幻怪物全身人物模型”，与同批其他5件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/tcdm4005-yoke-fiends-6eb7c9/gallery-04.png",
+        "alt": "枷锁魔仆3（长戟兵）｜Yoke Fiend 3 (Halberd)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3ff24d1ea734a2ba856164289629a50f51bf1fd4d6022080c4dc8516e1ae0cd7.png"
+      },
+      {
+        "src": "./assets/models/tcdm4005-yoke-fiends-6eb7c9/gallery-05.png",
+        "alt": "枷锁魔仆3（长戟兵）｜Yoke Fiend 3 (Halberd)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-50144849e77ec8f5e88f4cf97b86b8f3fb26df7c6e440929315a6238e5eda78b.png"
+      },
+      {
+        "src": "./assets/models/tcdm4005-yoke-fiends-6eb7c9/gallery-06.png",
+        "alt": "枷锁魔仆3（长戟兵）｜Yoke Fiend 3 (Halberd)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-e8b92b74719f1e804e01248298ff114e3a6a6e8289b4bf0135fe008440d6c135.png"
+      },
+      {
+        "src": "./assets/models/tcdm4005-yoke-fiends-6eb7c9/gallery-07.png",
+        "alt": "枷锁魔仆3（长戟兵）｜Yoke Fiend 3 (Halberd)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-62586088e1daacf5e1194958f3c9b9e4277d32e38c0caba4b900c77d49150b4a.png"
+      },
+      {
+        "src": "./assets/models/tcdm4005-yoke-fiends-6eb7c9/gallery-08.png",
+        "alt": "枷锁魔仆3（长戟兵）｜Yoke Fiend 3 (Halberd)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9f1968885c2cfa277ddd8f74d69b7dd6f24c042404cdf8bf9acd8fc07d2cce7d.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f7888a9462e8a7712dff81c0d167026df375cad55c6fcda9880b75556542b778.png"
+  },
+  {
     "id": "ouart-daily-six-20261218:1-6-b58f5c",
     "publicationId": "ouart-daily-six-20261218:1-6-b58f5c",
     "inventoryId": "1-6-b58f5c",

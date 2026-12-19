@@ -1,6 +1,29 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261219",
+    "date": "2026-12-19",
+    "displayDate": "2026.12.19",
+    "title": "2026.12.19｜OUART 今日6件",
+    "description": "本期共6件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-19/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-19 6模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261219:files-191e79",
+      "ouart-daily-six-20261219:stretech-goals-e9c445",
+      "ouart-daily-six-20261219:sagittarius-028137",
+      "ouart-daily-six-20261219:75-mm-femto-hehestl-e781f4",
+      "ouart-daily-six-20261219:2-8e824c",
+      "ouart-daily-six-20261219:tcdm4005-yoke-fiends-6eb7c9"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/18EJ7njUtEyXjyFlJQJlmAw",
+    "shareCode": "7396",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-19T10:30:18+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261218",
     "date": "2026-12-18",
     "displayDate": "2026.12.18",

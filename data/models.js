@@ -1,5 +1,110 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261221:kawaiiox-869741",
+    "publicationId": "ouart-daily-six-20261221:kawaiiox-869741",
+    "inventoryId": "kawaiiox-869741",
+    "name": "恭喜发财新年卷轴挂饰｜Chinese New Year Good-Fortune Scroll Ornament",
+    "date": "2026-12-21",
+    "displayDate": "2026.12.21",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "7.78 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/kawaiiox-869741/kawaiiox-869741-主图@初艺ouart.png",
+    "description": "完整包为一件一体式中国新年卷轴装饰：上下卷轴、展开的卷面、祥云纹饰与“恭喜发财”祝福文字均已合并在同一实际 STL 中。它是无需另配底座或支架即可作为挂饰/摆件模型展示的完整物件；目录中另列的 Kawaii Ox 文件未包含在本候选中，也没有像素或配合接口证据表明牛形模型是该卷轴本体的必要组成件，因此不将其臆测加入装配。当前候选只有这一种实际网格版本，若后续取得同作品的支撑版或其他变体，应保留在同一发行中。",
+    "intro": "2026.12.21 OUART 每日模型合集成员；本期共1件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1hoMqnTazkq6qvfEW4M2WxQ",
+    "shareCode": "8f63",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261221",
+    "nameZh": "恭喜发财新年卷轴挂饰",
+    "nameEn": "Chinese New Year Good-Fortune Scroll Ornament",
+    "displayName": "恭喜发财新年卷轴挂饰｜Chinese New Year Good-Fortune Scroll Ornament",
+    "category": "节庆装饰挂饰",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "恭喜发财新年卷轴挂饰｜Chinese New Year Good-Fortune Scroll OrnamentAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包为一件一体式中国新年卷轴装饰：上下卷轴、展开的卷面、祥云纹饰与“恭喜发财”祝福文字均已合并在同一实际 STL 中。它是无需另配底座或支架即可作为挂饰/摆件模型展示的完整物件；目录中另列的 Kawaii Ox 文件未包含在本候选中，也没有像素或配合接口证据表明牛形模型是该卷轴本体的必要组成件，因此不将其臆测加入装配。当前候选只有这一种实际网格版本，若后续取得同作品的支撑版或其他变体，应保留在同一发行中。",
+          "该模型归入“节庆装饰挂饰”，作为本期单件模型独立展示。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/kawaiiox-869741/gallery-01.png",
+        "alt": "恭喜发财新年卷轴挂饰｜Chinese New Year Good-Fortune Scroll Ornament真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-ae6ba4fe2fcc658b73db0230a677102e5d83476acc0d65076ba9f05febc1d11f.png"
+      },
+      {
+        "src": "./assets/models/kawaiiox-869741/gallery-02.png",
+        "alt": "恭喜发财新年卷轴挂饰｜Chinese New Year Good-Fortune Scroll Ornament真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-a6133952a372c98110c150e294980ab10548768cdd5c334278effd1b5bcb5edf.png"
+      },
+      {
+        "src": "./assets/models/kawaiiox-869741/gallery-03.png",
+        "alt": "恭喜发财新年卷轴挂饰｜Chinese New Year Good-Fortune Scroll Ornament真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7c25e769b45e3b48b6125fdaf3f7e09f1d00203709c9073ba3e9d12f19ec2bfc.png"
+      },
+      {
+        "src": "./assets/models/kawaiiox-869741/gallery-04.png",
+        "alt": "恭喜发财新年卷轴挂饰｜Chinese New Year Good-Fortune Scroll Ornament真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-badc4f92d7f0e4b0c0640571716cdec053266e65a0c7791b7174d27ca57ec158.png"
+      },
+      {
+        "src": "./assets/models/kawaiiox-869741/gallery-05.png",
+        "alt": "恭喜发财新年卷轴挂饰｜Chinese New Year Good-Fortune Scroll Ornament真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8b3662b44ef375957b8e881dcc45af85b7cb8a8fad309e743fe1597049dacf0f.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-77423e0628cab5d36316b6e7b3f25756dd5e2f00e2a5a4bdfbc7f4db94549a1b.png"
+  },
+  {
     "id": "ouart-daily-six-20261220:roads-8fbb8b",
     "publicationId": "ouart-daily-six-20261220:roads-8fbb8b",
     "inventoryId": "roads-8fbb8b",

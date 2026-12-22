@@ -1,5 +1,215 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261222:kevin-home-alone-94dbdd",
+    "publicationId": "ouart-daily-six-20261222:kevin-home-alone-94dbdd",
+    "inventoryId": "kevin-home-alone-94dbdd",
+    "name": "浮雕圆角方牌钥匙扣｜Embossed Rounded-Square Keychain Tag",
+    "date": "2026-12-22",
+    "displayDate": "2026.12.22",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "0.36 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/kevin-home-alone-94dbdd/kevin-home-alone-94dbdd-主图@初艺ouart.png",
+    "description": "完整包是一件可独立打印的一体式圆角方牌钥匙扣模型：牌体、正面浮雕图形/字符、实体圆角边缘及角部穿孔均包含在同一个实际 STL 中，无需另配底座、支架或人物部件。父目录还包含 Kevin 人物雕像、肢体、道具、圣诞树、平台及其他 Tag 文件，但没有实际像素或配合接口证据证明那些内容是本钥匙扣本体的必要组成件，也不把支撑状态或同目录文件宣称为另一作品。当前候选仅提供这一实际版本；若后续确认同一钥匙扣的支撑版或明确变体，应保留在同一发行中。",
+    "intro": "2026.12.22 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1gV7hfgzDztunKmQdS66myg",
+    "shareCode": "042b",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261222",
+    "nameZh": "浮雕圆角方牌钥匙扣",
+    "nameEn": "Embossed Rounded-Square Keychain Tag",
+    "displayName": "浮雕圆角方牌钥匙扣｜Embossed Rounded-Square Keychain Tag",
+    "category": "钥匙扣与标牌",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "浮雕圆角方牌钥匙扣｜Embossed Rounded-Square Keychain TagAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包是一件可独立打印的一体式圆角方牌钥匙扣模型：牌体、正面浮雕图形/字符、实体圆角边缘及角部穿孔均包含在同一个实际 STL 中，无需另配底座、支架或人物部件。父目录还包含 Kevin 人物雕像、肢体、道具、圣诞树、平台及其他 Tag 文件，但没有实际像素或配合接口证据证明那些内容是本钥匙扣本体的必要组成件，也不把支撑状态或同目录文件宣称为另一作品。当前候选仅提供这一实际版本；若后续确认同一钥匙扣的支撑版或明确变体，应保留在同一发行中。",
+          "该模型归入“钥匙扣与标牌”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/kevin-home-alone-94dbdd/gallery-01.png",
+        "alt": "浮雕圆角方牌钥匙扣｜Embossed Rounded-Square Keychain Tag真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b98a9dd50a3b60d73d4a991a54f5c5edf320fceb6139aa65e493ebfe943202dd.png"
+      },
+      {
+        "src": "./assets/models/kevin-home-alone-94dbdd/gallery-02.png",
+        "alt": "浮雕圆角方牌钥匙扣｜Embossed Rounded-Square Keychain Tag真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-058751ed60bec1f9b12d55f3ef5cc02f947667416d758bc72f6727a822845fdd.png"
+      },
+      {
+        "src": "./assets/models/kevin-home-alone-94dbdd/gallery-03.png",
+        "alt": "浮雕圆角方牌钥匙扣｜Embossed Rounded-Square Keychain Tag真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-26c6ee0f0bcead97c4dafb5c00e9c72ecacbca1d2a99d1188e55eb50aa0f59c2.png"
+      },
+      {
+        "src": "./assets/models/kevin-home-alone-94dbdd/gallery-04.png",
+        "alt": "浮雕圆角方牌钥匙扣｜Embossed Rounded-Square Keychain Tag真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8ef25affbaa29d832e08cc1f0e246741783473fa0de25057da6b8e4c8e83749c.png"
+      },
+      {
+        "src": "./assets/models/kevin-home-alone-94dbdd/gallery-05.png",
+        "alt": "浮雕圆角方牌钥匙扣｜Embossed Rounded-Square Keychain Tag真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-43b59c99fab4cecc5618c552fad39415f3292a72f79fe6d31b6843c74a074437.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9cc0e9d2d8e426c0a917d6402217dcf05c6bbb148392b9215ec29fbe4bbac8eb.png"
+  },
+  {
+    "id": "ouart-daily-six-20261222:0319-cd226d",
+    "publicationId": "ouart-daily-six-20261222:0319-cd226d",
+    "inventoryId": "0319-cd226d",
+    "name": "律动波纹花瓶｜Groovy Vase",
+    "date": "2026-12-22",
+    "displayDate": "2026.12.22",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "4.93 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/0319-cd226d/0319-cd226d-主图@初艺ouart.png",
+    "description": "完整单件式非对称波纹花瓶模型，包含一体成型的瓶身、敞口与稳定底部；无需独立底座、支架或装配零件。交付包仅含这一件实际 STL 网格，无支撑版或拆分变体。",
+    "intro": "2026.12.22 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1m3y6ihD3qmbF69Bs15Y4Qg",
+    "shareCode": "9d91",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261222",
+    "nameZh": "律动波纹花瓶",
+    "nameEn": "Groovy Vase",
+    "displayName": "律动波纹花瓶｜Groovy Vase",
+    "category": "家居装饰 / 花瓶",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "律动波纹花瓶｜Groovy VaseAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整单件式非对称波纹花瓶模型，包含一体成型的瓶身、敞口与稳定底部；无需独立底座、支架或装配零件。交付包仅含这一件实际 STL 网格，无支撑版或拆分变体。",
+          "该模型归入“家居装饰 / 花瓶”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/0319-cd226d/gallery-01.png",
+        "alt": "律动波纹花瓶｜Groovy Vase真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c4808a1d2663afe08679d2a24848316ca15967abaf24f3fcff38134954c12d8c.png"
+      },
+      {
+        "src": "./assets/models/0319-cd226d/gallery-02.png",
+        "alt": "律动波纹花瓶｜Groovy Vase真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-693e45928c5b7fdf7179b68c792d9aac5bf581f5f495df2ef4a916e6a0c37987.png"
+      },
+      {
+        "src": "./assets/models/0319-cd226d/gallery-03.png",
+        "alt": "律动波纹花瓶｜Groovy Vase真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-fae79163cd75fdcb3ce48fa368c89172c54482330906da083f2c30c06d196b1a.png"
+      },
+      {
+        "src": "./assets/models/0319-cd226d/gallery-04.png",
+        "alt": "律动波纹花瓶｜Groovy Vase真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-4216c55e319e7b2b03eb3c905cec2f8f48aab15cefa2ed0ad5132fffb30e43fa.png"
+      },
+      {
+        "src": "./assets/models/0319-cd226d/gallery-05.png",
+        "alt": "律动波纹花瓶｜Groovy Vase真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-206af4dfd4b8fde7fcec8842ece8f5cc5e53660fb13ad7ba526953dea04ed399.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-209951f5b006896beff4f13f38d68a014f1e4b0faa433a5c2114371e3fe86b82.png"
+  },
+  {
     "id": "ouart-daily-six-20261221:kawaiiox-869741",
     "publicationId": "ouart-daily-six-20261221:kawaiiox-869741",
     "inventoryId": "kawaiiox-869741",

@@ -1,5 +1,215 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261223:demon-93211c",
+    "publicationId": "ouart-daily-six-20261223:demon-93211c",
+    "inventoryId": "demon-93211c",
+    "name": "卷曲恶魔全身模型（预支撑版）｜Curled Demon Full-Figure Model (Pre-Supported)",
+    "date": "2026-12-23",
+    "displayDate": "2026.12.23",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "67.71 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/demon-93211c/demon-93211c-主图@初艺ouart.png",
+    "description": "完整文件包包含一件卷曲姿态的奇幻恶魔全身模型，恶魔主体、密集打印支撑与底部筏层合并在一份预支撑STL中；包内没有独立展示底座、拆分肢体、无支撑版或其他角色。该包的实际价值是可直接进入打印准备流程的单体预支撑恶魔模型，而不是无支撑展示雕塑或多模型合集。",
+    "intro": "2026.12.23 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1IvT8PEwywLZvXhovIAj86Q",
+    "shareCode": "f3f4",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261223",
+    "nameZh": "卷曲恶魔全身模型（预支撑版）",
+    "nameEn": "Curled Demon Full-Figure Model (Pre-Supported)",
+    "displayName": "卷曲恶魔全身模型（预支撑版）｜Curled Demon Full-Figure Model (Pre-Supported)",
+    "category": "奇幻恶魔全身模型",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "卷曲恶魔全身模型（预支撑版）｜Curled Demon Full-Figure Model (Pre-Supported)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整文件包包含一件卷曲姿态的奇幻恶魔全身模型，恶魔主体、密集打印支撑与底部筏层合并在一份预支撑STL中；包内没有独立展示底座、拆分肢体、无支撑版或其他角色。该包的实际价值是可直接进入打印准备流程的单体预支撑恶魔模型，而不是无支撑展示雕塑或多模型合集。",
+          "该模型归入“奇幻恶魔全身模型”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/demon-93211c/gallery-01.png",
+        "alt": "卷曲恶魔全身模型（预支撑版）｜Curled Demon Full-Figure Model (Pre-Supported)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f84df7b1fb5fb126b6ba1d064d3c3335f71704fcb02b2a83a50ba2b750ffba3a.png"
+      },
+      {
+        "src": "./assets/models/demon-93211c/gallery-02.png",
+        "alt": "卷曲恶魔全身模型（预支撑版）｜Curled Demon Full-Figure Model (Pre-Supported)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-cb734ea19179656812541aa91ac40825d73b6498801961c77ff7f5f65506b2db.png"
+      },
+      {
+        "src": "./assets/models/demon-93211c/gallery-03.png",
+        "alt": "卷曲恶魔全身模型（预支撑版）｜Curled Demon Full-Figure Model (Pre-Supported)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-5d32bcc7d47147684eae368a10cfeabab704ebe7bd7e58ff32c83d2640d2da4b.png"
+      },
+      {
+        "src": "./assets/models/demon-93211c/gallery-04.png",
+        "alt": "卷曲恶魔全身模型（预支撑版）｜Curled Demon Full-Figure Model (Pre-Supported)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-16267e620140bff6a3637f63103550dcf42e9dff6337347c33bc29fd46db35fc.png"
+      },
+      {
+        "src": "./assets/models/demon-93211c/gallery-05.png",
+        "alt": "卷曲恶魔全身模型（预支撑版）｜Curled Demon Full-Figure Model (Pre-Supported)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3f4e55415dcd2294577e0367709624cb745aacf4f21ab4139710db7a4f3f7157.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-934258c8f6b3e5e92fc55b7a6b3299e568e0be10dff3e265f2a24b6b93e45425.png"
+  },
+  {
+    "id": "ouart-daily-six-20261223:helmet-c141cd",
+    "publicationId": "ouart-daily-six-20261223:helmet-c141cd",
+    "inventoryId": "helmet-c141cd",
+    "name": "科幻恶魔头盔（含下部变体）｜Sci-Fi Demon Helmet (with Inferior Variant)",
+    "date": "2026-12-23",
+    "displayDate": "2026.12.23",
+    "format": "STL",
+    "fileCount": 2,
+    "size": "210.34 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/helmet-c141cd/helmet-c141cd-主图@初艺ouart.png",
+    "description": "完整的科幻恶魔头盔打印包，包含带打印支撑的完整头盔主体及同一头盔的下部／内侧变体；两份 STL 应作为同一作品的同批版本一并保留发布，而不是拆成两个作品。展示方案采用可独立辨认为完整头盔的主体网格，打印支撑属于该实际源网格；不另行虚构底座或装配结构。",
+    "intro": "2026.12.23 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/13W98y-LSoytJd8-JDcYO7g",
+    "shareCode": "5ebe",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261223",
+    "nameZh": "科幻恶魔头盔（含下部变体）",
+    "nameEn": "Sci-Fi Demon Helmet (with Inferior Variant)",
+    "displayName": "科幻恶魔头盔（含下部变体）｜Sci-Fi Demon Helmet (with Inferior Variant)",
+    "category": "头盔与可穿戴道具",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "科幻恶魔头盔（含下部变体）｜Sci-Fi Demon Helmet (with Inferior Variant)AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整的科幻恶魔头盔打印包，包含带打印支撑的完整头盔主体及同一头盔的下部／内侧变体；两份 STL 应作为同一作品的同批版本一并保留发布，而不是拆成两个作品。展示方案采用可独立辨认为完整头盔的主体网格，打印支撑属于该实际源网格；不另行虚构底座或装配结构。",
+          "该模型归入“头盔与可穿戴道具”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 2 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/helmet-c141cd/gallery-01.png",
+        "alt": "科幻恶魔头盔（含下部变体）｜Sci-Fi Demon Helmet (with Inferior Variant)真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b51d69b769bfd33d90eaa02ebadc24cd9711e48953874b28d82860bc5a4a8aa1.png"
+      },
+      {
+        "src": "./assets/models/helmet-c141cd/gallery-02.png",
+        "alt": "科幻恶魔头盔（含下部变体）｜Sci-Fi Demon Helmet (with Inferior Variant)真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-edb055b240d9e57a9f1d0fae3a6da6b22a4bf7cead2f9cca65c5f9ea55e434b2.png"
+      },
+      {
+        "src": "./assets/models/helmet-c141cd/gallery-03.png",
+        "alt": "科幻恶魔头盔（含下部变体）｜Sci-Fi Demon Helmet (with Inferior Variant)真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b0f3df46374df12c26cc4e595e99941e9f66c5d07ec2601fe8befb737fa0f451.png"
+      },
+      {
+        "src": "./assets/models/helmet-c141cd/gallery-04.png",
+        "alt": "科幻恶魔头盔（含下部变体）｜Sci-Fi Demon Helmet (with Inferior Variant)真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-bfe6b75a0d16b60ead8fd95461018f279c21d162b5d4556c1d965adf09d5b17a.png"
+      },
+      {
+        "src": "./assets/models/helmet-c141cd/gallery-05.png",
+        "alt": "科幻恶魔头盔（含下部变体）｜Sci-Fi Demon Helmet (with Inferior Variant)真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8e2b6b767cd1c24791214d190e2ef1d8ccaef734254dfab5de93c449fca6e293.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-e24d3f89365ba1662c616ef633b07fb8423479921edc8b16d3a6681dda10cd23.png"
+  },
+  {
     "id": "ouart-daily-six-20261222:kevin-home-alone-94dbdd",
     "publicationId": "ouart-daily-six-20261222:kevin-home-alone-94dbdd",
     "inventoryId": "kevin-home-alone-94dbdd",

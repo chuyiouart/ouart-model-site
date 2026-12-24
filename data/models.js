@@ -1,5 +1,215 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261224:model-791923784262506-e3c736",
+    "publicationId": "ouart-daily-six-20261224:model-791923784262506-e3c736",
+    "inventoryId": "model-791923784262506-e3c736",
+    "name": "哥特式拱形模型窗｜Gothic Arched Model Window",
+    "date": "2026-12-24",
+    "displayDate": "2026.12.24",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "0.20 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/model-791923784262506-e3c736/model-791923784262506-e3c736-主图@初艺ouart.png",
+    "description": "完整包为一件一体式哥特式拱形模型窗 STL，包含外框、窗格与拱顶花格；无需另配底座、支架或连接零件。原图中的四个成品是同一窗体按两种尺寸打印的展示，不是四件不同作品；本包实际提供一个可自行缩放的完整网格版本。",
+    "intro": "2026.12.24 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1hkqIjb-Htx0UJC7BgcFtaQ",
+    "shareCode": "9285",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261224",
+    "nameZh": "哥特式拱形模型窗",
+    "nameEn": "Gothic Arched Model Window",
+    "displayName": "哥特式拱形模型窗｜Gothic Arched Model Window",
+    "category": "建筑场景配件",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "哥特式拱形模型窗｜Gothic Arched Model WindowAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包为一件一体式哥特式拱形模型窗 STL，包含外框、窗格与拱顶花格；无需另配底座、支架或连接零件。原图中的四个成品是同一窗体按两种尺寸打印的展示，不是四件不同作品；本包实际提供一个可自行缩放的完整网格版本。",
+          "该模型归入“建筑场景配件”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/model-791923784262506-e3c736/gallery-02.png",
+        "alt": "哥特式拱形模型窗｜Gothic Arched Model Window真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-0cac4af48d55c31fca5360bce3a049610f095fd021f62befa9ef026a8586b2e4.png"
+      },
+      {
+        "src": "./assets/models/model-791923784262506-e3c736/gallery-03.png",
+        "alt": "哥特式拱形模型窗｜Gothic Arched Model Window真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-e7612001f85ce44a4ab88f8de0ce77e71940592710d648723a8d75e08aeb6de9.png"
+      },
+      {
+        "src": "./assets/models/model-791923784262506-e3c736/gallery-04.png",
+        "alt": "哥特式拱形模型窗｜Gothic Arched Model Window真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-0f4c1d509bbf128b210b78a436a02c9e847e914d56ac4f697b9cddf7cfb4b5a9.png"
+      },
+      {
+        "src": "./assets/models/model-791923784262506-e3c736/gallery-05.png",
+        "alt": "哥特式拱形模型窗｜Gothic Arched Model Window真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3e2c876148cb5869a7d2099546966b931c15a6268ac0315d0064d1f8e1f345fa.png"
+      },
+      {
+        "src": "./assets/models/model-791923784262506-e3c736/gallery-06.png",
+        "alt": "哥特式拱形模型窗｜Gothic Arched Model Window真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-03b640ff1a31d2f6d46bce5a82e2d39dcdad5fde69616536e5f9e1ec1f56f5c7.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c672c37df326357e6f6338bd27f364504a64ca1ca6fe0179e944a9525b447c74.png"
+  },
+  {
+    "id": "ouart-daily-six-20261224:model-1087046378818814-d73841",
+    "publicationId": "ouart-daily-six-20261224:model-1087046378818814-d73841",
+    "inventoryId": "model-1087046378818814-d73841",
+    "name": "顽皮幽灵狗｜Playful Ghost Dog",
+    "date": "2026-12-24",
+    "displayDate": "2026.12.24",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "6.51 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/model-1087046378818814-d73841/model-1087046378818814-d73841-主图@初艺ouart.png",
+    "description": "完整的顽皮幽灵狗一体式全身摆件包：包含一件无支撑结构、已合并成整体的幽灵披布小狗 STL，以及一张同款原始参考图；披布落地边缘已构成模型自身稳定底面，不需要另配底座、支架或拼装零件。",
+    "intro": "2026.12.24 OUART 每日模型合集成员；本期共2件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/10WmK6qRCZ3hNHgw7STkPHQ",
+    "shareCode": "87c4",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261224",
+    "nameZh": "顽皮幽灵狗",
+    "nameEn": "Playful Ghost Dog",
+    "displayName": "顽皮幽灵狗｜Playful Ghost Dog",
+    "category": "动物摆件",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "顽皮幽灵狗｜Playful Ghost DogAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整的顽皮幽灵狗一体式全身摆件包：包含一件无支撑结构、已合并成整体的幽灵披布小狗 STL，以及一张同款原始参考图；披布落地边缘已构成模型自身稳定底面，不需要另配底座、支架或拼装零件。",
+          "该模型归入“动物摆件”，与同批其他1件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/model-1087046378818814-d73841/gallery-02.png",
+        "alt": "顽皮幽灵狗｜Playful Ghost Dog真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b9c13f79ac8c7bbc09e442fb83d71e73e68ebbe59e358bccf97a2fcbd0978984.png"
+      },
+      {
+        "src": "./assets/models/model-1087046378818814-d73841/gallery-03.png",
+        "alt": "顽皮幽灵狗｜Playful Ghost Dog真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-04ac815b6991fb634b02414e47972464dadf23ebc7c5f1eb7ca0cfff48136ebd.png"
+      },
+      {
+        "src": "./assets/models/model-1087046378818814-d73841/gallery-04.png",
+        "alt": "顽皮幽灵狗｜Playful Ghost Dog真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7f6e35c4c481d4208721a4a2ff203f7de5e4dc2b542bb6c5a6265223ce117c09.png"
+      },
+      {
+        "src": "./assets/models/model-1087046378818814-d73841/gallery-05.png",
+        "alt": "顽皮幽灵狗｜Playful Ghost Dog真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f97e43fbc32aadab5a7e1379f55e247f15c891353672c1b29ee34b10e6be4426.png"
+      },
+      {
+        "src": "./assets/models/model-1087046378818814-d73841/gallery-06.png",
+        "alt": "顽皮幽灵狗｜Playful Ghost Dog真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-43179965c8079f649368b65edc8d5e2abb18215bdd30645295dea8e56c1eb7ae.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9af4d0e66cd23a879719c8785a5dd4e9a07c0e9f29ded027d92e9237fcfbfbc9.png"
+  },
+  {
     "id": "ouart-daily-six-20261223:demon-93211c",
     "publicationId": "ouart-daily-six-20261223:demon-93211c",
     "inventoryId": "demon-93211c",

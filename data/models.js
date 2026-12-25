@@ -1,5 +1,425 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261225:large-head-6-plates-8e8e30",
+    "publicationId": "ouart-daily-six-20261225:large-head-6-plates-8e8e30",
+    "inventoryId": "large-head-6-plates-8e8e30",
+    "name": "大型狮首装饰板（4号）｜Large Lion Head Plaque No. 4",
+    "date": "2026-12-25",
+    "displayDate": "2026.12.25",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "2.61 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/large-head-6-plates-8e8e30/large-head-6-plates-8e8e30-主图@初艺ouart.png",
+    "description": "完整包为一件自成一体的4号大型狮首浮雕装饰板，包含一个无支撑的实际STL网格；造型、浮雕主体与平整背板已合并，无需另配底座、支架或连接件。目录中的1—6号文件表现为同系列的不同装饰板设计，而本候选只包含4号作品，不把其他编号作品冒充为本件的必要零件或支撑版本。",
+    "intro": "2026.12.25 OUART 每日模型合集成员；本期共4件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1T0lA9TJKiqFRbvJ-NQ9o7g",
+    "shareCode": "8276",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261225",
+    "nameZh": "大型狮首装饰板（4号）",
+    "nameEn": "Large Lion Head Plaque No. 4",
+    "displayName": "大型狮首装饰板（4号）｜Large Lion Head Plaque No. 4",
+    "category": "动物墙饰",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "大型狮首装饰板（4号）｜Large Lion Head Plaque No. 4AI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包为一件自成一体的4号大型狮首浮雕装饰板，包含一个无支撑的实际STL网格；造型、浮雕主体与平整背板已合并，无需另配底座、支架或连接件。目录中的1—6号文件表现为同系列的不同装饰板设计，而本候选只包含4号作品，不把其他编号作品冒充为本件的必要零件或支撑版本。",
+          "该模型归入“动物墙饰”，与同批其他3件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/large-head-6-plates-8e8e30/gallery-01.png",
+        "alt": "大型狮首装饰板（4号）｜Large Lion Head Plaque No. 4真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-90ffa9194dbca8d06421f37cd091f742790956e457c153fb2eea882b79946281.png"
+      },
+      {
+        "src": "./assets/models/large-head-6-plates-8e8e30/gallery-02.png",
+        "alt": "大型狮首装饰板（4号）｜Large Lion Head Plaque No. 4真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-d1a50c15a6c339b19e3d2d81c28cd6b53c266b9be6f5651b849a28bae1e2f7e1.png"
+      },
+      {
+        "src": "./assets/models/large-head-6-plates-8e8e30/gallery-03.png",
+        "alt": "大型狮首装饰板（4号）｜Large Lion Head Plaque No. 4真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2fcaf592e4c7931d584e7c925089d640938c9fb56a2a169b5a6e7b5f89be3d80.png"
+      },
+      {
+        "src": "./assets/models/large-head-6-plates-8e8e30/gallery-04.png",
+        "alt": "大型狮首装饰板（4号）｜Large Lion Head Plaque No. 4真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2110f807ba3a287bf0557802be2f93d1c9b6ca92766437337f93247c56b4c75c.png"
+      },
+      {
+        "src": "./assets/models/large-head-6-plates-8e8e30/gallery-05.png",
+        "alt": "大型狮首装饰板（4号）｜Large Lion Head Plaque No. 4真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8ff6bdb7f35569fa26da538502ce97a1f336d685d3730622b38b53948a5491b4.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-179acd26ceac9165334272047e9a3aea6c7d433a0948ad941a7db2c5cbc8680b.png"
+  },
+  {
+    "id": "ouart-daily-six-20261225:stl-cut-unsupported-8df17e",
+    "publicationId": "ouart-daily-six-20261225:stl-cut-unsupported-8df17e",
+    "inventoryId": "stl-cut-unsupported-8df17e",
+    "name": "看书的肌肉术士｜Swolceror Mini",
+    "date": "2026-12-25",
+    "displayDate": "2026.12.25",
+    "format": "STL",
+    "fileCount": 3,
+    "size": "41.03 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/stl-cut-unsupported-8df17e/stl-cut-unsupported-8df17e-主图@初艺ouart.png",
+    "description": "完整分件无支撑版套件，包含持书肌肉术士的上半身、披袍下半身与配套圆形底座；三件共同组成同一尊全身站姿模型，需作为一个日更发布包保留。",
+    "intro": "2026.12.25 OUART 每日模型合集成员；本期共4件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1Pd7WRm7Sebuom2ITb6FuWw",
+    "shareCode": "d3b9",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261225",
+    "nameZh": "看书的肌肉术士",
+    "nameEn": "Swolceror Mini",
+    "displayName": "看书的肌肉术士｜Swolceror Mini",
+    "category": "奇幻人物模型",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "看书的肌肉术士｜Swolceror MiniAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整分件无支撑版套件，包含持书肌肉术士的上半身、披袍下半身与配套圆形底座；三件共同组成同一尊全身站姿模型，需作为一个日更发布包保留。",
+          "该模型归入“奇幻人物模型”，与同批其他3件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 3 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/stl-cut-unsupported-8df17e/gallery-01.png",
+        "alt": "看书的肌肉术士｜Swolceror Mini真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-6fd05c2a1b6e782bb93bbc54a62df2870aeca4b817afc56057411634cafaa1ba.png"
+      },
+      {
+        "src": "./assets/models/stl-cut-unsupported-8df17e/gallery-02.png",
+        "alt": "看书的肌肉术士｜Swolceror Mini真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7a64cb363cac4ca256e4dd779e254822f4c7cef10d1864129d6a4ca0b0e7514b.png"
+      },
+      {
+        "src": "./assets/models/stl-cut-unsupported-8df17e/gallery-03.png",
+        "alt": "看书的肌肉术士｜Swolceror Mini真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-04c26fe4b25704328d3c85b7dc597f028aec6768757f51561dcd098596f2b11a.png"
+      },
+      {
+        "src": "./assets/models/stl-cut-unsupported-8df17e/gallery-04.png",
+        "alt": "看书的肌肉术士｜Swolceror Mini真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7f1700c86b9711b67f9bae303997a95df3afa4e1aad11c07158298c401463c93.png"
+      },
+      {
+        "src": "./assets/models/stl-cut-unsupported-8df17e/gallery-05.png",
+        "alt": "看书的肌肉术士｜Swolceror Mini真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2253d0076e9b43fa5b44b5fdb2cbd907395dc58088525221fe29a140d5869c2c.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-6413dc59d0013ded60aac5dd1b1463a3f22affd00064321ce8fc0f22ccb23d3b.png"
+  },
+  {
+    "id": "ouart-daily-six-20261225:1-4-captain-britain-hg-abe3d-bylt3d-aad8fe",
+    "publicationId": "ouart-daily-six-20261225:1-4-captain-britain-hg-abe3d-bylt3d-aad8fe",
+    "inventoryId": "1-4-captain-britain-hg-abe3d-bylt3d-aad8fe",
+    "name": "英国队长地狱火盛典全身像与底座｜Captain Britain Hellfire Gala Full Figure with Base",
+    "date": "2026-12-25",
+    "displayDate": "2026.12.25",
+    "format": "STL",
+    "fileCount": 8,
+    "size": "196.82 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/1-4-captain-britain-hg-abe3d-bylt3d-aad8fe/1-4-captain-britain-hg-abe3d-bylt3d-aad8fe-主图@初艺ouart.png",
+    "description": "完整包是一件英国队长地狱火盛典造型的女性角色全身雕像，共含装饰圆形底座、头部、躯干、左臂、右臂、中央腿/髋部以及左右下肢八个必要 STL 分件。人物穿着完整礼服式战衣，未见打印支撑、露点或其他明确不宜公开的内容；八个分件共同组成同一展示作品，发布包不得省略底座或任一身体分件。",
+    "intro": "2026.12.25 OUART 每日模型合集成员；本期共4件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/16UknL0554xYUpdpi6wUVvA",
+    "shareCode": "c90c",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261225",
+    "nameZh": "英国队长地狱火盛典全身像与底座",
+    "nameEn": "Captain Britain Hellfire Gala Full Figure with Base",
+    "displayName": "英国队长地狱火盛典全身像与底座｜Captain Britain Hellfire Gala Full Figure with Base",
+    "category": "漫威角色全身雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "英国队长地狱火盛典全身像与底座｜Captain Britain Hellfire Gala Full Figure with BaseAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包是一件英国队长地狱火盛典造型的女性角色全身雕像，共含装饰圆形底座、头部、躯干、左臂、右臂、中央腿/髋部以及左右下肢八个必要 STL 分件。人物穿着完整礼服式战衣，未见打印支撑、露点或其他明确不宜公开的内容；八个分件共同组成同一展示作品，发布包不得省略底座或任一身体分件。",
+          "该模型归入“漫威角色全身雕像”，与同批其他3件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 8 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/1-4-captain-britain-hg-abe3d-bylt3d-aad8fe/gallery-01.png",
+        "alt": "英国队长地狱火盛典全身像与底座｜Captain Britain Hellfire Gala Full Figure with Base真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-15cdd038c53a7dd54ca4d590db5e63489c7607903d7a326c1d0536e5903cc884.png"
+      },
+      {
+        "src": "./assets/models/1-4-captain-britain-hg-abe3d-bylt3d-aad8fe/gallery-02.png",
+        "alt": "英国队长地狱火盛典全身像与底座｜Captain Britain Hellfire Gala Full Figure with Base真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-eee5eed415c2b3ca52d4d67f1d80d9053c06c1d1089c6f3f04c390b6b0e05811.png"
+      },
+      {
+        "src": "./assets/models/1-4-captain-britain-hg-abe3d-bylt3d-aad8fe/gallery-03.png",
+        "alt": "英国队长地狱火盛典全身像与底座｜Captain Britain Hellfire Gala Full Figure with Base真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3f6399c721874c0d2986a200d1cf8e95feb1f4fa72b152e9626f683d3b97642f.png"
+      },
+      {
+        "src": "./assets/models/1-4-captain-britain-hg-abe3d-bylt3d-aad8fe/gallery-04.png",
+        "alt": "英国队长地狱火盛典全身像与底座｜Captain Britain Hellfire Gala Full Figure with Base真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-4f8389f17960e58d01fca903d29be3be022fa9d202f9fbe5f8f79ebc511a33d8.png"
+      },
+      {
+        "src": "./assets/models/1-4-captain-britain-hg-abe3d-bylt3d-aad8fe/gallery-05.png",
+        "alt": "英国队长地狱火盛典全身像与底座｜Captain Britain Hellfire Gala Full Figure with Base真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-cf825bd4052718e38821836a9410d26a4c02131df4875c07aa7b8f8fb5cefe20.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-04d96530d56ac6d8823264c36e2876524246bdd648b9ba8d264aae560d5bdca5.png"
+  },
+  {
+    "id": "ouart-daily-six-20261225:model-986118317511464-69ef46",
+    "publicationId": "ouart-daily-six-20261225:model-986118317511464-69ef46",
+    "inventoryId": "model-986118317511464-69ef46",
+    "name": "完整酒瓶摆件模型｜Complete Wine Bottle Display Model",
+    "date": "2026-12-25",
+    "displayDate": "2026.12.25",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "2.17 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/model-986118317511464-69ef46/model-986118317511464-69ef46-主图@初艺ouart.png",
+    "description": "完整单体酒瓶摆件模型包：瓶底、瓶身、肩部、瓶颈与瓶口已合并为一个可独立直立展示的实际STL；无独立底座、支架、支撑版或拆分变体需要装配。",
+    "intro": "2026.12.25 OUART 每日模型合集成员；本期共4件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1fmmsV0-fwJiuPbcf3BNY3Q",
+    "shareCode": "4fad",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261225",
+    "nameZh": "完整酒瓶摆件模型",
+    "nameEn": "Complete Wine Bottle Display Model",
+    "displayName": "完整酒瓶摆件模型｜Complete Wine Bottle Display Model",
+    "category": "器物摆件",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "完整酒瓶摆件模型｜Complete Wine Bottle Display ModelAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整单体酒瓶摆件模型包：瓶底、瓶身、肩部、瓶颈与瓶口已合并为一个可独立直立展示的实际STL；无独立底座、支架、支撑版或拆分变体需要装配。",
+          "该模型归入“器物摆件”，与同批其他3件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/model-986118317511464-69ef46/gallery-02.png",
+        "alt": "完整酒瓶摆件模型｜Complete Wine Bottle Display Model真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-137fef0cb51bdc11c56f011b836c97387e80899359b53b36db8cbce47b3ba9f6.png"
+      },
+      {
+        "src": "./assets/models/model-986118317511464-69ef46/gallery-03.png",
+        "alt": "完整酒瓶摆件模型｜Complete Wine Bottle Display Model真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-87b9eda325e48db9f5b27d0928bc7d69627d3316d666c483e6784eada8d2ffb9.png"
+      },
+      {
+        "src": "./assets/models/model-986118317511464-69ef46/gallery-04.png",
+        "alt": "完整酒瓶摆件模型｜Complete Wine Bottle Display Model真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-421c0d1485b7d14f6b82426f395867a38ec17c35955fdd3990aace4735d9d786.png"
+      },
+      {
+        "src": "./assets/models/model-986118317511464-69ef46/gallery-05.png",
+        "alt": "完整酒瓶摆件模型｜Complete Wine Bottle Display Model真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-bca80ab8817e6a5e4996ba7d5c2da8017722033110eae593d135b72b4d710b84.png"
+      },
+      {
+        "src": "./assets/models/model-986118317511464-69ef46/gallery-06.png",
+        "alt": "完整酒瓶摆件模型｜Complete Wine Bottle Display Model真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-1156e0b96c0b343ec1bcdc88c944902cc2c40a642b3e5453b54d390074a74ca0.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f8923d5f1f52abb3b410d1a472d07c1c6866a53bdb2e09bcfcc75126e2526887.png"
+  },
+  {
     "id": "ouart-daily-six-20261224:model-791923784262506-e3c736",
     "publicationId": "ouart-daily-six-20261224:model-791923784262506-e3c736",
     "inventoryId": "model-791923784262506-e3c736",

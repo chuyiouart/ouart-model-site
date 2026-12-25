@@ -1,6 +1,27 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261225",
+    "date": "2026-12-25",
+    "displayDate": "2026.12.25",
+    "title": "2026.12.25｜OUART 今日4件",
+    "description": "本期共4件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-25/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-25 4模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261225:large-head-6-plates-8e8e30",
+      "ouart-daily-six-20261225:stl-cut-unsupported-8df17e",
+      "ouart-daily-six-20261225:1-4-captain-britain-hg-abe3d-bylt3d-aad8fe",
+      "ouart-daily-six-20261225:model-986118317511464-69ef46"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/1bj2qqwAj3J-lh-4quu2xjg",
+    "shareCode": "187e",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-25T10:30:51+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261224",
     "date": "2026-12-24",
     "displayDate": "2026.12.24",

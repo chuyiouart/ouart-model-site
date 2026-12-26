@@ -1,6 +1,26 @@
 window.OUART_BATCHES = [
   {
     "schemaVersion": 2,
+    "id": "ouart-daily-six-20261226",
+    "date": "2026-12-26",
+    "displayDate": "2026.12.26",
+    "title": "2026.12.26｜OUART 今日3件",
+    "description": "本期共3件合格模型，按实际通过数量稳定更新。",
+    "published": true,
+    "collage": "./assets/batches/2026-12-26/ouart-daily-six-collage.png",
+    "collageAlt": "OUART 2026-12-26 3模型静态拼图",
+    "modelIds": [
+      "ouart-daily-six-20261226:the-last-engineer-fdm-68e55c",
+      "ouart-daily-six-20261226:model-564986123739659-cabe2a",
+      "ouart-daily-six-20261226:1-9-scale-5287e9"
+    ],
+    "downloadUrl": "https://pan.baidu.com/s/1qwfg87SZfypJOgN6NqTS5Q",
+    "shareCode": "2201",
+    "separateLinksRequired": false,
+    "publishedAt": "2026-12-26T10:30:39+08:00"
+  },
+  {
+    "schemaVersion": 2,
     "id": "ouart-daily-six-20261225",
     "date": "2026-12-25",
     "displayDate": "2026.12.25",

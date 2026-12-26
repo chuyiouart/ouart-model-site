@@ -1,5 +1,320 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261226:the-last-engineer-fdm-68e55c",
+    "publicationId": "ouart-daily-six-20261226:the-last-engineer-fdm-68e55c",
+    "inventoryId": "the-last-engineer-fdm-68e55c",
+    "name": "The Last Engineer 方形标识钥匙扣｜The Last Engineer Square Logo Keychain",
+    "date": "2026-12-26",
+    "displayDate": "2026.12.26",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "0.36 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/the-last-engineer-fdm-68e55c/the-last-engineer-fdm-68e55c-主图@初艺ouart.png",
+    "description": "完整包包含一件已修复、无支撑且合并成型的 The Last Engineer 方形标识钥匙扣 STL：圆角方牌、正面凸起标识与角部挂环孔均在同一实际网格中，无需独立底座或额外装配件。本候选不包含人物雕像、Tag 或其变体；上级目录中的人物头身四肢、平台与锁件不属于这件钥匙扣的必要组件，也不得被本钥匙扣冒充或替代。",
+    "intro": "2026.12.26 OUART 每日模型合集成员；本期共3件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/10JVb-XkXWbSZnFvviyoPmA",
+    "shareCode": "d4d0",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261226",
+    "nameZh": "The Last Engineer 方形标识钥匙扣",
+    "nameEn": "The Last Engineer Square Logo Keychain",
+    "displayName": "The Last Engineer 方形标识钥匙扣｜The Last Engineer Square Logo Keychain",
+    "category": "标识钥匙扣",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "The Last Engineer 方形标识钥匙扣｜The Last Engineer Square Logo KeychainAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含一件已修复、无支撑且合并成型的 The Last Engineer 方形标识钥匙扣 STL：圆角方牌、正面凸起标识与角部挂环孔均在同一实际网格中，无需独立底座或额外装配件。本候选不包含人物雕像、Tag 或其变体；上级目录中的人物头身四肢、平台与锁件不属于这件钥匙扣的必要组件，也不得被本钥匙扣冒充或替代。",
+          "该模型归入“标识钥匙扣”，与同批其他2件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/the-last-engineer-fdm-68e55c/gallery-01.png",
+        "alt": "The Last Engineer 方形标识钥匙扣｜The Last Engineer Square Logo Keychain真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-b98a9dd50a3b60d73d4a991a54f5c5edf320fceb6139aa65e493ebfe943202dd.png"
+      },
+      {
+        "src": "./assets/models/the-last-engineer-fdm-68e55c/gallery-02.png",
+        "alt": "The Last Engineer 方形标识钥匙扣｜The Last Engineer Square Logo Keychain真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-058751ed60bec1f9b12d55f3ef5cc02f947667416d758bc72f6727a822845fdd.png"
+      },
+      {
+        "src": "./assets/models/the-last-engineer-fdm-68e55c/gallery-03.png",
+        "alt": "The Last Engineer 方形标识钥匙扣｜The Last Engineer Square Logo Keychain真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-26c6ee0f0bcead97c4dafb5c00e9c72ecacbca1d2a99d1188e55eb50aa0f59c2.png"
+      },
+      {
+        "src": "./assets/models/the-last-engineer-fdm-68e55c/gallery-04.png",
+        "alt": "The Last Engineer 方形标识钥匙扣｜The Last Engineer Square Logo Keychain真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8ef25affbaa29d832e08cc1f0e246741783473fa0de25057da6b8e4c8e83749c.png"
+      },
+      {
+        "src": "./assets/models/the-last-engineer-fdm-68e55c/gallery-05.png",
+        "alt": "The Last Engineer 方形标识钥匙扣｜The Last Engineer Square Logo Keychain真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-43b59c99fab4cecc5618c552fad39415f3292a72f79fe6d31b6843c74a074437.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-9e49711106ba872be5f2700037fa41273de8493c509e98dd020ab8103ff40470.png"
+  },
+  {
+    "id": "ouart-daily-six-20261226:model-564986123739659-cabe2a",
+    "publicationId": "ouart-daily-six-20261226:model-564986123739659-cabe2a",
+    "inventoryId": "model-564986123739659-cabe2a",
+    "name": "哥特式大教堂风格书桌｜Gothic Cathedral Desk",
+    "date": "2026-12-26",
+    "displayDate": "2026.12.26",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "1.12 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/model-564986123739659-cabe2a/model-564986123739659-cabe2a-主图@初艺ouart.png",
+    "description": "完整包包含一件可独立展示的哥特式大教堂风格书桌 STL；桌面、四腿、哥特式拱形支撑与下部横撑已整合在同一网格中，并附同款成品参考图，无需额外底座、支架或装配零件。",
+    "intro": "2026.12.26 OUART 每日模型合集成员；本期共3件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/11d5OPvRPL8COr02Z8Xkm1g",
+    "shareCode": "6539",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261226",
+    "nameZh": "哥特式大教堂风格书桌",
+    "nameEn": "Gothic Cathedral Desk",
+    "displayName": "哥特式大教堂风格书桌｜Gothic Cathedral Desk",
+    "category": "家具",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "哥特式大教堂风格书桌｜Gothic Cathedral DeskAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含一件可独立展示的哥特式大教堂风格书桌 STL；桌面、四腿、哥特式拱形支撑与下部横撑已整合在同一网格中，并附同款成品参考图，无需额外底座、支架或装配零件。",
+          "该模型归入“家具”，与同批其他2件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/model-564986123739659-cabe2a/gallery-02.png",
+        "alt": "哥特式大教堂风格书桌｜Gothic Cathedral Desk真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-677a3e34436459dabe6bdb7f4048416ec95f028baf55d70d0f53ed804023df5a.png"
+      },
+      {
+        "src": "./assets/models/model-564986123739659-cabe2a/gallery-03.png",
+        "alt": "哥特式大教堂风格书桌｜Gothic Cathedral Desk真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-1f3f3c0c6ba4d66718a2eda368b9916b3c4469a01cb7649b777866274bc773ea.png"
+      },
+      {
+        "src": "./assets/models/model-564986123739659-cabe2a/gallery-04.png",
+        "alt": "哥特式大教堂风格书桌｜Gothic Cathedral Desk真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-bd23c4c5c6ba431adb523893a39bca9a36e7feb613000556afa569197f053474.png"
+      },
+      {
+        "src": "./assets/models/model-564986123739659-cabe2a/gallery-05.png",
+        "alt": "哥特式大教堂风格书桌｜Gothic Cathedral Desk真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-e27625fcec5fcd7825780318d15dce857be4e8443a3cf6f4cd6cbbea1f11eb5f.png"
+      },
+      {
+        "src": "./assets/models/model-564986123739659-cabe2a/gallery-06.png",
+        "alt": "哥特式大教堂风格书桌｜Gothic Cathedral Desk真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7dfd3a72765f080106ee82ed3605ba83f785a589d12f116082f7a9f2431ff6a7.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-1faee29ac7c5866f0f7799c6c1c63d2b4a47296c0b2563c1ba91070b1bc700b1.png"
+  },
+  {
+    "id": "ouart-daily-six-20261226:1-9-scale-5287e9",
+    "publicationId": "ouart-daily-six-20261226:1-9-scale-5287e9",
+    "inventoryId": "1-9-scale-5287e9",
+    "name": "《艾尔登法环》半狼布莱泽胸像（双版本含底座）｜Elden Ring Blaidd the Half-Wolf Bust — Two Variants with Base",
+    "date": "2026-12-26",
+    "displayDate": "2026.12.26",
+    "format": "STL",
+    "fileCount": 3,
+    "size": "179.90 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/1-9-scale-5287e9/1-9-scale-5287e9-主图@初艺ouart.png",
+    "description": "完整包包含同一件半狼布莱泽胸像的两个可替换造型版本及其共用展示底座；两个胸像版本与必要底座应作为同一日的一套完整作品发布，不把任一胸像版本误称为另一件作品，也不省略底座。",
+    "intro": "2026.12.26 OUART 每日模型合集成员；本期共3件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1ovXx0tNC2t5dMQ4sMkBoMg",
+    "shareCode": "64c8",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261226",
+    "nameZh": "《艾尔登法环》半狼布莱泽胸像（双版本含底座）",
+    "nameEn": "Elden Ring Blaidd the Half-Wolf Bust — Two Variants with Base",
+    "displayName": "《艾尔登法环》半狼布莱泽胸像（双版本含底座）｜Elden Ring Blaidd the Half-Wolf Bust — Two Variants with Base",
+    "category": "游戏角色胸像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "《艾尔登法环》半狼布莱泽胸像（双版本含底座）｜Elden Ring Blaidd the Half-Wolf Bust — Two Variants with BaseAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含同一件半狼布莱泽胸像的两个可替换造型版本及其共用展示底座；两个胸像版本与必要底座应作为同一日的一套完整作品发布，不把任一胸像版本误称为另一件作品，也不省略底座。",
+          "该模型归入“游戏角色胸像”，与同批其他2件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 3 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/1-9-scale-5287e9/gallery-01.png",
+        "alt": "《艾尔登法环》半狼布莱泽胸像（双版本含底座）｜Elden Ring Blaidd the Half-Wolf Bust — Two Variants with Base真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-630fa98f277ac7ae72f02215ee83570c0397ba6a0e8cb8589a2c179dbe1b3bee.png"
+      },
+      {
+        "src": "./assets/models/1-9-scale-5287e9/gallery-02.png",
+        "alt": "《艾尔登法环》半狼布莱泽胸像（双版本含底座）｜Elden Ring Blaidd the Half-Wolf Bust — Two Variants with Base真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-adf4d0653e9e83b1a15edc6555ec62139be85c13c1f721f7aeb18191dd24f5f5.png"
+      },
+      {
+        "src": "./assets/models/1-9-scale-5287e9/gallery-03.png",
+        "alt": "《艾尔登法环》半狼布莱泽胸像（双版本含底座）｜Elden Ring Blaidd the Half-Wolf Bust — Two Variants with Base真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-57175ba6740ef56fd6ac81f65fcdb53063d576392075a55d8ac224645bc09240.png"
+      },
+      {
+        "src": "./assets/models/1-9-scale-5287e9/gallery-04.png",
+        "alt": "《艾尔登法环》半狼布莱泽胸像（双版本含底座）｜Elden Ring Blaidd the Half-Wolf Bust — Two Variants with Base真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c1a0c82aa95203ac05927ec1fda04e1a272df4c7d41851f83e07990961cecff1.png"
+      },
+      {
+        "src": "./assets/models/1-9-scale-5287e9/gallery-05.png",
+        "alt": "《艾尔登法环》半狼布莱泽胸像（双版本含底座）｜Elden Ring Blaidd the Half-Wolf Bust — Two Variants with Base真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-fc5b765bde309b95bcd5345586d5fcaef7d2a211fcdfa96260b99b97c5884e5b.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-0770d90314deb453375d14f338b9be8e8fa5fabff287ba1db0bffa631c23c977.png"
+  },
+  {
     "id": "ouart-daily-six-20261225:large-head-6-plates-8e8e30",
     "publicationId": "ouart-daily-six-20261225:large-head-6-plates-8e8e30",
     "inventoryId": "large-head-6-plates-8e8e30",

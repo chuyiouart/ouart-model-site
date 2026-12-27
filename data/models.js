@@ -1,5 +1,320 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261227:42-1e7cb1",
+    "publicationId": "ouart-daily-six-20261227:42-1e7cb1",
+    "inventoryId": "42-1e7cb1",
+    "name": "宝可梦熔岩虫一体式全身摆件｜Pokémon Slugma One-Piece Full-Creature Figure",
+    "date": "2026-12-27",
+    "displayDate": "2026.12.27",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "23.67 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/42-1e7cb1/42-1e7cb1-主图@初艺ouart.png",
+    "description": "完整套件是一件宝可梦熔岩虫（Slugma）一体式全身摆件，包含头部、五官、火焰状熔岩触角、嘴边液滴与向外铺展并可直接落地的熔岩躯体，全部已合并在唯一未加打印支撑的 STL 中；配套原图展示同一具体成品。套件不需要另配底座或支架，也不含拆分件、支撑版、替换变体或其他作品。",
+    "intro": "2026.12.27 OUART 每日模型合集成员；本期共3件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1KFtUoz4EHS9WnyZjGeoLbg",
+    "shareCode": "a66e",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261227",
+    "nameZh": "宝可梦熔岩虫一体式全身摆件",
+    "nameEn": "Pokémon Slugma One-Piece Full-Creature Figure",
+    "displayName": "宝可梦熔岩虫一体式全身摆件｜Pokémon Slugma One-Piece Full-Creature Figure",
+    "category": "宝可梦角色一体式全身摆件",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "宝可梦熔岩虫一体式全身摆件｜Pokémon Slugma One-Piece Full-Creature FigureAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整套件是一件宝可梦熔岩虫（Slugma）一体式全身摆件，包含头部、五官、火焰状熔岩触角、嘴边液滴与向外铺展并可直接落地的熔岩躯体，全部已合并在唯一未加打印支撑的 STL 中；配套原图展示同一具体成品。套件不需要另配底座或支架，也不含拆分件、支撑版、替换变体或其他作品。",
+          "该模型归入“宝可梦角色一体式全身摆件”，与同批其他2件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/42-1e7cb1/gallery-03.png",
+        "alt": "宝可梦熔岩虫一体式全身摆件｜Pokémon Slugma One-Piece Full-Creature Figure真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-ff6af72872b405db05a87cc064f574654fb702f89b0629049ed27577e8bb9cb2.png"
+      },
+      {
+        "src": "./assets/models/42-1e7cb1/gallery-04.png",
+        "alt": "宝可梦熔岩虫一体式全身摆件｜Pokémon Slugma One-Piece Full-Creature Figure真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-175a8c7123f3ced7d9459ec25043bb1b13fddf9596129f3a473f9965d521a0a8.png"
+      },
+      {
+        "src": "./assets/models/42-1e7cb1/gallery-05.png",
+        "alt": "宝可梦熔岩虫一体式全身摆件｜Pokémon Slugma One-Piece Full-Creature Figure真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-da2c2c1458c613ce99acffaeee5ab8423e20768c9c3756f4f6ca40b6ab838843.png"
+      },
+      {
+        "src": "./assets/models/42-1e7cb1/gallery-06.png",
+        "alt": "宝可梦熔岩虫一体式全身摆件｜Pokémon Slugma One-Piece Full-Creature Figure真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2b3ff6fd6f7fdd8f6c6dbc65fd97aaecdfc2513cd71c65c52821747737559be6.png"
+      },
+      {
+        "src": "./assets/models/42-1e7cb1/gallery-07.png",
+        "alt": "宝可梦熔岩虫一体式全身摆件｜Pokémon Slugma One-Piece Full-Creature Figure真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-d0f7c2839e6248c146c767df91a89be2e0a4339478b7e455547d8c725f36ee7a.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-856ff2d3f2323ce32d91965e6a8f5f2a08aeedbe2d27de84db7754ca6929d5e0.png"
+  },
+  {
+    "id": "ouart-daily-six-20261227:45-3911dd",
+    "publicationId": "ouart-daily-six-20261227:45-3911dd",
+    "inventoryId": "45-3911dd",
+    "name": "象牙猪｜Piloswine",
+    "date": "2026-12-27",
+    "displayDate": "2026.12.27",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "27.76 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/45-3911dd/45-3911dd-主图@初艺ouart.png",
+    "description": "象牙猪完整一体式全身模型包：包含单件无支撑实体模型，四肢与身体、面部、双耳及双牙均已合并成完整造型；模型以自身平整底部站立，不需要另配底座或支架，且包内没有其他作品或拆分变体。",
+    "intro": "2026.12.27 OUART 每日模型合集成员；本期共3件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1JZjkFHmsHHBtptX2Y6GJFg",
+    "shareCode": "be29",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261227",
+    "nameZh": "象牙猪",
+    "nameEn": "Piloswine",
+    "displayName": "象牙猪｜Piloswine",
+    "category": "宝可梦角色全身模型",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "象牙猪｜PiloswineAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "象牙猪完整一体式全身模型包：包含单件无支撑实体模型，四肢与身体、面部、双耳及双牙均已合并成完整造型；模型以自身平整底部站立，不需要另配底座或支架，且包内没有其他作品或拆分变体。",
+          "该模型归入“宝可梦角色全身模型”，与同批其他2件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/45-3911dd/gallery-03.png",
+        "alt": "象牙猪｜Piloswine真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-8ec6541e36342379200798708f318943d1b86e380343bd8bcf9802ab3aa29ece.png"
+      },
+      {
+        "src": "./assets/models/45-3911dd/gallery-04.png",
+        "alt": "象牙猪｜Piloswine真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-bb693e9e27b967ea4a6bf56f7cd0038c36f3960d53233664807f8ca242b921c0.png"
+      },
+      {
+        "src": "./assets/models/45-3911dd/gallery-05.png",
+        "alt": "象牙猪｜Piloswine真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-4a851a519dec2fe2ecfc3fb188481a01689438aba0fca662d5f00b8713e365df.png"
+      },
+      {
+        "src": "./assets/models/45-3911dd/gallery-06.png",
+        "alt": "象牙猪｜Piloswine真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-433814efb885f5938e1b8c57c44874235a29b7851e39811b1dc1952e50bd4699.png"
+      },
+      {
+        "src": "./assets/models/45-3911dd/gallery-07.png",
+        "alt": "象牙猪｜Piloswine真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f219431ea14f7efab14daf7bab0f6fdc62c1add9a310a87448e485d0f61d4d58.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-f7b386a3a681ec30d734162aa217e3686ef5bd68af52b6b45336b11d480c1eea.png"
+  },
+  {
+    "id": "ouart-daily-six-20261227:bone-naga-aec2dc",
+    "publicationId": "ouart-daily-six-20261227:bone-naga-aec2dc",
+    "inventoryId": "bone-naga-aec2dc",
+    "name": "32毫米蛇身娜迦战士全身微缩模型｜32 mm Snake Naga Warrior Full-Figure Miniature",
+    "date": "2026-12-27",
+    "displayDate": "2026.12.27",
+    "format": "STL",
+    "fileCount": 1,
+    "size": "12.16 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/bone-naga-aec2dc/bone-naga-aec2dc-主图@初艺ouart.png",
+    "description": "完整包是一件 32 毫米蛇身娜迦战士全身微缩模型，单个未预支撑的合并 STL 已包含完整头部与躯干、双臂及手持装备，以及作为身体下半部和自然落脚结构的盘绕蛇尾；它不是胸像，不依赖另一个缺失底座，也不含替换版、支持版或其他作品。",
+    "intro": "2026.12.27 OUART 每日模型合集成员；本期共3件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1NiDHhgQ0atSpxgZjFzM7lw",
+    "shareCode": "dcdb",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261227",
+    "nameZh": "32毫米蛇身娜迦战士全身微缩模型",
+    "nameEn": "32 mm Snake Naga Warrior Full-Figure Miniature",
+    "displayName": "32毫米蛇身娜迦战士全身微缩模型｜32 mm Snake Naga Warrior Full-Figure Miniature",
+    "category": "奇幻蛇身怪物全身微缩模型",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "32毫米蛇身娜迦战士全身微缩模型｜32 mm Snake Naga Warrior Full-Figure MiniatureAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包是一件 32 毫米蛇身娜迦战士全身微缩模型，单个未预支撑的合并 STL 已包含完整头部与躯干、双臂及手持装备，以及作为身体下半部和自然落脚结构的盘绕蛇尾；它不是胸像，不依赖另一个缺失底座，也不含替换版、支持版或其他作品。",
+          "该模型归入“奇幻蛇身怪物全身微缩模型”，与同批其他2件形成多样的展示与制作组合。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 1 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/bone-naga-aec2dc/gallery-01.png",
+        "alt": "32毫米蛇身娜迦战士全身微缩模型｜32 mm Snake Naga Warrior Full-Figure Miniature真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-ceb47a052c74419576bb371b1090cafe210e480564aec51db62f46900fa3224a.png"
+      },
+      {
+        "src": "./assets/models/bone-naga-aec2dc/gallery-02.png",
+        "alt": "32毫米蛇身娜迦战士全身微缩模型｜32 mm Snake Naga Warrior Full-Figure Miniature真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-ccb0deaa48ce0fa5dae51eec0fff5b7d5581c1a42a3008be7b0743f16a58c429.png"
+      },
+      {
+        "src": "./assets/models/bone-naga-aec2dc/gallery-03.png",
+        "alt": "32毫米蛇身娜迦战士全身微缩模型｜32 mm Snake Naga Warrior Full-Figure Miniature真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c9ac446c2bba4b8ac6333def0b6569498581f5a429ec7a3e57813fd8651b08d5.png"
+      },
+      {
+        "src": "./assets/models/bone-naga-aec2dc/gallery-04.png",
+        "alt": "32毫米蛇身娜迦战士全身微缩模型｜32 mm Snake Naga Warrior Full-Figure Miniature真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7b99bd09d8856ccf19f96a67cee2be46f85fcc9153fe082dc5e5ee34d0fb38fa.png"
+      },
+      {
+        "src": "./assets/models/bone-naga-aec2dc/gallery-05.png",
+        "alt": "32毫米蛇身娜迦战士全身微缩模型｜32 mm Snake Naga Warrior Full-Figure Miniature真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-3186dd13b2a3000cd6a078f31f77d4562ef4338e2b4a89b374517197c59a5234.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-0fd9d6a616939f712e7b337057d862e0fbc797da2049aa9f5ce29178b8475e90.png"
+  },
+  {
     "id": "ouart-daily-six-20261226:the-last-engineer-fdm-68e55c",
     "publicationId": "ouart-daily-six-20261226:the-last-engineer-fdm-68e55c",
     "inventoryId": "the-last-engineer-fdm-68e55c",

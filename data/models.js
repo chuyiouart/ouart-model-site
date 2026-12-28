@@ -1,5 +1,110 @@
 window.OUART_MODELS = [
   {
+    "id": "ouart-daily-six-20261228:elias-and-chise-8eec3e",
+    "publicationId": "ouart-daily-six-20261228:elias-and-chise-8eec3e",
+    "inventoryId": "elias-and-chise-8eec3e",
+    "name": "《魔法使的新娘》艾利亚斯与智世双人全身场景雕像完整套装｜The Ancient Magus' Bride Elias and Chise Full-Figure Diorama Complete Set",
+    "date": "2026-12-28",
+    "displayDate": "2026.12.28",
+    "format": "STL",
+    "fileCount": 15,
+    "size": "184.50 MB",
+    "usage": "个人学习、打印、组装、涂装与场景设计参考；许可请以原始发布者说明为准",
+    "image": "./assets/models/elias-and-chise-8eec3e/elias-and-chise-8eec3e-主图@初艺ouart.png",
+    "description": "完整包包含《魔法使的新娘》艾利亚斯与智世两位角色的全身双人主体，以及拆分的身体、头部、头发、双臂、腿部、外套、手杖、环绕枝蔓式场景结构和圆形展示底盘，共 15 个实际 STL。全部人物与必要底座/场景件应作为同一件双人作品一次发布，不省略底盘，也不把任何服装或肢体拆件误称为另一作品。",
+    "intro": "2026.12.28 OUART 每日模型合集成员；本期共1件，提供独立详情、制作观察与已验证下载信息。 主图为 AI 涂装与工作室场景效果示意，非实物照片；真实灰模视图保留在下方。",
+    "downloadUrl": "https://pan.baidu.com/s/1tLJPTcGxvzZHAjBq1fOJdA",
+    "shareCode": "70ec",
+    "published": true,
+    "schemaVersion": 6,
+    "batchId": "ouart-daily-six-20261228",
+    "nameZh": "《魔法使的新娘》艾利亚斯与智世双人全身场景雕像完整套装",
+    "nameEn": "The Ancient Magus' Bride Elias and Chise Full-Figure Diorama Complete Set",
+    "displayName": "《魔法使的新娘》艾利亚斯与智世双人全身场景雕像完整套装｜The Ancient Magus' Bride Elias and Chise Full-Figure Diorama Complete Set",
+    "category": "动漫双人全身场景雕像",
+    "mainImageRole": "ai_painted_studio_reference",
+    "alt": "《魔法使的新娘》艾利亚斯与智世双人全身场景雕像完整套装｜The Ancient Magus' Bride Elias and Chise Full-Figure Diorama Complete SetAI涂装场景效果示意，非实物照片",
+    "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+    "license": "许可请以原始发布者说明为准",
+    "authorLicense": {
+      "author": "来源：用户已有模型库存；作者及许可请以原始文件说明为准",
+      "license": "未发现可公开确认的开放许可声明",
+      "note": "本页不主张获得作者、工作室或角色权利方官方授权；使用范围以原始发布者说明为准。"
+    },
+    "imageDisclosure": "AI 涂装与工作室场景效果示意，非实物照片；模型结构请以保留的真实灰模视图及源文件为准。",
+    "publicTechnicalRenders": [],
+    "secondaryScenes": [],
+    "sections": [
+      {
+        "id": "design",
+        "title": "设计与功能观察",
+        "paragraphs": [
+          "完整包包含《魔法使的新娘》艾利亚斯与智世两位角色的全身双人主体，以及拆分的身体、头部、头发、双臂、腿部、外套、手杖、环绕枝蔓式场景结构和圆形展示底盘，共 15 个实际 STL。全部人物与必要底座/场景件应作为同一件双人作品一次发布，不省略底盘，也不把任何服装或肢体拆件误称为另一作品。",
+          "该模型归入“动漫双人全身场景雕像”，作为本期单件模型独立展示。"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "打印、结构与风险",
+        "paragraphs": [
+          "内部审计记录 15 个可解析 STL；打印前仍需复核单位、缩放、壁厚、支撑、排液、接缝、接口与逐层预览。",
+          "大包的轻微拓扑或装配歧义按本批次合同记录为制作提示，不等于免除安全、完整性或可解析性检查。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "材料与表面方案",
+        "paragraphs": [
+          "展陈方向：使用低饱和底色与局部高光，强调主体轮廓和层次。",
+          "材料方向：按受力与表面需求选择树脂、PLA/PETG或混合制作，并先做接口试件。",
+          "表面方向：可选自然材质、金属旧化或高对比图形化处理，分别建立底色、阴影和保护层。"
+        ]
+      },
+      {
+        "id": "use",
+        "title": "使用与延展",
+        "paragraphs": [
+          "可用于单件展示、主题组合、桌游场景或功能验证；缩放前先验证薄件、孔位和装配余量。",
+          "可通过替换地台、模块组合、灯光或材料对比形成新的展示关系。",
+          "可加微信“chuyimeishu01”，备注“模型资源”入群！"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/models/elias-and-chise-8eec3e/gallery-02.png",
+        "alt": "《魔法使的新娘》艾利亚斯与智世双人全身场景雕像完整套装｜The Ancient Magus' Bride Elias and Chise Full-Figure Diorama Complete Set真实模型·正面",
+        "label": "真实模型·正面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-7239b49a6dc8a925956c96947f2942c4d7e119ce23e65a7d6680faf39e678d3b.png"
+      },
+      {
+        "src": "./assets/models/elias-and-chise-8eec3e/gallery-03.png",
+        "alt": "《魔法使的新娘》艾利亚斯与智世双人全身场景雕像完整套装｜The Ancient Magus' Bride Elias and Chise Full-Figure Diorama Complete Set真实模型·背面",
+        "label": "真实模型·背面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-2cfbc77401bc305b2ead019e6c10233dda5821301b5b4f872814e6b8cdcb2d98.png"
+      },
+      {
+        "src": "./assets/models/elias-and-chise-8eec3e/gallery-04.png",
+        "alt": "《魔法使的新娘》艾利亚斯与智世双人全身场景雕像完整套装｜The Ancient Magus' Bride Elias and Chise Full-Figure Diorama Complete Set真实模型·左面",
+        "label": "真实模型·左面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-bdbde6077b8d3518ee0e6de7338b5cb7686b006b2fe26e9c5578c6e3b6bb7ec9.png"
+      },
+      {
+        "src": "./assets/models/elias-and-chise-8eec3e/gallery-05.png",
+        "alt": "《魔法使的新娘》艾利亚斯与智世双人全身场景雕像完整套装｜The Ancient Magus' Bride Elias and Chise Full-Figure Diorama Complete Set真实模型·右面",
+        "label": "真实模型·右面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-049087f0808f3749ae8a324becc9a84025ad5cf1abce3c223e75a7b75717a3b1.png"
+      },
+      {
+        "src": "./assets/models/elias-and-chise-8eec3e/gallery-06.png",
+        "alt": "《魔法使的新娘》艾利亚斯与智世双人全身场景雕像完整套装｜The Ancient Magus' Bride Elias and Chise Full-Figure Diorama Complete Set真实模型·顶面",
+        "label": "真实模型·顶面",
+        "domesticSrc": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-c28cd63e75b6e811ff1a8b0072be7b8390ed15febe67fde0f3e3ddc1be8ca79a.png"
+      }
+    ],
+    "domesticImage": "https://chuyiouart.com/wp-content/uploads/2026/12/ouart-model-74e0d0875af2775fa582ca89b7cde5f2bb06f7ddb9e0224edfea9591dc670678.png"
+  },
+  {
     "id": "ouart-daily-six-20261227:42-1e7cb1",
     "publicationId": "ouart-daily-six-20261227:42-1e7cb1",
     "inventoryId": "42-1e7cb1",
